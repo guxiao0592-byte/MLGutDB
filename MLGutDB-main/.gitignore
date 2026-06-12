@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.idea/
+
+__pycache__/
+*.py[cod]
+
+.DS_Store
+.env
+.env.local
+.env.production
+.env.development
+
+backend/uploads/
+backend/data/*.wal
+backend/data/*.shm

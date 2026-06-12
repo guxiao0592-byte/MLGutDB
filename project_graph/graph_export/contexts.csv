@@ -1,0 +1,275 @@
+sample_source_tag,sample_country,country,context_id
+mice,China,China,context:0133cbec29f588a2c5f9e0fc27801980
+mice,United States/China,United States/China,context:52bf87b1f1595da9b8136614617fd08c
+unclear,,Lithuania,context:24f8356f5b7939b7cb97c5731d85d35b
+mice,,China,context:88c007e5d4fda1eb810002113cc6f9af
+human,United States,United States,context:1ccb341730318caa1be522e7f1a57dcc
+unclear,,Malaysia,context:6f497bb2efe4d50f9bc9294b1e759ed7
+unclear,,Czech Republic,context:76469ffb26cd8c0ec34e7b61ba0f2b0d
+unclear,,Italy/China,context:76f0fb773328a4de102b94446173464b
+unclear,,United States of America,context:44f2139763ec51fc9cb824959730a849
+human,,Thailand/India,context:37e20efcfb1566b42dbff8771fc91196
+unclear,,United States/Brazil,context:a5cf3e0be9f3038fc078d8da1e7112b7
+unclear,,India,context:755c72637cecc5224fdd7eb6cb2cfe88
+human,Netherlands,Netherlands,context:4422b0601fbdb22d887841f593d6d632
+human,China,China,context:d7884ac585766b1cd0d341263a064b3f
+unclear,,India/Australia,context:f08f03606780ac752e7f58008d38f30a
+human,China/United States,China/United States,context:0dd4c27befd627f0254a9f37aea2b0ce
+mice,People's Republic of China,People's Republic of China,context:6f1bff47972c79a26f801bc9a4ea5506
+unclear,,China,context:278985f5536e239619f10faec66840b5
+human,United States/China,United States/China,context:ea4e96d8aab1b6a46cbdbab931fed766
+human,,Australia/China,context:ad90a4b8564d5899aa0749f9247d8df0
+human,Republic of Korea,Republic of Korea,context:3f6c463a0f35433d83e5f9efc9070095
+human,,Finland,context:b8f5c623f144f24f53f756f45d1a4f28
+unclear,,United States,context:7b668724b57d9b1a30ab1f5b6bfc8b7f
+human,,USA,context:c449ed002c0023944cfa81d892df4571
+unclear,,Türkiye,context:504c57800031c9e80ccfb1fa0fb03622
+human,Italy,Italy,context:2616345b871ce2112ad9a23dea741b38
+mice,,United States,context:8271cfc4c74cc18a204a3660c1913474
+human,Sweden,Sweden,context:30d49ddc3a186ef0c1320f1b73919ea6
+mice,,Republic of Korea,context:543751360bee4f22e3d658718c1fe5ba
+human,,Ireland/United Kingdom,context:db6edc1731ddabd07a5d29df63f3965f
+human/mice,China,China,context:b9bdec0a282cedba74b57865f107793a
+human,,Taiwan,context:1c26075b98ddbf4376f00e7e557af129
+human,Taiwan,Taiwan,context:e293a7463c3d83cb50f8c6016881f011
+unclear,,Republic of Korea,context:ddb283526d6cac1f645ee48cbb7a90f3
+human,,Germany,context:1920e1da7a04493e093ee1cbb6532192
+unclear,,Germany,context:200e760fe7f757a7622f17a68f00e137
+unclear,,USA,context:6ecc2162bced6c5188a7208f84823207
+human,,Brazil/Ireland,context:f77d95ba7587df33d1474e76625b3a64
+unclear,,Peru,context:e5b8aecd111c267680aae620ce75137d
+mice/human,United States/PR China,United States/PR China,context:90257b10887c7ab1e1464a736fa372ad
+mice/human,,Brasil,context:b628b0be23ba83f5e1f72e09a0333d60
+human,Ukraine,Ukraine,context:c0e352b7050c96b7ed49ea86664c7049
+human,Kazakhstan,Kazakhstan,context:7d53571dc181de8c54114aade76326a0
+unclear,,Netherlands/Belgium,context:72bf893ebbcd2d36ff27355790640723
+human,,Romania,context:97a63f3266edcc750de6e7f02f07997f
+unclear,,United Kingdom,context:558e64869fa635ec680fde48ba3b0d77
+human,,China,context:0ff80b6983fdcdc7004fd5c1786e5d44
+mice,,Germany/China,context:14671bc3adfa46c977feae85491d99f6
+human,,Spain,context:8f0d07475fd039738712acf5666d2cc0
+human,,People's Republic of China,context:25602003bbcd54d70f53fcdaa40c2bc7
+human,,United States,context:12855b5d4925c6b1e0332fe94fc786da
+human,,Turkey,context:13418a574c0772c88225d23fc72ba1e2
+unclear,,Spain,context:28331e2b417467a0f911195738c2c11a
+human,,Poland,context:1f8f9564e106ad17da7ba6ffcdafdd3c
+unclear,,Germany/Luxembourg,context:d3a2eeee0b89e710904f42800f32da08
+human,,Peru,context:b9d31a1f694ec914e212836b1ef0d317
+unclear,,Mexico/USA,context:7d8e7ace8243e467d95d5f56f897dedb
+unclear,,Poland/Russian Federation/Greece,context:541c9c7d7d61c724bf33d345365ac615
+unclear,,Poland/Canada,context:2f4ca201f3a9600ef44018b8f1977e6c
+unclear,,Poland,context:02a98cb18831298e678b8b9fe1859e75
+unclear,,Canada,context:9e56897e78d532f2d09f829871a4e683
+human,,Iran,context:1d9e540f8181e93c7d791bc00cffcdd6
+human,Switzerland,Switzerland,context:ac200a5e27aa509fd22c6ed9fd262cba
+human,,Italy,context:70635fe4189af4c8e0473118262227b6
+human,unclear,unclear,context:53490f979898bfc3673a1a32d3583bca
+human,,Switzerland/Greece,context:940ccdbc7cbd9b438b3fa05c6e5eb837
+unclear,,Brazil,context:396f71eb28d838db1ea3fb68338c456a
+human,,Brazil,context:0c5b144c0c2eb9e95a8f93fcd8810c22
+mice,,Italy,context:86f3dd7823495fe125b1f62a3a109af4
+unclear,,Italy,context:36edd88d92eb29f7c5feb2ab8324afd6
+human,,Austria,context:1cf69049dbee71e08a886a8f34c06852
+unclear,,Saudi Arabia/United Kingdom/South Africa,context:574415bb6ee2bf257f27da6960f00898
+human,,Australia,context:1c0d8c2f180d7a064b635440ad10c0eb
+human,Puerto Rico,Puerto Rico,context:c05b613897e1dc3be0bc905245a9d0ce
+unclear,,United Kingdom/Switzerland/Greece,context:a50f754be6be5a89250add3516dbda68
+human,,Poland/USA,context:718ea8b67fb9b18486ad7e7d2c608951
+human,,Ireland,context:c5d9820c07a19a8377dce9c6e1f23ee6
+unclear,,France,context:cb851ed85ff082c665fdab6c2945a89e
+human,,Iran/India,context:7f16d75a36842e8a43bc1f4eebc280ba
+human,,India,context:763b9ba3877f6a82841613f8557f2924
+human,Egypt,Egypt,context:793b8b5f0b74c5f9e77e8f3b379afc8a
+mice,,Unknown,context:34c4af50f54ccc5b2d1923c5d6683aad
+mice,,Germany,context:f3aafc4eda652be0842414f1b54486e7
+human,,Turkey/India,context:01a0c7e8af9c0ed204d23220baf061d3
+mice,,United States of America,context:4b68419a91c68c565caf580ecc11d8e4
+human,,Malaysia,context:d046ad8db980937faf42a102fbb2012e
+mice,,Spain,context:0bc85df84e7d580721f3c815a927bad3
+human,,Qatar,context:fe6d863cd674531f9ab85a2b4ac57793
+mice,,India,context:3c9b292cd035b64ffab9c8b5cfa173a0
+human,,Spain/Mexico/Puerto Rico/Italy,context:01b18c15578f08d1839e189b3a0eab37
+mice/human,,Poland,context:e77642c0ea146f33fe574fe88ac5bdfa
+unclear,,Australia,context:ae230c4b6bb89664e29ae231dd355df9
+mice,,USA/Japan/Republic of Korea,context:d6bf35e24bc426dec4a1e8baaeb9149f
+human,,Japan,context:7054e8168b0c6c0f60870be9cc454bd5
+mice,,France,context:a03649bcbb2c5d1871431d012678914c
+human,,Greece,context:5fb73b6fc7308ab9488b50e20650a2c1
+human/mice,,China,context:48d09ed28024c646a6fc7d31e0a17b83
+mice,,Czech Republic/India,context:883527de34bb5d308dbad65956a2d413
+unclear,,Korea,context:c3b9038b717ae5ba8e395854134c89d6
+human,Singapore,Singapore,context:fc0016735300dd441842ef6a02059675
+unclear,,Sweden/Denmark,context:427c076771221c54b5f01777a8206252
+other animals,,Malaysia,context:db89978d10f5e14f725f49e5be331eb1
+unclear,,UK,context:5e0926a9789de48bed0bb3c0c716368a
+human,,Kazakhstan/Finland,context:de5a00404258272ecbeaabec3160a6e9
+unclear,,Egypt,context:96e5e6c587bac453a4710ca979b39dff
+human/mice,,USA,context:2c5ac547bd7b758a354c55f1d737365d
+human,,UK,context:b1eb0664aedbce2659b354fa130ddc18
+mice,United States,United States,context:707c81ae42bfc8681a54fbb41a3002ce
+mice,,USA,context:809fb7549faeff23143cd5054be86c0a
+mice,,Mexico,context:4a3821e736bdbcd24efdaebdeb614043
+unclear,,Israel,context:732783cad271d8d9f48ff4b0754fd7f0
+human,,Nigeria/Thailand,context:ebff5e9d623fc5faa59a6fcddb8e6d80
+human,,Russian Federation,context:5aa51ec7f6fb82c425c59bd93a0f12cb
+human,Thailand,Thailand,context:b6251b47e786c69ea9faac4584eb958b
+unclear,,Hungary,context:305d40fe945f3e2f24243bade3e0f6dd
+human,Japan,Japan,context:86e067c9e250fdae3a3df84968eccdf0
+unclear,,Iran,context:af61234fac90cc83ccfbed20ed411be8
+human,,India/USA,context:49e004fa3f56490d140c4b1cf5f12b74
+human,Europe,Europe,context:32e77c9b161c04b3c6a16669ad57bc08
+unclear,,Croatia,context:45827e6e27509584eb78f62ebd628942
+mice,,Russia/United States/Mexico,context:a6d43471de00958f22a7bbd4ba37a3fd
+human,Uganda,Uganda,context:269f712da7976d982c604002ecd60589
+human,Germany,Germany,context:36d29d640381449539a4f8118edf237f
+unclear,,Spain/Italy,context:2d26dcacde1f70eb86ec1d3a8818dd95
+human,Austria,Austria,context:9db3da8f6d298c20cb5ed377b3a11bab
+mice,,Switzerland,context:863f8042a008599e0112a3902b4ad523
+unclear,,Tunisia/Indonesia/USA/Australia,context:f1adbaab5c547ca877a7f07191ad6154
+mice,,USA/South Korea,context:8ac047b81554de84c10e4eb0e79f143f
+mice,Argentina/Canada,Argentina/Canada,context:bd1d55fa3cd66ed9ff9ebd897b803d04
+human,,Iran/Turkey,context:299cef2aea576bec168d5068c9647307
+human,North America/Australia/Asia/Europe,North America/Australia/Asia/Europe,context:6331bf4431b8b8f2b3bab85d71ce45d5
+human/mice,,Singapore/USA,context:e21b613cf9bbc09b82023d568d7a0a20
+other animals,,USA,context:fc1459a294ed277e0ff8c6012888c169
+human,,Botswana/Iraq,context:ced3a5177550938e24fe1619ae1c366e
+human,USA,USA,context:d2a965cbf2d52b5191afccb43dc5da61
+human,Russia,Russia,context:8a90ea540fa59195784f46b4fda25adf
+human,,Switzerland,context:5608266e72a80da802d6ed6153df37e4
+human,Iran,Iran,context:342efddbccb35e3ec94d79ef1307317b
+human,India,India,context:6d8fb712771d16c6c840c86b97d68abf
+unclear,,USA/Japan/Italy,context:61a89513ace671030d4eb568e53334de
+mice,,United Kingdom,context:62cf600ad47587e08ac532319096519c
+unclear,,China/United States,context:40312a21684864c570b9baa94f2dfa1a
+human,Spain,Spain,context:bb5890e71278730c8ca958f2199b0acc
+mice,,People's Republic of China,context:f76efa86db8bb35337f0a0956fb422a1
+human,Australia,Australia,context:cd2f02b0eab2a48a6ccda5beb39d051a
+unclear,,Unknown,context:fff6610f17538cff6402967f55ea4503
+human,,España,context:cf020d1f60a47fa97132dbd8982958cc
+mice,Ireland/Italy/United Kingdom,Ireland/Italy/United Kingdom,context:ee52b094c31f4da68b62a0f6b0f59e4d
+mice,Spain/Ireland,Spain/Ireland,context:1b3aea195e21094a05cb8a4813ceb316
+mice,Japan,Japan,context:3efbc85f94d34f0b8643c6555c85dc7d
+unclear,,Austria/Belgium,context:1ab86e0ff5d65cbaa1f03afb2fe78ef3
+human,,USA/India,context:f18bc4b3dcb55333db6419eb1efee34f
+unclear,,People's Republic of China,context:6d59d3aa090dbbf4890f61c5381e8166
+other animals,,United States,context:6c519d67b7a59f01e682463e1c0ba340
+human,,Russia,context:36b3fe39f5d14b590d4d4bfdc1eb81c1
+mice,South Korea/Japan,South Korea/Japan,context:466db8dead69b6277fa1a2f529fbecaf
+human,,Spain/Italy/Lebanon,context:9d4d41a8bff309e0480231502247a2fb
+human,Brazil,Brazil,context:08d09caaa2a62735b4e789cbff0f203a
+mice,,Italy/Spain,context:6877e3c6e329ecc1e45615da1ac0a592
+human,,Korea,context:4202c25cf2fda952cd76eaa58b60de0f
+mice,,Poland,context:d45b3b046d692ab737ce4527a41e87ba
+mice/human,,United States of America/France,context:981abc1ccbdfefdaa1985d7d6857c6bd
+human/mice,,United Kingdom/Luxembourg,context:ff6b3f0904b35df686e236e460bf1fc8
+other animals,,Japan,context:2e5318d35d47f260e64a20ca07c41dde
+unclear,,Russia,context:35718436ff58b5c7e5a6dcb422c8c7d0
+unclear,,South Korea,context:ba7cb2afa9d94360881aa7b317e32109
+human,United Kingdom,United Kingdom,context:ecee389801b6cf311be87670c11f5a75
+human,People's Republic of China,People's Republic of China,context:37082497ff3b0cbb659dc2b8fbc23806
+mice,,Hungary,context:d47b71a65fabcd88980ff0011f36eb7f
+unclear,,China/USA,context:0c099ef1ae51ee9b752e3683961d3790
+mice,,Japan,context:680a0f52e04425f3e8024c4f8664bc0a
+other animals,,Canada,context:073f473b9245efc1c34f1d8b0a9a3ce8
+unclear,,Iraq,context:2a39123271817280b8a1768205283bc2
+other animals,,Australia/Denmark/China,context:c64aeb291e00be1c26352d8069f9b05a
+mice,,Belgium,context:0cf50b5779ccd73b2a54bdee1eddc88d
+unclear,,India/USA,context:0a275c4095173b5f9a57470c71c3eaae
+human,,"Belgium, United Kingdom",context:bd752ffec5c2d1da0ee13aea7db9f737
+human,,Taiwan/Switzerland,context:593a5ac8a1baf8e554a8262bbf829263
+unclear,,USA/Canada,context:360012d5249afd7839a2cf0e116d5eb8
+human,,Serbia,context:655e4787c98dc43a4f3526acb112da35
+unclear,,Nigeria,context:a2071b956726e1cfc464d87a2a8e2a0c
+unclear,,Romania,context:8c8b21cb010c7247045750402eb90447
+mice,,Australia,context:b2e68ac59f63ea02b4d1878d1b82aa26
+human,,Saudi Arabia,context:03632c41a3e8ac2af3b5a740358e6df3
+human,Türkiye,Türkiye,context:aa70c94f1341c7cd75c0a1ed924aa3f3
+unclear,,India/Saudi Arabia,context:841bd8392b175595e2c9a03c07e35f9d
+unclear,,Taiwan,context:71dd2e88c97b88c49628602e0c8ec910
+unclear,,Thailand,context:d460d5c3ff30c2b8058e9841941d3017
+human,,France,context:7a903ce82b870788c7395a5ea0e62de1
+human,,Indonesia/United Kingdom,context:184b4ee619c2872a9976ce3c9e844277
+human,,Taiwan/United States,context:da8bc1a3037096cbcffd7f07a7b4f34e
+other animals,,Poland,context:77d16e46bfc10112f4412d5bc9ec7caf
+human,,France/Italy/Russia,context:b735dd87433871c06f43cb276b9f58de
+unclear,,Oman,context:bf8702a2170968ee77b20d93af593882
+mice,,South Korea,context:775903113da45fb79f3c8b7b51eefed7
+human,South Korea,South Korea,context:a299c1b490fbca96e877ef67968a9991
+unclear,Brazil,Brazil,context:aece6fc546779c15332c83c0f89026e4
+unclear,,Republic of Korea/USA,context:4dcbeff9adc62d87febec86eb8989b5b
+mice,,Canada,context:8a974fdda75168d586c45435da92238f
+unclear,,Denmark,context:882249b3b7330b7455d097f5e8ca2250
+unclear,,Hong Kong,context:6b30f6a6d458b3beb06604ed124db4c7
+mice,Canada,Canada,context:a212dd7d4f5e4c44d4c4af51bacc4b54
+mice,,Korea,context:f7398611ee0cd3fe2138020ab387417a
+human,,Canada,context:bc13d88cefcc6b223363d14cb2d79850
+unclear,,PR China,context:e052098ed01b7f9ebd6d9665fe3cf1d4
+unclear,,Qatar,context:10e24b17a9e3181e55d621ad6fae7268
+human,,Netherlands/China,context:6f3911a22ee3e00124c88e63b023b6bf
+mice,,Germany/Switzerland,context:d38bd151211d047c75271f0cf5a4f38b
+unclear,,Russia/USA/Brazil,context:7220a97cffc3afe153a1ef77e7f8d1e4
+human,Ireland,Ireland,context:89d90292ef0aa08187c0e968e482f10b
+human,,Netherlands/Switzerland/Italy,context:dda1fcf87c2a76a1c582ee9158e4afa3
+human,France,France,context:293c8331c48e122f3556db7c03c5b112
+unclear,,Serbia,context:b5bbd341d80c28a252123eea923df3f6
+mice,,China/Iran,context:0a9b6d298d06fbae5540be0a6785fca5
+unclear,,Canada/France,context:c5310d4638db82bd66ce3194f87f5931
+human,United Kingdom/Türkiye,United Kingdom/Türkiye,context:04577d8d27b57023f301e1eeaae1c2fa
+unclear,,Switzerland,context:2b70fb816ebd993f8ab4c7b2346290b7
+mice/human,,China,context:343ea69cce8e13f5c2cd7a00552a1f38
+mice,,Finland,context:af2645d08ffaab2ffcc23654b8d08230
+human,"Europe, Asia, North America, Middle East","Europe, Asia, North America, Middle East",context:5fe988f3e3434511e29567c2fb13650b
+unclear,,India/Israel,context:55907c83f6e821087566300ffbffe27c
+unclear,,Australia/Chile,context:bd7935f579b78ca9eb3345abb8d5dacb
+unclear,,Singapore/Australia/UK/Sweden,context:c7da411700e914f47691f36f43a358f9
+human,,Denmark/United States,context:f764d8be239c76fbfda7964710e6d72b
+mice,,Ireland,context:9afa70f8f3650be2332844801badf324
+human,,P.R. China,context:58638be888cd17ea356c573a31f6f2b8
+human,,Republic of Korea/Pakistan,context:4e64b6f996919848abdd4031399668f6
+unclear,,P.R. China,context:2d98ba8f8cc2cec5809611be166236df
+human,Czechia,Czechia,context:2753ce274c544a34e860b94641fd1f84
+mice,,Portugal,context:18d50b6687d6c5e665fe93a029f1ae5a
+human,Denmark,Denmark,context:bc8ca76f371f9d628d08f03a22b3278f
+unclear,,South Korea/India,context:8d31e72819e31749c2ceff629cb33f06
+human/mice,,UK/Thailand,context:69a5ef35f553097bf35752ae624db15c
+unclear,,United States/Singapore,context:a28272561d80a81683fac2b8fd319cf2
+unclear,,United Arab Emirates/Malaysia,context:da31238131b980709e7a485e75cbe2b0
+unclear,,Argentina,context:fcfab7c52d5600f63535e80e83b1697b
+unclear,,"Ecuador, Spain",context:801c2e2d6739ea3f82041cc3e7c1d08f
+unclear,,Serbia/Italy,context:51aef88ed22d076b85c33718e7fee21d
+human,,Republic of Korea,context:0c7a0a3fc24b2b21b4d0f95f49c43bde
+unclear,,Luxembourg,context:56bd73c7bb371c30b52fe6af5606dbe6
+mice,,USA/Canada,context:4bb33b4cd6828c406eb48a36cca8f8e9
+human,,Bangladesh/Saudi Arabia/India,context:c6a06db7ec73724fe98f41d39d1ddcad
+human,,Ireland/USA,context:bc3368b420ae0d399196e9dc1b3eed07
+unclear,,United Arab Emirates,context:6407fb827adf2f802ba930e97703a19a
+human,,Austria/Italy,context:cd564f7a9c3421e0f2593219629aa871
+human,,Russian Federation/United States/China,context:0fc433746fc1d1b2958a3959a8a0c8c0
+human,,Palestine/USA,context:504e2c2cca8a016397f1d60e7d3f7763
+human,,Türkiye,context:5c26719f89d44d2c9391e3796b4e0fe4
+mice,South Korea,South Korea,context:e7fa60df55bcbe97e237443186a2ce56
+human,,México,context:45347777cb3f008bf1c603e3db98bedf
+unclear,,Kazakhstan,context:691d5b705c00496923e4e80789d66ad2
+human,,Portugal/Spain,context:b371e2fa1edaa34c26be4ee3a8e26f84
+unclear,,México,context:fe33a7b3c2ff9c9949eb7f6f8e529dce
+human,Turkey,Turkey,context:4b6ec0a775db18a30543917d9cf97304
+human,,Netherlands,context:1144f5d239ad972b6001128157e7095b
+human,,France/United Kingdom,context:07829a548614f9a8115b5d03cd394b17
+unclear,,Portugal,context:e23d500713e7c854a451d55f32f0f7ae
+human,,Romania/Hungary,context:a2b76694d3e0e4ca8c8eea3351147e33
+unclear,,Sri Lanka,context:80d9c000f7d8240e7945308ccde1e4a6
+mice,,Spain/Lithuania,context:d9ed651a1ab632078b0f42c8d1b002fc
+unclear,,Turkey/Saudi Arabia/Portugal,context:141ff36aa31a14cfabb86225a225c2c5
+unclear,,Ireland,context:99e8446f2036a24d64c5a36f0f1febef
+unclear,,India/Oman/USA,context:f59b20b77894e92eb5788c8abf8bc34c
+human,,United Kingdom,context:d4302177a4b1a8d0ba8d22ee922cace6
+unclear,,China/Republic of Korea,context:1231de5ab2bd2168d91c32374a43be54
+human,Luxembourg,Luxembourg,context:12443499fad188dac65aa1147ff7a34a
+human,,South Africa,context:7e588b49fd687d8f23abaf396e0facfe
+unclear,,Australia/China,context:96a93a0ffdfb7e6aff1e2e923dd43aab
+unclear,,UK/USA,context:c729afd2e63dcb6b5cc6095c387d1002
+human,,Italy/Spain/Turkey,context:9682ef61cf0640d3dac5ae9246a764c2
+unclear,,India/Egypt/South Korea,context:07299a81ddf2466d20d59e6fa8d888eb
+unclear,,Japan,context:f46e02ffa6b731a0b38789d40c29fa60
+mice,,Brazil,context:6d87af42740515286c69ece9ac254f53
+unclear,,Greece,context:71af2daa9dfdc2b427542e93f5e293ef

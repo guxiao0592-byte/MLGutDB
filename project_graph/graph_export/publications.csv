@@ -1,0 +1,873 @@
+pubmed_id,doi,journal,pubmed_url,doi_url,paper_country
+39510074,10.1016/j.cmet.2024.10.006,Cell metabolism,https://pubmed.ncbi.nlm.nih.gov/39510074/,https://doi.org/10.1016/j.cmet.2024.10.006,China
+35017199,10.1136/gutjnl-2021-326269,Gut,https://pubmed.ncbi.nlm.nih.gov/35017199/,https://doi.org/10.1136/gutjnl-2021-326269,United States
+33374235,10.3390/nu13010037,Nutrients,https://pubmed.ncbi.nlm.nih.gov/33374235/,https://doi.org/10.3390/nu13010037,Lithuania
+28372330,10.3233/JAD-161141,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/28372330/,https://doi.org/10.3233/JAD-161141,China
+37315112,10.1126/scitranslmed.abo2984,Science translational medicine,https://pubmed.ncbi.nlm.nih.gov/37315112/,https://doi.org/10.1126/scitranslmed.abo2984,United States
+35010895,10.3390/nu14010020,Nutrients,https://pubmed.ncbi.nlm.nih.gov/35010895/,https://doi.org/10.3390/nu14010020,Malaysia
+29051531,10.1038/s41598-017-13601-y,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/29051531/,https://doi.org/10.1038/s41598-017-13601-y,United States
+31118068,10.1186/s12974-019-1494-4,Journal of neuroinflammation,https://pubmed.ncbi.nlm.nih.gov/31118068/,https://doi.org/10.1186/s12974-019-1494-4,Czech Republic
+37960284,10.3390/nu15214631,Nutrients,https://pubmed.ncbi.nlm.nih.gov/37960284/,https://doi.org/10.3390/nu15214631,Italy/China
+35144237,10.1016/j.jns.2022.120166,Journal of the neurological sciences,https://pubmed.ncbi.nlm.nih.gov/35144237/,https://doi.org/10.1016/j.jns.2022.120166,United States of America
+33169684,10.1016/j.lfs.2020.118627,Life sciences,https://pubmed.ncbi.nlm.nih.gov/33169684/,https://doi.org/10.1016/j.lfs.2020.118627,Thailand/India
+33246175,10.1016/j.phrs.2020.105314,Pharmacological research,https://pubmed.ncbi.nlm.nih.gov/33246175/,https://doi.org/10.1016/j.phrs.2020.105314,United States/Brazil
+39321881,10.1016/j.arr.2024.102515,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/39321881/,https://doi.org/10.1016/j.arr.2024.102515,India
+35173707,10.3389/fimmu.2021.794519,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/35173707/,https://doi.org/10.3389/fimmu.2021.794519,Netherlands
+38261437,10.1080/19490976.2024.2302310,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/38261437/,https://doi.org/10.1080/19490976.2024.2302310,China
+29758946,10.3233/JAD-180176,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/29758946/,https://doi.org/10.3233/JAD-180176,China
+41313780,10.1126/sciadv.adw8410,Science advances,https://pubmed.ncbi.nlm.nih.gov/41313780/,https://doi.org/10.1126/sciadv.adw8410,China
+39486524,10.1016/j.arr.2024.102570,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/39486524/,https://doi.org/10.1016/j.arr.2024.102570,India/Australia
+39833898,10.1186/s40168-024-02001-w,Microbiome,https://pubmed.ncbi.nlm.nih.gov/39833898/,https://doi.org/10.1186/s40168-024-02001-w,China
+35027502,10.18632/aging.203826,Aging,https://pubmed.ncbi.nlm.nih.gov/35027502/,https://doi.org/10.18632/aging.203826,Taiwan/Japan
+37946041,10.1038/s43587-023-00516-9,Nature aging,https://pubmed.ncbi.nlm.nih.gov/37946041/,https://doi.org/10.1038/s43587-023-00516-9,People's Republic of China
+39460538,10.1111/cns.70091,CNS neuroscience & therapeutics,https://pubmed.ncbi.nlm.nih.gov/39460538/,https://doi.org/10.1111/cns.70091,China
+37224131,10.1371/journal.pone.0285346,PloS one,https://pubmed.ncbi.nlm.nih.gov/37224131/,https://doi.org/10.1371/journal.pone.0285346,United Arab Emirates/Greece
+31488882,10.1038/s41422-019-0216-x,Cell research,https://pubmed.ncbi.nlm.nih.gov/31488882/,https://doi.org/10.1038/s41422-019-0216-x,China
+31434623,10.1016/j.jalz.2019.07.002,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/31434623/,https://doi.org/10.1016/j.jalz.2019.07.002,China
+37892440,10.3390/nu15204365,Nutrients,https://pubmed.ncbi.nlm.nih.gov/37892440/,https://doi.org/10.3390/nu15204365,Australia/China
+39197546,10.1016/j.bbi.2024.08.051,"Brain, behavior, and immunity",https://pubmed.ncbi.nlm.nih.gov/39197546/,https://doi.org/10.1016/j.bbi.2024.08.051,Republic of Korea
+36757399,10.1007/s00109-023-02289-5,"Journal of molecular medicine (Berlin, Germany)",https://pubmed.ncbi.nlm.nih.gov/36757399/,https://doi.org/10.1007/s00109-023-02289-5,Finland
+39008552,10.1080/19490976.2024.2371950,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/39008552/,https://doi.org/10.1080/19490976.2024.2371950,United States
+40164697,10.1038/s41380-025-02973-7,Molecular psychiatry,https://pubmed.ncbi.nlm.nih.gov/40164697/,https://doi.org/10.1038/s41380-025-02973-7,China
+36683147,10.1080/19490976.2023.2167172,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/36683147/,https://doi.org/10.1080/19490976.2023.2167172,China
+40572043,10.1002/alz.70406,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/40572043/,https://doi.org/10.1002/alz.70406,China
+38652661,10.1016/j.celrep.2024.114128,Cell reports,https://pubmed.ncbi.nlm.nih.gov/38652661/,https://doi.org/10.1016/j.celrep.2024.114128,USA
+39940989,10.3390/ijms26031222,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39940989/,https://doi.org/10.3390/ijms26031222,Türkiye
+27776263,10.1016/j.neurobiolaging.2016.08.019,Neurobiology of aging,https://pubmed.ncbi.nlm.nih.gov/27776263/,https://doi.org/10.1016/j.neurobiolaging.2016.08.019,Italy
+31063846,10.1016/j.bbi.2019.05.008,"Brain, behavior, and immunity",https://pubmed.ncbi.nlm.nih.gov/31063846/,https://doi.org/10.1016/j.bbi.2019.05.008,China
+40252828,10.1016/j.jare.2025.04.025,Journal of advanced research,https://pubmed.ncbi.nlm.nih.gov/40252828/,https://doi.org/10.1016/j.jare.2025.04.025,China
+38719797,10.1038/s41467-024-47683-w,Nature communications,https://pubmed.ncbi.nlm.nih.gov/38719797/,https://doi.org/10.1038/s41467-024-47683-w,United States
+39358810,10.1186/s13195-024-01578-6,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/39358810/,https://doi.org/10.1186/s13195-024-01578-6,Sweden
+31471351,10.1136/gutjnl-2018-317431,Gut,https://pubmed.ncbi.nlm.nih.gov/31471351/,https://doi.org/10.1136/gutjnl-2018-317431,Republic of Korea
+30337151,10.1016/j.jalz.2018.07.217,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/30337151/,https://doi.org/10.1016/j.jalz.2018.07.217,United States/Germany/Netherlands/China
+30958695,10.1096/fj.201900071R,FASEB journal : official publication of the Federation of American Societies for Experimental Biology,https://pubmed.ncbi.nlm.nih.gov/30958695/,https://doi.org/10.1096/fj.201900071R,Ireland/United Kingdom
+39893498,10.1186/s13195-025-01683-0,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/39893498/,https://doi.org/10.1186/s13195-025-01683-0,China
+40731189,10.1002/alz.70331,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/40731189/,https://doi.org/10.1002/alz.70331,China
+32290475,10.3390/ijms21082676,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/32290475/,https://doi.org/10.3390/ijms21082676,Taiwan
+36717922,10.1186/s12974-023-02704-1,Journal of neuroinflammation,https://pubmed.ncbi.nlm.nih.gov/36717922/,https://doi.org/10.1186/s12974-023-02704-1,China
+40448221,10.1186/s13195-025-01769-9,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/40448221/,https://doi.org/10.1186/s13195-025-01769-9,Taiwan
+39905278,10.1177/00220345241303141,Journal of dental research,https://pubmed.ncbi.nlm.nih.gov/39905278/,https://doi.org/10.1177/00220345241303141,China
+31477562,10.1016/j.ebiom.2019.08.032,EBioMedicine,https://pubmed.ncbi.nlm.nih.gov/31477562/,https://doi.org/10.1016/j.ebiom.2019.08.032,United States
+33008395,10.1186/s12974-020-01961-8,Journal of neuroinflammation,https://pubmed.ncbi.nlm.nih.gov/33008395/,https://doi.org/10.1186/s12974-020-01961-8,China
+37002253,10.1038/s41598-023-31730-5,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/37002253/,https://doi.org/10.1038/s41598-023-31730-5,United States
+40207973,10.1080/19490976.2025.2486518,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/40207973/,https://doi.org/10.1080/19490976.2025.2486518,Republic of Korea
+30579367,10.1186/s13195-018-0451-2,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/30579367/,https://doi.org/10.1186/s13195-018-0451-2,United States
+33906194,10.1159/000515700,Annals of nutrition & metabolism,https://pubmed.ncbi.nlm.nih.gov/33906194/,https://doi.org/10.1159/000515700,USA
+37672084,10.1007/s00115-023-01537-w,Der Nervenarzt,https://pubmed.ncbi.nlm.nih.gov/37672084/,https://doi.org/10.1007/s00115-023-01537-w,Germany
+36018501,10.1007/s13668-022-00435-y,Current nutrition reports,https://pubmed.ncbi.nlm.nih.gov/36018501/,https://doi.org/10.1007/s13668-022-00435-y,USA
+27566465,10.1007/s11427-016-5083-9,Science China. Life sciences,https://pubmed.ncbi.nlm.nih.gov/27566465/,https://doi.org/10.1007/s11427-016-5083-9,China
+39559896,10.14283/jpad.2024.113,The journal of prevention of Alzheimer's disease,https://pubmed.ncbi.nlm.nih.gov/39559896/,https://doi.org/10.14283/jpad.2024.113,China
+32556236,10.1093/nutrit/nuaa037,Nutrition reviews,https://pubmed.ncbi.nlm.nih.gov/32556236/,https://doi.org/10.1093/nutrit/nuaa037,Brazil/Ireland
+39619660,10.3389/fcimb.2024.1478362,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/39619660/,https://doi.org/10.3389/fcimb.2024.1478362,China
+40396795,10.4103/ANT.ANT_113_0046,Acta neurologica Taiwanica,https://pubmed.ncbi.nlm.nih.gov/40396795/,https://doi.org/10.4103/ANT.ANT_113_0046,Peru
+39125436,10.3390/nu16152558,Nutrients,https://pubmed.ncbi.nlm.nih.gov/39125436/,https://doi.org/10.3390/nu16152558,USA
+37604976,10.1038/s41380-023-02216-7,Molecular psychiatry,https://pubmed.ncbi.nlm.nih.gov/37604976/,https://doi.org/10.1038/s41380-023-02216-7,United States/PR China
+37194773,10.1590/S0004-2803.202301000-17,Arquivos de gastroenterologia,https://pubmed.ncbi.nlm.nih.gov/37194773/,https://doi.org/10.1590/S0004-2803.202301000-17,Brasil
+34103438,,Georgian medical news,https://pubmed.ncbi.nlm.nih.gov/34103438/,,Ukraine
+38535538,10.3390/pathogens13030195,"Pathogens (Basel, Switzerland)",https://pubmed.ncbi.nlm.nih.gov/38535538/,https://doi.org/10.3390/pathogens13030195,Kazakhstan
+34990844,10.1016/j.arr.2021.101556,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/34990844/,https://doi.org/10.1016/j.arr.2021.101556,Netherlands/Belgium
+39457054,10.3390/ijms252011272,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39457054/,https://doi.org/10.3390/ijms252011272,Romania
+36309938,10.1007/s11064-022-03784-w,Neurochemical research,https://pubmed.ncbi.nlm.nih.gov/36309938/,https://doi.org/10.1007/s11064-022-03784-w,China
+35634849,10.3233/JAD-220205,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35634849/,https://doi.org/10.3233/JAD-220205,United Kingdom
+39508315,10.1111/cns.70101,CNS neuroscience & therapeutics,https://pubmed.ncbi.nlm.nih.gov/39508315/,https://doi.org/10.1111/cns.70101,China
+35787390,10.1016/j.addr.2022.114418,Advanced drug delivery reviews,https://pubmed.ncbi.nlm.nih.gov/35787390/,https://doi.org/10.1016/j.addr.2022.114418,Germany
+38904096,10.1080/19490976.2024.2363014,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/38904096/,https://doi.org/10.1080/19490976.2024.2363014,Germany/China
+35253750,10.3233/JAD-215290,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35253750/,https://doi.org/10.3233/JAD-215290,USA
+36893982,10.1016/j.neuroscience.2023.02.014,Neuroscience,https://pubmed.ncbi.nlm.nih.gov/36893982/,https://doi.org/10.1016/j.neuroscience.2023.02.014,Spain
+40642089,10.3389/fimmu.2025.1582119,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/40642089/,https://doi.org/10.3389/fimmu.2025.1582119,China
+32090565,10.1021/acs.jafc.9b08309,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/32090565/,https://doi.org/10.1021/acs.jafc.9b08309,People's Republic of China
+34366348,10.3233/JAD-210381,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/34366348/,https://doi.org/10.3233/JAD-210381,China
+40712930,10.1016/j.arr.2025.102843,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/40712930/,https://doi.org/10.1016/j.arr.2025.102843,United States
+31180143,10.1111/nyas.14129,Annals of the New York Academy of Sciences,https://pubmed.ncbi.nlm.nih.gov/31180143/,https://doi.org/10.1111/nyas.14129,United States
+40065353,10.1186/s12967-025-06343-3,Journal of translational medicine,https://pubmed.ncbi.nlm.nih.gov/40065353/,https://doi.org/10.1186/s12967-025-06343-3,China
+33946488,10.3390/biom11050678,Biomolecules,https://pubmed.ncbi.nlm.nih.gov/33946488/,https://doi.org/10.3390/biom11050678,India
+37143272,10.2174/1567205020666230504153407,Current Alzheimer research,https://pubmed.ncbi.nlm.nih.gov/37143272/,https://doi.org/10.2174/1567205020666230504153407,Turkey
+27866330,10.1007/s13238-016-0338-6,Protein & cell,https://pubmed.ncbi.nlm.nih.gov/27866330/,https://doi.org/10.1007/s13238-016-0338-6,China
+30920075,10.1111/jam.14264,Journal of applied microbiology,https://pubmed.ncbi.nlm.nih.gov/30920075/,https://doi.org/10.1111/jam.14264,Turkey
+33228179,10.3390/ijms21228751,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/33228179/,https://doi.org/10.3390/ijms21228751,Spain
+29480188,10.3233/JAD-170908,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/29480188/,https://doi.org/10.3233/JAD-170908,Poland
+31812830,10.1016/j.conb.2019.11.009,Current opinion in neurobiology,https://pubmed.ncbi.nlm.nih.gov/31812830/,https://doi.org/10.1016/j.conb.2019.11.009,Germany/Luxembourg
+39378307,10.1152/ajpgi.00174.2024,American journal of physiology. Gastrointestinal and liver physiology,https://pubmed.ncbi.nlm.nih.gov/39378307/,https://doi.org/10.1152/ajpgi.00174.2024,Peru
+36445883,10.1371/journal.pone.0278276,PloS one,https://pubmed.ncbi.nlm.nih.gov/36445883/,https://doi.org/10.1371/journal.pone.0278276,Republic of Korea
+39916659,10.1097/WCO.0000000000001352,Current opinion in neurology,https://pubmed.ncbi.nlm.nih.gov/39916659/,https://doi.org/10.1097/WCO.0000000000001352,Spain
+40335410,10.1016/j.tins.2025.04.004,Trends in neurosciences,https://pubmed.ncbi.nlm.nih.gov/40335410/,https://doi.org/10.1016/j.tins.2025.04.004,China
+33711509,10.1016/j.arr.2021.101317,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/33711509/,https://doi.org/10.1016/j.arr.2021.101317,China
+39255394,10.1093/infdis/jiae200,The Journal of infectious diseases,https://pubmed.ncbi.nlm.nih.gov/39255394/,https://doi.org/10.1093/infdis/jiae200,United States
+33942080,10.1093/nutrit/nuab022,Nutrition reviews,https://pubmed.ncbi.nlm.nih.gov/33942080/,https://doi.org/10.1093/nutrit/nuab022,Mexico/USA
+40993787,10.1186/s12967-025-07064-3,Journal of translational medicine,https://pubmed.ncbi.nlm.nih.gov/40993787/,https://doi.org/10.1186/s12967-025-07064-3,China
+32727331,10.2174/1570159X18666200729093724,Current neuropharmacology,https://pubmed.ncbi.nlm.nih.gov/32727331/,https://doi.org/10.2174/1570159X18666200729093724,Poland/Russian Federation/Greece
+31356838,10.1016/j.pbb.2019.172743,"Pharmacology, biochemistry, and behavior",https://pubmed.ncbi.nlm.nih.gov/31356838/,https://doi.org/10.1016/j.pbb.2019.172743,Poland/Canada
+38779559,10.3389/fcimb.2024.1393809,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/38779559/,https://doi.org/10.3389/fcimb.2024.1393809,Poland
+39794404,10.1038/s41598-024-84780-8,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/39794404/,https://doi.org/10.1038/s41598-024-84780-8,United States
+41634017,10.1038/s41467-026-68937-9,Nature communications,https://pubmed.ncbi.nlm.nih.gov/41634017/,https://doi.org/10.1038/s41467-026-68937-9,China
+35304983,10.1515/revneuro-2021-0146,Reviews in the neurosciences,https://pubmed.ncbi.nlm.nih.gov/35304983/,https://doi.org/10.1515/revneuro-2021-0146,Canada
+35263739,10.1159/000522381,Gerontology,https://pubmed.ncbi.nlm.nih.gov/35263739/,https://doi.org/10.1159/000522381,Iran
+40953029,10.1371/journal.pone.0330251,PloS one,https://pubmed.ncbi.nlm.nih.gov/40953029/,https://doi.org/10.1371/journal.pone.0330251,Switzerland
+41137085,10.1186/s12967-025-07209-4,Journal of translational medicine,https://pubmed.ncbi.nlm.nih.gov/41137085/,https://doi.org/10.1186/s12967-025-07209-4,China
+31532495,10.1093/brain/awz244,Brain : a journal of neurology,https://pubmed.ncbi.nlm.nih.gov/31532495/,https://doi.org/10.1093/brain/awz244,Italy
+37761988,10.3390/ijms241813680,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/37761988/,https://doi.org/10.3390/ijms241813680,Italy
+40665707,10.1177/13872877251360004,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/40665707/,https://doi.org/10.1177/13872877251360004,China
+39226363,10.1073/pnas.2314337121,Proceedings of the National Academy of Sciences of the United States of America,https://pubmed.ncbi.nlm.nih.gov/39226363/,https://doi.org/10.1073/pnas.2314337121,People's Republic of China
+41093142,10.1016/j.bbi.2025.106138,"Brain, behavior, and immunity",https://pubmed.ncbi.nlm.nih.gov/41093142/,https://doi.org/10.1016/j.bbi.2025.106138,Italy
+41296090,10.1007/s11064-025-04613-6,Neurochemical research,https://pubmed.ncbi.nlm.nih.gov/41296090/,https://doi.org/10.1007/s11064-025-04613-6,China
+40791147,10.17305/bb.2025.12921,Biomolecules & biomedicine,https://pubmed.ncbi.nlm.nih.gov/40791147/,https://doi.org/10.17305/bb.2025.12921,China
+41037094,10.1007/s00415-025-13412-6,Journal of neurology,https://pubmed.ncbi.nlm.nih.gov/41037094/,https://doi.org/10.1007/s00415-025-13412-6,United States
+32125206,10.1080/00207454.2020.1738432,The International journal of neuroscience,https://pubmed.ncbi.nlm.nih.gov/32125206/,https://doi.org/10.1080/00207454.2020.1738432,Switzerland/Greece
+37461349,10.2174/1389203724666230717125406,Current protein & peptide science,https://pubmed.ncbi.nlm.nih.gov/37461349/,https://doi.org/10.2174/1389203724666230717125406,China
+37960314,10.3390/nu15214661,Nutrients,https://pubmed.ncbi.nlm.nih.gov/37960314/,https://doi.org/10.3390/nu15214661,Brazil
+30138667,10.1016/j.phrs.2018.07.007,Pharmacological research,https://pubmed.ncbi.nlm.nih.gov/30138667/,https://doi.org/10.1016/j.phrs.2018.07.007,Brazil
+37661881,10.3233/JAD-230117,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/37661881/,https://doi.org/10.3233/JAD-230117,United States
+30907321,10.2174/1567205016666190321163705,Current Alzheimer research,https://pubmed.ncbi.nlm.nih.gov/30907321/,https://doi.org/10.2174/1567205016666190321163705,Germany
+32853641,10.1016/j.brainres.2020.147076,Brain research,https://pubmed.ncbi.nlm.nih.gov/32853641/,https://doi.org/10.1016/j.brainres.2020.147076,United States
+41654144,10.1016/j.arr.2026.103055,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/41654144/,https://doi.org/10.1016/j.arr.2026.103055,China
+35158177,10.1016/j.clnu.2022.01.025,"Clinical nutrition (Edinburgh, Scotland)",https://pubmed.ncbi.nlm.nih.gov/35158177/,https://doi.org/10.1016/j.clnu.2022.01.025,Italy
+29391235,10.1016/j.phrs.2018.01.017,Pharmacological research,https://pubmed.ncbi.nlm.nih.gov/29391235/,https://doi.org/10.1016/j.phrs.2018.01.017,Italy
+34199021,10.3390/nu13072206,Nutrients,https://pubmed.ncbi.nlm.nih.gov/34199021/,https://doi.org/10.3390/nu13072206,USA
+40568877,10.1021/acs.jafc.5c02557,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/40568877/,https://doi.org/10.1021/acs.jafc.5c02557,China
+33504065,10.3390/nu13020361,Nutrients,https://pubmed.ncbi.nlm.nih.gov/33504065/,https://doi.org/10.3390/nu13020361,Austria
+39201303,10.3390/ijms25168619,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39201303/,https://doi.org/10.3390/ijms25168619,Saudi Arabia/United Kingdom/South Africa
+31089885,10.1007/s12640-019-00057-3,Neurotoxicity research,https://pubmed.ncbi.nlm.nih.gov/31089885/,https://doi.org/10.1007/s12640-019-00057-3,Australia
+40764790,10.1038/s41598-025-13262-2,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/40764790/,https://doi.org/10.1038/s41598-025-13262-2,USA
+31530263,10.2174/1566524019666190917125917,Current molecular medicine,https://pubmed.ncbi.nlm.nih.gov/31530263/,https://doi.org/10.2174/1566524019666190917125917,United Kingdom/Switzerland/Greece
+41097131,10.3390/nu17193053,Nutrients,https://pubmed.ncbi.nlm.nih.gov/41097131/,https://doi.org/10.3390/nu17193053,Poland
+29107872,10.1016/j.coph.2017.10.005,Current opinion in pharmacology,https://pubmed.ncbi.nlm.nih.gov/29107872/,https://doi.org/10.1016/j.coph.2017.10.005,Spain
+41085348,10.1039/d5fo03139g,Food & function,https://pubmed.ncbi.nlm.nih.gov/41085348/,https://doi.org/10.1039/d5fo03139g,China
+35779869,10.1016/j.nrleng.2019.03.026,Neurologia,https://pubmed.ncbi.nlm.nih.gov/35779869/,https://doi.org/10.1016/j.nrleng.2019.03.026,Spain
+38916729,10.14336/AD.2024.0134,Aging and disease,https://pubmed.ncbi.nlm.nih.gov/38916729/,https://doi.org/10.14336/AD.2024.0134,USA
+29936690,10.1007/s12035-018-1188-4,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/29936690/,https://doi.org/10.1007/s12035-018-1188-4,Poland/USA
+38480804,10.1038/s41598-024-55960-3,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/38480804/,https://doi.org/10.1038/s41598-024-55960-3,Ireland
+38812393,10.31083/j.jin2305092,Journal of integrative neuroscience,https://pubmed.ncbi.nlm.nih.gov/38812393/,https://doi.org/10.31083/j.jin2305092,France
+40965029,10.2174/0115672050403066250904112611,Current Alzheimer research,https://pubmed.ncbi.nlm.nih.gov/40965029/,https://doi.org/10.2174/0115672050403066250904112611,India
+40266405,10.1007/s11011-025-01617-7,Metabolic brain disease,https://pubmed.ncbi.nlm.nih.gov/40266405/,https://doi.org/10.1007/s11011-025-01617-7,Iran/India
+34927261,10.1111/jfbc.14043,Journal of food biochemistry,https://pubmed.ncbi.nlm.nih.gov/34927261/,https://doi.org/10.1111/jfbc.14043,India
+41074715,10.1080/1028415X.2025.2567429,Nutritional neuroscience,https://pubmed.ncbi.nlm.nih.gov/41074715/,https://doi.org/10.1080/1028415X.2025.2567429,India
+38088063,10.2217/epi-2023-0342,Epigenomics,https://pubmed.ncbi.nlm.nih.gov/38088063/,https://doi.org/10.2217/epi-2023-0342,USA
+41334716,10.1177/13872877251401157,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/41334716/,https://doi.org/10.1177/13872877251401157,China
+33585279,10.3389/fcimb.2020.611014,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/33585279/,https://doi.org/10.3389/fcimb.2020.611014,China
+41874395,10.1042/EBC20253055,Essays in biochemistry,https://pubmed.ncbi.nlm.nih.gov/41874395/,https://doi.org/10.1042/EBC20253055,United States
+30205543,10.3390/nu10091267,Nutrients,https://pubmed.ncbi.nlm.nih.gov/30205543/,https://doi.org/10.3390/nu10091267,Italy
+35754271,10.3233/JAD-220176,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35754271/,https://doi.org/10.3233/JAD-220176,Egypt
+31699313,10.1016/bs.pmbts.2019.06.013,Progress in molecular biology and translational science,https://pubmed.ncbi.nlm.nih.gov/31699313/,https://doi.org/10.1016/bs.pmbts.2019.06.013,United States
+39054180,10.1016/j.neurot.2024.e00425,Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics,https://pubmed.ncbi.nlm.nih.gov/39054180/,https://doi.org/10.1016/j.neurot.2024.e00425,United States
+29233677,10.1016/j.phrs.2017.12.009,Pharmacological research,https://pubmed.ncbi.nlm.nih.gov/29233677/,https://doi.org/10.1016/j.phrs.2017.12.009,Italy
+39599715,10.3390/nu16223929,Nutrients,https://pubmed.ncbi.nlm.nih.gov/39599715/,https://doi.org/10.3390/nu16223929,China
+36068280,10.1038/s41598-022-19393-0,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/36068280/,https://doi.org/10.1038/s41598-022-19393-0,Kazakhstan
+39302233,10.1039/d4fo02075h,Food & function,https://pubmed.ncbi.nlm.nih.gov/39302233/,https://doi.org/10.1039/d4fo02075h,Italy
+35202456,10.1093/arclin/acac008,Archives of clinical neuropsychology : the official journal of the National Academy of Neuropsychologists,https://pubmed.ncbi.nlm.nih.gov/35202456/,https://doi.org/10.1093/arclin/acac008,United States
+38967039,10.1039/d4fo00886c,Food & function,https://pubmed.ncbi.nlm.nih.gov/38967039/,https://doi.org/10.1039/d4fo00886c,China
+40590230,10.1172/JCI194443,The Journal of clinical investigation,https://pubmed.ncbi.nlm.nih.gov/40590230/,https://doi.org/10.1172/JCI194443,
+41009474,10.3390/ijms26188905,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/41009474/,https://doi.org/10.3390/ijms26188905,Malaysia
+40033338,10.1186/s12974-025-03371-0,Journal of neuroinflammation,https://pubmed.ncbi.nlm.nih.gov/40033338/,https://doi.org/10.1186/s12974-025-03371-0,Germany
+38661357,10.1163/18762891-20220116,Beneficial microbes,https://pubmed.ncbi.nlm.nih.gov/38661357/,https://doi.org/10.1163/18762891-20220116,China
+39088965,10.1016/j.biopha.2024.117228,Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie,https://pubmed.ncbi.nlm.nih.gov/39088965/,https://doi.org/10.1016/j.biopha.2024.117228,China
+39952328,10.1016/j.arr.2025.102689,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/39952328/,https://doi.org/10.1016/j.arr.2025.102689,India
+36076486,10.1016/j.biopha.2022.113430,Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie,https://pubmed.ncbi.nlm.nih.gov/36076486/,https://doi.org/10.1016/j.biopha.2022.113430,Turkey/India
+34062254,10.1016/j.bbalip.2021.158982,Biochimica et biophysica acta. Molecular and cell biology of lipids,https://pubmed.ncbi.nlm.nih.gov/34062254/,https://doi.org/10.1016/j.bbalip.2021.158982,United States of America
+39293678,10.1016/j.brainres.2024.149242,Brain research,https://pubmed.ncbi.nlm.nih.gov/39293678/,https://doi.org/10.1016/j.brainres.2024.149242,Iran
+39099195,10.4014/jmb.2403.03021,Journal of microbiology and biotechnology,https://pubmed.ncbi.nlm.nih.gov/39099195/,https://doi.org/10.4014/jmb.2403.03021,Republic of Korea
+27585440,10.1186/s12918-016-0307-y,BMC systems biology,https://pubmed.ncbi.nlm.nih.gov/27585440/,https://doi.org/10.1186/s12918-016-0307-y,USA
+40991989,10.1016/j.biopha.2025.118598,Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie,https://pubmed.ncbi.nlm.nih.gov/40991989/,https://doi.org/10.1016/j.biopha.2025.118598,Republic of Korea
+39344225,10.31083/j.jin2309163,Journal of integrative neuroscience,https://pubmed.ncbi.nlm.nih.gov/39344225/,https://doi.org/10.31083/j.jin2309163,China
+33725748,10.1515/revneuro-2020-0122,Reviews in the neurosciences,https://pubmed.ncbi.nlm.nih.gov/33725748/,https://doi.org/10.1515/revneuro-2020-0122,Malaysia
+41518895,10.1016/j.jneuroim.2026.578853,Journal of neuroimmunology,https://pubmed.ncbi.nlm.nih.gov/41518895/,https://doi.org/10.1016/j.jneuroim.2026.578853,India
+40508160,10.3390/ijms26115351,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/40508160/,https://doi.org/10.3390/ijms26115351,Canada
+30182854,10.2174/1567205015666180904155908,Current Alzheimer research,https://pubmed.ncbi.nlm.nih.gov/30182854/,https://doi.org/10.2174/1567205015666180904155908,Brazil
+39683582,10.3390/nu16234186,Nutrients,https://pubmed.ncbi.nlm.nih.gov/39683582/,https://doi.org/10.3390/nu16234186,Spain
+33050383,10.3390/nu12103082,Nutrients,https://pubmed.ncbi.nlm.nih.gov/33050383/,https://doi.org/10.3390/nu12103082,Spain
+33829390,10.1007/s12031-021-01829-3,Journal of molecular neuroscience : MN,https://pubmed.ncbi.nlm.nih.gov/33829390/,https://doi.org/10.1007/s12031-021-01829-3,India
+39460901,10.1007/s12035-024-04545-2,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/39460901/,https://doi.org/10.1007/s12035-024-04545-2,India
+40374065,10.1016/j.neuroscience.2025.05.021,Neuroscience,https://pubmed.ncbi.nlm.nih.gov/40374065/,https://doi.org/10.1016/j.neuroscience.2025.05.021,India
+40402411,10.1007/s12035-025-05051-9,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/40402411/,https://doi.org/10.1007/s12035-025-05051-9,Qatar
+40491237,10.1002/alz.70330,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/40491237/,https://doi.org/10.1002/alz.70330,United States
+39922231,10.1016/j.arr.2025.102685,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/39922231/,https://doi.org/10.1016/j.arr.2025.102685,India
+27634977,10.1093/nutrit/nuw023,Nutrition reviews,https://pubmed.ncbi.nlm.nih.gov/27634977/,https://doi.org/10.1093/nutrit/nuw023,Spain/Mexico/Puerto Rico/Italy
+36235622,10.3390/nu14193967,Nutrients,https://pubmed.ncbi.nlm.nih.gov/36235622/,https://doi.org/10.3390/nu14193967,Poland
+39775480,10.1007/s12035-024-04685-5,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/39775480/,https://doi.org/10.1007/s12035-024-04685-5,India
+41260033,10.1016/j.micres.2025.128391,Microbiological research,https://pubmed.ncbi.nlm.nih.gov/41260033/,https://doi.org/10.1016/j.micres.2025.128391,China
+35431236,10.3233/JAD-215090,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35431236/,https://doi.org/10.3233/JAD-215090,USA
+36872775,10.3233/JAD-220760,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/36872775/,https://doi.org/10.3233/JAD-220760,Australia
+40565291,10.3390/ijms26125828,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/40565291/,https://doi.org/10.3390/ijms26125828,Spain
+39940416,10.3390/nu17030558,Nutrients,https://pubmed.ncbi.nlm.nih.gov/39940416/,https://doi.org/10.3390/nu17030558,USA/Japan/Republic of Korea
+38068966,10.3390/ijms242316642,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/38068966/,https://doi.org/10.3390/ijms242316642,Japan
+39255391,10.1093/infdis/jiae312,The Journal of infectious diseases,https://pubmed.ncbi.nlm.nih.gov/39255391/,https://doi.org/10.1093/infdis/jiae312,United States
+39799941,10.1159/000543499,Neuroendocrinology,https://pubmed.ncbi.nlm.nih.gov/39799941/,https://doi.org/10.1159/000543499,France
+32352311,10.4155/bio-2020-0066,Bioanalysis,https://pubmed.ncbi.nlm.nih.gov/32352311/,https://doi.org/10.4155/bio-2020-0066,Greece
+38749177,10.1016/j.biopha.2024.116601,Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie,https://pubmed.ncbi.nlm.nih.gov/38749177/,https://doi.org/10.1016/j.biopha.2024.116601,China
+37850544,10.1002/ajmg.b.32959,"American journal of medical genetics. Part B, Neuropsychiatric genetics : the official publication of the International Society of Psychiatric Genetics",https://pubmed.ncbi.nlm.nih.gov/37850544/,https://doi.org/10.1002/ajmg.b.32959,Spain
+39126772,10.1016/j.biopha.2024.117277,Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie,https://pubmed.ncbi.nlm.nih.gov/39126772/,https://doi.org/10.1016/j.biopha.2024.117277,Republic of Korea
+37127846,10.1080/19490976.2023.2206504,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/37127846/,https://doi.org/10.1080/19490976.2023.2206504,United States
+40414630,10.1016/bs.irn.2025.04.005,International review of neurobiology,https://pubmed.ncbi.nlm.nih.gov/40414630/,https://doi.org/10.1016/bs.irn.2025.04.005,Czech Republic/India
+39499489,10.1007/s11030-024-11028-y,Molecular diversity,https://pubmed.ncbi.nlm.nih.gov/39499489/,https://doi.org/10.1007/s11030-024-11028-y,India
+32244729,10.3390/cells9040853,Cells,https://pubmed.ncbi.nlm.nih.gov/32244729/,https://doi.org/10.3390/cells9040853,Korea
+33114170,10.3390/cells9112347,Cells,https://pubmed.ncbi.nlm.nih.gov/33114170/,https://doi.org/10.3390/cells9112347,Italy
+41459734,10.1080/19490976.2025.2605768,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/41459734/,https://doi.org/10.1080/19490976.2025.2605768,China
+37967591,10.1016/j.exger.2023.112332,Experimental gerontology,https://pubmed.ncbi.nlm.nih.gov/37967591/,https://doi.org/10.1016/j.exger.2023.112332,Poland
+41525005,10.1007/s11357-025-02062-1,GeroScience,https://pubmed.ncbi.nlm.nih.gov/41525005/,https://doi.org/10.1007/s11357-025-02062-1,India
+35662119,10.3233/JAD-220076,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35662119/,https://doi.org/10.3233/JAD-220076,China
+37715243,10.1002/mnfr.202300461,Molecular nutrition & food research,https://pubmed.ncbi.nlm.nih.gov/37715243/,https://doi.org/10.1002/mnfr.202300461,India
+38967078,10.2174/0118715273302508240613114103,CNS & neurological disorders drug targets,https://pubmed.ncbi.nlm.nih.gov/38967078/,https://doi.org/10.2174/0118715273302508240613114103,India
+35275534,10.3233/JAD-215411,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35275534/,https://doi.org/10.3233/JAD-215411,China
+34311029,10.1016/j.neuint.2021.105143,Neurochemistry international,https://pubmed.ncbi.nlm.nih.gov/34311029/,https://doi.org/10.1016/j.neuint.2021.105143,Australia
+34841505,,Acta neurologica Taiwanica,https://pubmed.ncbi.nlm.nih.gov/34841505/,,Singapore
+40796700,10.1038/s41398-025-03504-2,Translational psychiatry,https://pubmed.ncbi.nlm.nih.gov/40796700/,https://doi.org/10.1038/s41398-025-03504-2,Sweden/Denmark
+39428437,10.1007/s11274-024-04163-z,World journal of microbiology & biotechnology,https://pubmed.ncbi.nlm.nih.gov/39428437/,https://doi.org/10.1007/s11274-024-04163-z,Malaysia
+34087380,10.1016/j.nbd.2021.105403,Neurobiology of disease,https://pubmed.ncbi.nlm.nih.gov/34087380/,https://doi.org/10.1016/j.nbd.2021.105403,United States of America
+39317889,10.1007/s12035-024-04513-w,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/39317889/,https://doi.org/10.1007/s12035-024-04513-w,China
+35986539,10.2174/1566524023666220819140748,Current molecular medicine,https://pubmed.ncbi.nlm.nih.gov/35986539/,https://doi.org/10.2174/1566524023666220819140748,Iran
+38276546,10.3390/nu16020308,Nutrients,https://pubmed.ncbi.nlm.nih.gov/38276546/,https://doi.org/10.3390/nu16020308,Poland
+31454514,10.1016/j.neuro.2019.08.010,Neurotoxicology,https://pubmed.ncbi.nlm.nih.gov/31454514/,https://doi.org/10.1016/j.neuro.2019.08.010,United States
+29575030,10.1111/lam.12882,Letters in applied microbiology,https://pubmed.ncbi.nlm.nih.gov/29575030/,https://doi.org/10.1111/lam.12882,Spain
+34836233,10.3390/nu13113979,Nutrients,https://pubmed.ncbi.nlm.nih.gov/34836233/,https://doi.org/10.3390/nu13113979,UK
+40011632,10.1038/s41401-025-01475-0,Acta pharmacologica Sinica,https://pubmed.ncbi.nlm.nih.gov/40011632/,https://doi.org/10.1038/s41401-025-01475-0,China
+41516244,10.3390/ijms27010369,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/41516244/,https://doi.org/10.3390/ijms27010369,Kazakhstan/Finland
+35440296,10.2174/1567205019666220419101205,Current Alzheimer research,https://pubmed.ncbi.nlm.nih.gov/35440296/,https://doi.org/10.2174/1567205019666220419101205,Egypt
+31064831,10.1128/mBio.00632-19,mBio,https://pubmed.ncbi.nlm.nih.gov/31064831/,https://doi.org/10.1128/mBio.00632-19,United States
+40902672,10.1016/j.arr.2025.102888,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/40902672/,https://doi.org/10.1016/j.arr.2025.102888,India
+41854019,10.1002/alz.71307,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/41854019/,https://doi.org/10.1002/alz.71307,China
+37399128,10.1111/ene.15961,European journal of neurology,https://pubmed.ncbi.nlm.nih.gov/37399128/,https://doi.org/10.1111/ene.15961,China
+39672482,10.1016/j.physbeh.2024.114778,Physiology & behavior,https://pubmed.ncbi.nlm.nih.gov/39672482/,https://doi.org/10.1016/j.physbeh.2024.114778,USA
+37807406,10.2174/0115680266253465230920114223,Current topics in medicinal chemistry,https://pubmed.ncbi.nlm.nih.gov/37807406/,https://doi.org/10.2174/0115680266253465230920114223,UK
+37738628,10.1093/gerona/glad226,"The journals of gerontology. Series A, Biological sciences and medical sciences",https://pubmed.ncbi.nlm.nih.gov/37738628/,https://doi.org/10.1093/gerona/glad226,USA
+38572865,10.1002/alz.13794,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/38572865/,https://doi.org/10.1002/alz.13794,United States
+38641088,10.1016/j.bbapap.2024.141018,Biochimica et biophysica acta. Proteins and proteomics,https://pubmed.ncbi.nlm.nih.gov/38641088/,https://doi.org/10.1016/j.bbapap.2024.141018,India
+31738402,10.1093/gerona/glz262,"The journals of gerontology. Series A, Biological sciences and medical sciences",https://pubmed.ncbi.nlm.nih.gov/31738402/,https://doi.org/10.1093/gerona/glz262,United States
+40680898,10.1016/j.jsbmb.2025.106836,The Journal of steroid biochemistry and molecular biology,https://pubmed.ncbi.nlm.nih.gov/40680898/,https://doi.org/10.1016/j.jsbmb.2025.106836,India
+41117388,10.1080/1028415X.2025.2565706,Nutritional neuroscience,https://pubmed.ncbi.nlm.nih.gov/41117388/,https://doi.org/10.1080/1028415X.2025.2565706,USA
+41411656,10.1080/19490976.2025.2599525,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/41411656/,https://doi.org/10.1080/19490976.2025.2599525,Mexico
+34024839,10.3233/JAD-210259,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/34024839/,https://doi.org/10.3233/JAD-210259,China
+30902141,10.1016/j.mehy.2019.02.044,Medical hypotheses,https://pubmed.ncbi.nlm.nih.gov/30902141/,https://doi.org/10.1016/j.mehy.2019.02.044,Israel
+40709497,10.1111/1750-3841.70037,Journal of food science,https://pubmed.ncbi.nlm.nih.gov/40709497/,https://doi.org/10.1111/1750-3841.70037,China
+41460655,10.1177/13872877251407700,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/41460655/,https://doi.org/10.1177/13872877251407700,Nigeria/Thailand
+39531305,,Advances in gerontology = Uspekhi gerontologii,https://pubmed.ncbi.nlm.nih.gov/39531305/,,Russian Federation
+40254847,10.1021/acs.jafc.5c01042,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/40254847/,https://doi.org/10.1021/acs.jafc.5c01042,China
+36070704,10.1159/000526947,Neuro-degenerative diseases,https://pubmed.ncbi.nlm.nih.gov/36070704/,https://doi.org/10.1159/000526947,Thailand
+41392395,10.1002/cns.70703,CNS neuroscience & therapeutics,https://pubmed.ncbi.nlm.nih.gov/41392395/,https://doi.org/10.1002/cns.70703,Italy
+30657587,10.26355/eurrev_201901_16791,European review for medical and pharmacological sciences,https://pubmed.ncbi.nlm.nih.gov/30657587/,https://doi.org/10.26355/eurrev_201901_16791,Italy
+35275547,10.3233/JAD-220018,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35275547/,https://doi.org/10.3233/JAD-220018,Hungary
+35180112,10.3233/JAD-215141,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35180112/,https://doi.org/10.3233/JAD-215141,Japan
+39745486,10.1021/acs.jafc.4c09878,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/39745486/,https://doi.org/10.1021/acs.jafc.4c09878,China
+37823531,10.1021/acschemneuro.3c00418,ACS chemical neuroscience,https://pubmed.ncbi.nlm.nih.gov/37823531/,https://doi.org/10.1021/acschemneuro.3c00418,Iran
+39562408,10.1007/s11357-024-01432-5,GeroScience,https://pubmed.ncbi.nlm.nih.gov/39562408/,https://doi.org/10.1007/s11357-024-01432-5,India/USA
+40984004,10.1177/13872877251372945,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/40984004/,https://doi.org/10.1177/13872877251372945,China
+41009744,10.3390/ijms26189178,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/41009744/,https://doi.org/10.3390/ijms26189178,Croatia
+35301004,10.1016/j.ijbiomac.2022.03.065,International journal of biological macromolecules,https://pubmed.ncbi.nlm.nih.gov/35301004/,https://doi.org/10.1016/j.ijbiomac.2022.03.065,China
+40314812,10.1007/s00259-025-07299-8,European journal of nuclear medicine and molecular imaging,https://pubmed.ncbi.nlm.nih.gov/40314812/,https://doi.org/10.1007/s00259-025-07299-8,Italy
+40685037,10.1016/j.ijbiomac.2025.146160,International journal of biological macromolecules,https://pubmed.ncbi.nlm.nih.gov/40685037/,https://doi.org/10.1016/j.ijbiomac.2025.146160,China
+39012446,10.1007/s12035-024-04343-w,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/39012446/,https://doi.org/10.1007/s12035-024-04343-w,Russia/United States/Mexico
+40420691,10.1177/13872877251345157,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/40420691/,https://doi.org/10.1177/13872877251345157,Italy
+35180124,10.3233/JAD-215495,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35180124/,https://doi.org/10.3233/JAD-215495,China
+30136260,10.1007/s12275-018-8297-7,"Journal of microbiology (Seoul, Korea)",https://pubmed.ncbi.nlm.nih.gov/30136260/,https://doi.org/10.1007/s12275-018-8297-7,Japan
+41527485,10.1002/alz.71021,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/41527485/,https://doi.org/10.1002/alz.71021,United States
+29594967,10.1007/s10620-018-5030-7,Digestive diseases and sciences,https://pubmed.ncbi.nlm.nih.gov/29594967/,https://doi.org/10.1007/s10620-018-5030-7,"Chile, United States"
+34669122,10.1007/s11064-021-03467-y,Neurochemical research,https://pubmed.ncbi.nlm.nih.gov/34669122/,https://doi.org/10.1007/s11064-021-03467-y,USA
+40806482,10.3390/ijms26157352,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/40806482/,https://doi.org/10.3390/ijms26157352,Italy
+36468884,10.1128/mbio.01794-22,mBio,https://pubmed.ncbi.nlm.nih.gov/36468884/,https://doi.org/10.1128/mbio.01794-22,United States
+41365116,10.1016/j.biopha.2025.118861,Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie,https://pubmed.ncbi.nlm.nih.gov/41365116/,https://doi.org/10.1016/j.biopha.2025.118861,India
+36928985,10.1007/s00203-023-03466-3,Archives of microbiology,https://pubmed.ncbi.nlm.nih.gov/36928985/,https://doi.org/10.1007/s00203-023-03466-3,China
+40258729,10.1097/MD.0000000000042100,Medicine,https://pubmed.ncbi.nlm.nih.gov/40258729/,https://doi.org/10.1097/MD.0000000000042100,Uganda
+33280888,10.1016/j.neurobiolaging.2020.10.022,Neurobiology of aging,https://pubmed.ncbi.nlm.nih.gov/33280888/,https://doi.org/10.1016/j.neurobiolaging.2020.10.022,China
+40086611,10.1016/j.phrs.2025.107693,Pharmacological research,https://pubmed.ncbi.nlm.nih.gov/40086611/,https://doi.org/10.1016/j.phrs.2025.107693,USA
+40429881,10.3390/ijms26104735,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/40429881/,https://doi.org/10.3390/ijms26104735,Germany
+41568738,10.1002/alz.71023,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/41568738/,https://doi.org/10.1002/alz.71023,USA
+41273231,10.1002/alz.70877,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/41273231/,https://doi.org/10.1002/alz.70877,United States
+32949638,10.1016/j.pnpbp.2020.110112,Progress in neuro-psychopharmacology & biological psychiatry,https://pubmed.ncbi.nlm.nih.gov/32949638/,https://doi.org/10.1016/j.pnpbp.2020.110112,India
+40796226,10.1152/ajpgi.00097.2025,American journal of physiology. Gastrointestinal and liver physiology,https://pubmed.ncbi.nlm.nih.gov/40796226/,https://doi.org/10.1152/ajpgi.00097.2025,United States
+27911317,10.3233/JAD-160884,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/27911317/,https://doi.org/10.3233/JAD-160884,
+33814442,10.3233/JAD-201497,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/33814442/,https://doi.org/10.3233/JAD-201497,China
+36093178,10.3389/fcimb.2022.942460,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/36093178/,https://doi.org/10.3389/fcimb.2022.942460,China
+34836123,10.3390/nu13113868,Nutrients,https://pubmed.ncbi.nlm.nih.gov/34836123/,https://doi.org/10.3390/nu13113868,Spain/Italy
+39519025,10.3390/ijms252111472,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39519025/,https://doi.org/10.3390/ijms252111472,China
+30101706,10.2174/1389200219666180813144834,Current Alzheimer research,https://pubmed.ncbi.nlm.nih.gov/30101706/,https://doi.org/10.2174/1389200219666180813144834,Austria
+39801363,10.1111/gbb.70012,"Genes, brain, and behavior",https://pubmed.ncbi.nlm.nih.gov/39801363/,https://doi.org/10.1111/gbb.70012,Switzerland
+38953237,10.1080/1028415X.2024.2359868,Nutritional neuroscience,https://pubmed.ncbi.nlm.nih.gov/38953237/,https://doi.org/10.1080/1028415X.2024.2359868,Tunisia/Indonesia/USA/Australia
+33347668,10.1002/biof.1703,"BioFactors (Oxford, England)",https://pubmed.ncbi.nlm.nih.gov/33347668/,https://doi.org/10.1002/biof.1703,USA/South Korea
+38179773,10.31083/j.fbl2812355,Frontiers in bioscience (Landmark edition),https://pubmed.ncbi.nlm.nih.gov/38179773/,https://doi.org/10.31083/j.fbl2812355,UK
+40583505,10.1089/jmf.2024.k.0267,Journal of medicinal food,https://pubmed.ncbi.nlm.nih.gov/40583505/,https://doi.org/10.1089/jmf.2024.k.0267,Republic of Korea
+40362907,10.3390/nu17091597,Nutrients,https://pubmed.ncbi.nlm.nih.gov/40362907/,https://doi.org/10.3390/nu17091597,United States
+40901808,10.1371/journal.pone.0330859,PloS one,https://pubmed.ncbi.nlm.nih.gov/40901808/,https://doi.org/10.1371/journal.pone.0330859,Argentina/United States of America/Canada
+41299728,10.1186/s13041-025-01263-1,Molecular brain,https://pubmed.ncbi.nlm.nih.gov/41299728/,https://doi.org/10.1186/s13041-025-01263-1,Iran/Turkey
+27604604,10.2174/1381612822666160907093807,Current pharmaceutical design,https://pubmed.ncbi.nlm.nih.gov/27604604/,https://doi.org/10.2174/1381612822666160907093807,Brazil
+34602468,10.3233/JAD-210316,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/34602468/,https://doi.org/10.3233/JAD-210316,Germany
+31237989,10.1002/mnfr.201900326,Molecular nutrition & food research,https://pubmed.ncbi.nlm.nih.gov/31237989/,https://doi.org/10.1002/mnfr.201900326,China
+34827650,10.3390/biom11111652,Biomolecules,https://pubmed.ncbi.nlm.nih.gov/34827650/,https://doi.org/10.3390/biom11111652,Italy
+34384375,10.1186/s12866-021-02286-z,BMC microbiology,https://pubmed.ncbi.nlm.nih.gov/34384375/,https://doi.org/10.1186/s12866-021-02286-z,China
+32089232,10.1016/bs.apha.2019.10.005,"Advances in pharmacology (San Diego, Calif.)",https://pubmed.ncbi.nlm.nih.gov/32089232/,https://doi.org/10.1016/bs.apha.2019.10.005,China
+31561379,10.3233/JAD-190873,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/31561379/,https://doi.org/10.3233/JAD-190873,USA
+41747877,10.1016/j.mcn.2026.104075,Molecular and cellular neurosciences,https://pubmed.ncbi.nlm.nih.gov/41747877/,https://doi.org/10.1016/j.mcn.2026.104075,India
+28744452,10.3389/fcimb.2017.00318,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/28744452/,https://doi.org/10.3389/fcimb.2017.00318,United States
+36001607,10.1371/journal.pone.0273036,PloS one,https://pubmed.ncbi.nlm.nih.gov/36001607/,https://doi.org/10.1371/journal.pone.0273036,Italy
+36736919,10.1016/j.mad.2023.111787,Mechanisms of ageing and development,https://pubmed.ncbi.nlm.nih.gov/36736919/,https://doi.org/10.1016/j.mad.2023.111787,Singapore/USA
+33610085,10.1016/j.jphotobiol.2021.112152,"Journal of photochemistry and photobiology. B, Biology",https://pubmed.ncbi.nlm.nih.gov/33610085/,https://doi.org/10.1016/j.jphotobiol.2021.112152,China
+34924372,10.3233/JAD-210464,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/34924372/,https://doi.org/10.3233/JAD-210464,USA
+30816709,10.1021/acs.jafc.8b07313,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/30816709/,https://doi.org/10.1021/acs.jafc.8b07313,China
+38788075,10.3233/JAD-240082,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/38788075/,https://doi.org/10.3233/JAD-240082,China
+41114585,10.1128/msphere.00429-25,mSphere,https://pubmed.ncbi.nlm.nih.gov/41114585/,https://doi.org/10.1128/msphere.00429-25,United States
+33523001,10.3233/JAD-201040,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/33523001/,https://doi.org/10.3233/JAD-201040,China
+29587458,10.3390/nu10040410,Nutrients,https://pubmed.ncbi.nlm.nih.gov/29587458/,https://doi.org/10.3390/nu10040410,USA
+33141510,10.1002/mnfr.202000660,Molecular nutrition & food research,https://pubmed.ncbi.nlm.nih.gov/33141510/,https://doi.org/10.1002/mnfr.202000660,China
+34500036,10.1016/j.bbi.2021.09.002,"Brain, behavior, and immunity",https://pubmed.ncbi.nlm.nih.gov/34500036/,https://doi.org/10.1016/j.bbi.2021.09.002,Republic of Korea
+39089595,10.1016/j.fitote.2024.106150,Fitoterapia,https://pubmed.ncbi.nlm.nih.gov/39089595/,https://doi.org/10.1016/j.fitote.2024.106150,China
+35432583,10.1155/2022/1527159,Computational and mathematical methods in medicine,https://pubmed.ncbi.nlm.nih.gov/35432583/,https://doi.org/10.1155/2022/1527159,China
+41520466,10.1016/j.biopha.2026.118999,Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie,https://pubmed.ncbi.nlm.nih.gov/41520466/,https://doi.org/10.1016/j.biopha.2026.118999,Botswana/Iraq
+31461505,10.1371/journal.pone.0221828,PloS one,https://pubmed.ncbi.nlm.nih.gov/31461505/,https://doi.org/10.1371/journal.pone.0221828,United States
+38529601,10.2174/0115672050303878240319054149,Current Alzheimer research,https://pubmed.ncbi.nlm.nih.gov/38529601/,https://doi.org/10.2174/0115672050303878240319054149,China
+41269303,10.1007/s00248-025-02662-6,Microbial ecology,https://pubmed.ncbi.nlm.nih.gov/41269303/,https://doi.org/10.1007/s00248-025-02662-6,China
+33492296,10.3233/JAD-201367,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/33492296/,https://doi.org/10.3233/JAD-201367,Mexico
+39603488,10.1016/j.expneurol.2024.115070,Experimental neurology,https://pubmed.ncbi.nlm.nih.gov/39603488/,https://doi.org/10.1016/j.expneurol.2024.115070,China
+35766370,10.1097/SLA.0000000000005489,Annals of surgery,https://pubmed.ncbi.nlm.nih.gov/35766370/,https://doi.org/10.1097/SLA.0000000000005489,China
+38216726,10.1038/s41380-023-02400-9,Molecular psychiatry,https://pubmed.ncbi.nlm.nih.gov/38216726/,https://doi.org/10.1038/s41380-023-02400-9,USA
+38076462,10.3389/fcimb.2023.1323674,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/38076462/,https://doi.org/10.3389/fcimb.2023.1323674,China
+37897083,10.1080/10408398.2023.2272769,Critical reviews in food science and nutrition,https://pubmed.ncbi.nlm.nih.gov/37897083/,https://doi.org/10.1080/10408398.2023.2272769,China
+39064687,10.3390/nu16142244,Nutrients,https://pubmed.ncbi.nlm.nih.gov/39064687/,https://doi.org/10.3390/nu16142244,Poland
+35164860,10.1186/s13195-022-00977-x,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/35164860/,https://doi.org/10.1186/s13195-022-00977-x,China
+41524809,10.1007/s10522-025-10384-y,Biogerontology,https://pubmed.ncbi.nlm.nih.gov/41524809/,https://doi.org/10.1007/s10522-025-10384-y,India
+33869072,10.3389/fcimb.2021.592842,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/33869072/,https://doi.org/10.3389/fcimb.2021.592842,China
+36235612,10.3390/nu14193959,Nutrients,https://pubmed.ncbi.nlm.nih.gov/36235612/,https://doi.org/10.3390/nu14193959,China
+33466861,10.3390/nu13010228,Nutrients,https://pubmed.ncbi.nlm.nih.gov/33466861/,https://doi.org/10.3390/nu13010228,China
+38452948,10.1016/j.nbd.2024.106464,Neurobiology of disease,https://pubmed.ncbi.nlm.nih.gov/38452948/,https://doi.org/10.1016/j.nbd.2024.106464,Japan
+33244960,10.17116/jnevro202012010160,Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova,https://pubmed.ncbi.nlm.nih.gov/33244960/,https://doi.org/10.17116/jnevro202012010160,Russia
+29376868,10.3233/JAD-170764,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/29376868/,https://doi.org/10.3233/JAD-170764,USA/France
+32727612,10.1186/s40478-020-00988-5,Acta neuropathologica communications,https://pubmed.ncbi.nlm.nih.gov/32727612/,https://doi.org/10.1186/s40478-020-00988-5,Germany
+38339197,10.3390/ijms25031906,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/38339197/,https://doi.org/10.3390/ijms25031906,Germany
+34318994,10.1002/mnfr.202100380,Molecular nutrition & food research,https://pubmed.ncbi.nlm.nih.gov/34318994/,https://doi.org/10.1002/mnfr.202100380,Italy
+33556539,10.1016/j.nbd.2021.105292,Neurobiology of disease,https://pubmed.ncbi.nlm.nih.gov/33556539/,https://doi.org/10.1016/j.nbd.2021.105292,United States
+32032696,10.1016/j.pnpbp.2020.109884,Progress in neuro-psychopharmacology & biological psychiatry,https://pubmed.ncbi.nlm.nih.gov/32032696/,https://doi.org/10.1016/j.pnpbp.2020.109884,China
+41593789,10.1186/s13293-026-00834-8,Biology of sex differences,https://pubmed.ncbi.nlm.nih.gov/41593789/,https://doi.org/10.1186/s13293-026-00834-8,Canada
+30915725,10.26355/eurrev_201903_17218,European review for medical and pharmacological sciences,https://pubmed.ncbi.nlm.nih.gov/30915725/,https://doi.org/10.26355/eurrev_201903_17218,Switzerland
+41738482,10.1080/17460913.2026.2635070,Future microbiology,https://pubmed.ncbi.nlm.nih.gov/41738482/,https://doi.org/10.1080/17460913.2026.2635070,China
+34569963,10.3233/JAD-215004,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/34569963/,https://doi.org/10.3233/JAD-215004,USA
+32321934,10.1038/s41387-020-0115-8,Nutrition & diabetes,https://pubmed.ncbi.nlm.nih.gov/32321934/,https://doi.org/10.1038/s41387-020-0115-8,China
+41591395,10.1093/lambio/ovag010,Letters in applied microbiology,https://pubmed.ncbi.nlm.nih.gov/41591395/,https://doi.org/10.1093/lambio/ovag010,Iran
+41160510,10.1371/journal.pone.0332801,PloS one,https://pubmed.ncbi.nlm.nih.gov/41160510/,https://doi.org/10.1371/journal.pone.0332801,Japan
+39927883,10.18632/aging.206200,Aging,https://pubmed.ncbi.nlm.nih.gov/39927883/,https://doi.org/10.18632/aging.206200,India
+41596255,10.3390/ijms27020604,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/41596255/,https://doi.org/10.3390/ijms27020604,China
+41678917,10.1016/j.phymed.2026.157919,Phytomedicine : international journal of phytotherapy and phytopharmacology,https://pubmed.ncbi.nlm.nih.gov/41678917/,https://doi.org/10.1016/j.phymed.2026.157919,China
+41841008,10.1155/np/6718671,Neural plasticity,https://pubmed.ncbi.nlm.nih.gov/41841008/,https://doi.org/10.1155/np/6718671,China
+29095058,10.1080/14737175.2018.1400909,Expert review of neurotherapeutics,https://pubmed.ncbi.nlm.nih.gov/29095058/,https://doi.org/10.1080/14737175.2018.1400909,USA/Japan/Italy
+41527932,10.1080/19490976.2026.2614030,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/41527932/,https://doi.org/10.1080/19490976.2026.2614030,United Kingdom
+31808182,10.1002/med.21653,Medicinal research reviews,https://pubmed.ncbi.nlm.nih.gov/31808182/,https://doi.org/10.1002/med.21653,China/United States
+41525820,10.1016/j.neuro.2026.103390,Neurotoxicology,https://pubmed.ncbi.nlm.nih.gov/41525820/,https://doi.org/10.1016/j.neuro.2026.103390,Spain
+32861197,10.1016/j.ebiom.2020.102950,EBioMedicine,https://pubmed.ncbi.nlm.nih.gov/32861197/,https://doi.org/10.1016/j.ebiom.2020.102950,United States
+40071377,10.62641/aep.v53i2.1682,Actas espanolas de psiquiatria,https://pubmed.ncbi.nlm.nih.gov/40071377/,https://doi.org/10.62641/aep.v53i2.1682,China
+39000220,10.3390/ijms25137115,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39000220/,https://doi.org/10.3390/ijms25137115,Italy
+41604700,10.1021/acs.jafc.5c11423,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/41604700/,https://doi.org/10.1021/acs.jafc.5c11423,People's Republic of China
+41594560,10.3390/biom16010018,Biomolecules,https://pubmed.ncbi.nlm.nih.gov/41594560/,https://doi.org/10.3390/biom16010018,Australia
+41599807,10.3390/nu18020193,Nutrients,https://pubmed.ncbi.nlm.nih.gov/41599807/,https://doi.org/10.3390/nu18020193,Italy
+41589469,10.1177/13872877251412234,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/41589469/,https://doi.org/10.1177/13872877251412234,China
+41334604,10.1002/jsfa.70361,Journal of the science of food and agriculture,https://pubmed.ncbi.nlm.nih.gov/41334604/,https://doi.org/10.1002/jsfa.70361,China
+41579928,10.1016/j.neuroscience.2026.01.021,Neuroscience,https://pubmed.ncbi.nlm.nih.gov/41579928/,https://doi.org/10.1016/j.neuroscience.2026.01.021,China
+39255397,10.1093/infdis/jiae165,The Journal of infectious diseases,https://pubmed.ncbi.nlm.nih.gov/39255397/,https://doi.org/10.1093/infdis/jiae165,United States
+38632152,10.1007/s12035-024-04168-7,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/38632152/,https://doi.org/10.1007/s12035-024-04168-7,China
+37793482,10.1016/j.lfs.2023.122132,Life sciences,https://pubmed.ncbi.nlm.nih.gov/37793482/,https://doi.org/10.1016/j.lfs.2023.122132,Spain
+30040725,10.3233/JAD-180319,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/30040725/,https://doi.org/10.3233/JAD-180319,
+31340904,10.1016/j.nrl.2019.03.017,Neurologia,https://pubmed.ncbi.nlm.nih.gov/31340904/,https://doi.org/10.1016/j.nrl.2019.03.017,España
+41151745,10.1016/j.brainres.2025.150009,Brain research,https://pubmed.ncbi.nlm.nih.gov/41151745/,https://doi.org/10.1016/j.brainres.2025.150009,China
+33551257,10.1016/j.nutres.2020.12.010,"Nutrition research (New York, N.Y.)",https://pubmed.ncbi.nlm.nih.gov/33551257/,https://doi.org/10.1016/j.nutres.2020.12.010,Republic of Korea
+38612872,10.3390/ijms25074062,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/38612872/,https://doi.org/10.3390/ijms25074062,China
+40013501,10.1097/YCO.0000000000000989,Current opinion in psychiatry,https://pubmed.ncbi.nlm.nih.gov/40013501/,https://doi.org/10.1097/YCO.0000000000000989,Australia
+41508224,10.19540/j.cnki.cjcmm.20250618.501,Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica,https://pubmed.ncbi.nlm.nih.gov/41508224/,https://doi.org/10.19540/j.cnki.cjcmm.20250618.501,China
+38542764,10.3390/nu16060852,Nutrients,https://pubmed.ncbi.nlm.nih.gov/38542764/,https://doi.org/10.3390/nu16060852,Poland
+35731901,10.1002/pmic.202100324,Proteomics,https://pubmed.ncbi.nlm.nih.gov/35731901/,https://doi.org/10.1002/pmic.202100324,China
+38246956,10.1038/s41598-024-52246-6,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/38246956/,https://doi.org/10.1038/s41598-024-52246-6,United States
+41814803,10.19540/j.cnki.cjcmm.20250725.704,Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica,https://pubmed.ncbi.nlm.nih.gov/41814803/,https://doi.org/10.19540/j.cnki.cjcmm.20250725.704,China
+37849234,10.1093/brain/awad303,Brain : a journal of neurology,https://pubmed.ncbi.nlm.nih.gov/37849234/,https://doi.org/10.1093/brain/awad303,Ireland
+28035935,10.3233/JAD-160926,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/28035935/,https://doi.org/10.3233/JAD-160926,Germany
+36189686,10.1111/jnc.15701,Journal of neurochemistry,https://pubmed.ncbi.nlm.nih.gov/36189686/,https://doi.org/10.1111/jnc.15701,China
+31488883,10.1038/s41422-019-0227-7,Cell research,https://pubmed.ncbi.nlm.nih.gov/31488883/,https://doi.org/10.1038/s41422-019-0227-7,United States
+34478848,10.1016/j.nbd.2021.105495,Neurobiology of disease,https://pubmed.ncbi.nlm.nih.gov/34478848/,https://doi.org/10.1016/j.nbd.2021.105495,Spain/Ireland
+40307740,10.1186/s12883-025-04207-3,BMC neurology,https://pubmed.ncbi.nlm.nih.gov/40307740/,https://doi.org/10.1186/s12883-025-04207-3,China
+28937600,10.3390/nu9101053,Nutrients,https://pubmed.ncbi.nlm.nih.gov/28937600/,https://doi.org/10.3390/nu9101053,Italy
+38178103,10.1186/s12974-023-02999-0,Journal of neuroinflammation,https://pubmed.ncbi.nlm.nih.gov/38178103/,https://doi.org/10.1186/s12974-023-02999-0,China
+38372395,10.1002/jsfa.13394,Journal of the science of food and agriculture,https://pubmed.ncbi.nlm.nih.gov/38372395/,https://doi.org/10.1002/jsfa.13394,China
+35599486,10.3233/JAD-220101,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35599486/,https://doi.org/10.3233/JAD-220101,China
+33536656,10.1038/d41586-021-00260-3,Nature,https://pubmed.ncbi.nlm.nih.gov/33536656/,https://doi.org/10.1038/d41586-021-00260-3,
+35187594,10.1007/s00213-022-06096-7,Psychopharmacology,https://pubmed.ncbi.nlm.nih.gov/35187594/,https://doi.org/10.1007/s00213-022-06096-7,China
+32706398,10.1113/JP280336,The Journal of physiology,https://pubmed.ncbi.nlm.nih.gov/32706398/,https://doi.org/10.1113/JP280336,Germany
+39939193,10.1016/j.tjpad.2025.100086,The journal of prevention of Alzheimer's disease,https://pubmed.ncbi.nlm.nih.gov/39939193/,https://doi.org/10.1016/j.tjpad.2025.100086,United States
+38365827,10.1186/s13024-023-00700-w,Molecular neurodegeneration,https://pubmed.ncbi.nlm.nih.gov/38365827/,https://doi.org/10.1186/s13024-023-00700-w,United States
+31327302,10.1080/09168451.2019.1644149,"Bioscience, biotechnology, and biochemistry",https://pubmed.ncbi.nlm.nih.gov/31327302/,https://doi.org/10.1080/09168451.2019.1644149,Japan
+38897732,10.1136/gutjnl-2024-332677,Gut,https://pubmed.ncbi.nlm.nih.gov/38897732/,https://doi.org/10.1136/gutjnl-2024-332677,Austria/Belgium
+35811234,10.1016/j.clnu.2022.06.029,"Clinical nutrition (Edinburgh, Scotland)",https://pubmed.ncbi.nlm.nih.gov/35811234/,https://doi.org/10.1016/j.clnu.2022.06.029,Italy
+33325386,10.3233/JAD-201106,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/33325386/,https://doi.org/10.3233/JAD-201106,Spain
+40839108,10.1007/s00294-025-01319-8,Current genetics,https://pubmed.ncbi.nlm.nih.gov/40839108/,https://doi.org/10.1007/s00294-025-01319-8,USA/India
+38684238,10.1136/gutjnl-2023-331622,Gut,https://pubmed.ncbi.nlm.nih.gov/38684238/,https://doi.org/10.1136/gutjnl-2023-331622,Germany
+36017397,10.1155/2022/4806163,BioMed research international,https://pubmed.ncbi.nlm.nih.gov/36017397/,https://doi.org/10.1155/2022/4806163,China
+41293984,10.1080/19490976.2025.2589493,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/41293984/,https://doi.org/10.1080/19490976.2025.2589493,People's Republic of China
+37845499,10.1038/s41380-023-02287-6,Molecular psychiatry,https://pubmed.ncbi.nlm.nih.gov/37845499/,https://doi.org/10.1038/s41380-023-02287-6,Japan
+39426329,10.1016/j.parkreldis.2024.107176,Parkinsonism & related disorders,https://pubmed.ncbi.nlm.nih.gov/39426329/,https://doi.org/10.1016/j.parkreldis.2024.107176,USA
+32661309,10.1038/s41422-020-0377-7,Cell research,https://pubmed.ncbi.nlm.nih.gov/32661309/,https://doi.org/10.1038/s41422-020-0377-7,China
+31282801,10.1080/08820139.2018.1552392,Immunological investigations,https://pubmed.ncbi.nlm.nih.gov/31282801/,https://doi.org/10.1080/08820139.2018.1552392,USA
+32632254,10.1038/s41422-020-0344-3,Cell research,https://pubmed.ncbi.nlm.nih.gov/32632254/,https://doi.org/10.1038/s41422-020-0344-3,China
+31819070,10.1038/s41598-019-54461-y,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/31819070/,https://doi.org/10.1038/s41598-019-54461-y,United States
+40501283,10.1177/13872877251337773,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/40501283/,https://doi.org/10.1177/13872877251337773,Italy
+41292400,10.1111/joim.70046,Journal of internal medicine,https://pubmed.ncbi.nlm.nih.gov/41292400/,https://doi.org/10.1111/joim.70046,Sweden
+30337152,10.1016/j.jalz.2018.08.012,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/30337152/,https://doi.org/10.1016/j.jalz.2018.08.012,United States
+36827280,10.1371/journal.pone.0280211,PloS one,https://pubmed.ncbi.nlm.nih.gov/36827280/,https://doi.org/10.1371/journal.pone.0280211,United States
+37254223,10.1186/s13195-023-01218-5,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/37254223/,https://doi.org/10.1186/s13195-023-01218-5,Italy
+32310171,10.3233/JAD-191328,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/32310171/,https://doi.org/10.3233/JAD-191328,United States
+35950713,10.1111/odi.14348,Oral diseases,https://pubmed.ncbi.nlm.nih.gov/35950713/,https://doi.org/10.1111/odi.14348,Taiwan
+35689551,10.1002/jcla.24483,Journal of clinical laboratory analysis,https://pubmed.ncbi.nlm.nih.gov/35689551/,https://doi.org/10.1002/jcla.24483,Iran
+32239209,10.1093/femsle/fnaa048,FEMS microbiology letters,https://pubmed.ncbi.nlm.nih.gov/32239209/,https://doi.org/10.1093/femsle/fnaa048,China
+36279229,10.17116/jnevro202212210157,Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova,https://pubmed.ncbi.nlm.nih.gov/36279229/,https://doi.org/10.17116/jnevro202212210157,Russia
+38908272,10.1016/j.envint.2024.108806,Environment international,https://pubmed.ncbi.nlm.nih.gov/38908272/,https://doi.org/10.1016/j.envint.2024.108806,China
+35807841,10.3390/nu14132661,Nutrients,https://pubmed.ncbi.nlm.nih.gov/35807841/,https://doi.org/10.3390/nu14132661,Switzerland
+37605096,10.1007/s12035-023-03513-6,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/37605096/,https://doi.org/10.1007/s12035-023-03513-6,Germany
+38097171,10.1016/j.jare.2023.12.010,Journal of advanced research,https://pubmed.ncbi.nlm.nih.gov/38097171/,https://doi.org/10.1016/j.jare.2023.12.010,Republic of Korea/United States
+39984934,10.1186/s12944-025-02477-x,Lipids in health and disease,https://pubmed.ncbi.nlm.nih.gov/39984934/,https://doi.org/10.1186/s12944-025-02477-x,China
+40446775,10.1016/j.jocn.2025.111354,Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia,https://pubmed.ncbi.nlm.nih.gov/40446775/,https://doi.org/10.1016/j.jocn.2025.111354,Spain/Italy/Lebanon
+35715821,10.1186/s13024-022-00548-6,Molecular neurodegeneration,https://pubmed.ncbi.nlm.nih.gov/35715821/,https://doi.org/10.1186/s13024-022-00548-6,United Kingdom
+41534821,10.1016/j.brainres.2026.150167,Brain research,https://pubmed.ncbi.nlm.nih.gov/41534821/,https://doi.org/10.1016/j.brainres.2026.150167,Brazil
+29559675,10.1038/s41598-018-23261-1,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/29559675/,https://doi.org/10.1038/s41598-018-23261-1,Italy/Spain
+34411603,10.1016/j.mad.2021.111560,Mechanisms of ageing and development,https://pubmed.ncbi.nlm.nih.gov/34411603/,https://doi.org/10.1016/j.mad.2021.111560,China
+41683463,10.3390/molecules31030486,"Molecules (Basel, Switzerland)",https://pubmed.ncbi.nlm.nih.gov/41683463/,https://doi.org/10.3390/molecules31030486,United States
+36990042,10.1016/j.gerinurse.2023.03.006,"Geriatric nursing (New York, N.Y.)",https://pubmed.ncbi.nlm.nih.gov/36990042/,https://doi.org/10.1016/j.gerinurse.2023.03.006,China
+40817120,10.1038/s41598-025-15355-4,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/40817120/,https://doi.org/10.1038/s41598-025-15355-4,Iran
+32058266,10.1016/j.parkreldis.2020.01.009,Parkinsonism & related disorders,https://pubmed.ncbi.nlm.nih.gov/32058266/,https://doi.org/10.1016/j.parkreldis.2020.01.009,United States
+31852995,10.1038/s41598-019-55851-y,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/31852995/,https://doi.org/10.1038/s41598-019-55851-y,Japan
+29734664,10.3390/nu10050564,Nutrients,https://pubmed.ncbi.nlm.nih.gov/29734664/,https://doi.org/10.3390/nu10050564,Korea
+41475286,10.1016/j.intimp.2025.116127,International immunopharmacology,https://pubmed.ncbi.nlm.nih.gov/41475286/,https://doi.org/10.1016/j.intimp.2025.116127,China
+32969239,10.1177/1533317520960873,American journal of Alzheimer's disease and other dementias,https://pubmed.ncbi.nlm.nih.gov/32969239/,https://doi.org/10.1177/1533317520960873,USA
+40987427,10.1016/j.physbeh.2025.115112,Physiology & behavior,https://pubmed.ncbi.nlm.nih.gov/40987427/,https://doi.org/10.1016/j.physbeh.2025.115112,Taiwan
+38319476,10.1007/s10787-023-01427-2,Inflammopharmacology,https://pubmed.ncbi.nlm.nih.gov/38319476/,https://doi.org/10.1007/s10787-023-01427-2,Iran
+38201846,10.3390/nu16010016,Nutrients,https://pubmed.ncbi.nlm.nih.gov/38201846/,https://doi.org/10.3390/nu16010016,Taiwan
+35213381,10.3233/JAD-215653,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35213381/,https://doi.org/10.3233/JAD-215653,Japan
+36871788,10.1016/j.neuropharm.2023.109478,Neuropharmacology,https://pubmed.ncbi.nlm.nih.gov/36871788/,https://doi.org/10.1016/j.neuropharm.2023.109478,India
+35147544,10.3233/JAD-215493,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/35147544/,https://doi.org/10.3233/JAD-215493,Italy
+39940249,10.3390/nu17030391,Nutrients,https://pubmed.ncbi.nlm.nih.gov/39940249/,https://doi.org/10.3390/nu17030391,Spain
+34214643,10.1016/j.arr.2021.101397,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/34214643/,https://doi.org/10.1016/j.arr.2021.101397,Poland
+38752697,10.1002/ana.26963,Annals of neurology,https://pubmed.ncbi.nlm.nih.gov/38752697/,https://doi.org/10.1002/ana.26963,China
+34379627,10.1371/journal.pone.0253216,PloS one,https://pubmed.ncbi.nlm.nih.gov/34379627/,https://doi.org/10.1371/journal.pone.0253216,United States of America/France
+38561809,10.1186/s13024-024-00722-y,Molecular neurodegeneration,https://pubmed.ncbi.nlm.nih.gov/38561809/,https://doi.org/10.1186/s13024-024-00722-y,United Kingdom/Luxembourg
+37284896,10.1007/s00210-023-02554-x,Naunyn-Schmiedeberg's archives of pharmacology,https://pubmed.ncbi.nlm.nih.gov/37284896/,https://doi.org/10.1007/s00210-023-02554-x,India
+34569965,10.3233/JAD-215031,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/34569965/,https://doi.org/10.3233/JAD-215031,Japan
+39868840,10.1002/alz.14547,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/39868840/,https://doi.org/10.1002/alz.14547,China
+36747101,10.1038/d41586-023-00261-4,Nature,https://pubmed.ncbi.nlm.nih.gov/36747101/,https://doi.org/10.1038/d41586-023-00261-4,United States
+36604305,10.1002/cmdc.202200654,ChemMedChem,https://pubmed.ncbi.nlm.nih.gov/36604305/,https://doi.org/10.1002/cmdc.202200654,India
+38197252,10.1080/21505594.2024.2303853,Virulence,https://pubmed.ncbi.nlm.nih.gov/38197252/,https://doi.org/10.1080/21505594.2024.2303853,India
+41096712,10.3390/ijms26199444,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/41096712/,https://doi.org/10.3390/ijms26199444,Russia
+41160464,10.1177/13872877251391820,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/41160464/,https://doi.org/10.1177/13872877251391820,South Korea
+40386988,10.1002/alz.70182,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/40386988/,https://doi.org/10.1002/alz.70182,China
+37853506,10.1111/jcpe.13880,Journal of clinical periodontology,https://pubmed.ncbi.nlm.nih.gov/37853506/,https://doi.org/10.1111/jcpe.13880,Republic of Korea
+32280099,10.3233/JAD-200064,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/32280099/,https://doi.org/10.3233/JAD-200064,USA
+38538214,10.31083/j.jin2303050,Journal of integrative neuroscience,https://pubmed.ncbi.nlm.nih.gov/38538214/,https://doi.org/10.31083/j.jin2303050,China
+40713245,10.1016/j.tjpad.2025.100312,The journal of prevention of Alzheimer's disease,https://pubmed.ncbi.nlm.nih.gov/40713245/,https://doi.org/10.1016/j.tjpad.2025.100312,China
+37466641,10.1093/ageing/afad112,Age and ageing,https://pubmed.ncbi.nlm.nih.gov/37466641/,https://doi.org/10.1093/ageing/afad112,People's Republic of China
+41066745,10.38212/2224-6614.3553,Journal of food and drug analysis,https://pubmed.ncbi.nlm.nih.gov/41066745/,https://doi.org/10.38212/2224-6614.3553,India
+29892788,10.1007/s13668-018-0226-1,Current nutrition reports,https://pubmed.ncbi.nlm.nih.gov/29892788/,https://doi.org/10.1007/s13668-018-0226-1,United Kingdom
+33294859,10.1016/j.xcrm.2020.100138,Cell reports. Medicine,https://pubmed.ncbi.nlm.nih.gov/33294859/,https://doi.org/10.1016/j.xcrm.2020.100138,United States
+33921182,10.3390/ijerph18084211,International journal of environmental research and public health,https://pubmed.ncbi.nlm.nih.gov/33921182/,https://doi.org/10.3390/ijerph18084211,Taiwan
+38110905,10.1186/s12868-023-00836-x,BMC neuroscience,https://pubmed.ncbi.nlm.nih.gov/38110905/,https://doi.org/10.1186/s12868-023-00836-x,Hungary
+39174535,10.1038/s41392-024-01911-3,Signal transduction and targeted therapy,https://pubmed.ncbi.nlm.nih.gov/39174535/,https://doi.org/10.1038/s41392-024-01911-3,China/USA
+35745273,10.3390/nu14122543,Nutrients,https://pubmed.ncbi.nlm.nih.gov/35745273/,https://doi.org/10.3390/nu14122543,Japan
+38773642,10.1186/s13195-024-01484-x,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/38773642/,https://doi.org/10.1186/s13195-024-01484-x,USA
+35364661,10.31083/j.jin2102073,Journal of integrative neuroscience,https://pubmed.ncbi.nlm.nih.gov/35364661/,https://doi.org/10.31083/j.jin2102073,Poland
+32066684,10.1038/s41398-020-0697-x,Translational psychiatry,https://pubmed.ncbi.nlm.nih.gov/32066684/,https://doi.org/10.1038/s41398-020-0697-x,Germany
+35470286,10.1097/MCG.0000000000001714,Journal of clinical gastroenterology,https://pubmed.ncbi.nlm.nih.gov/35470286/,https://doi.org/10.1097/MCG.0000000000001714,United States
+31009489,10.1371/journal.pone.0214985,PloS one,https://pubmed.ncbi.nlm.nih.gov/31009489/,https://doi.org/10.1371/journal.pone.0214985,Canada
+38112024,10.1021/acs.jafc.3c05949,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/38112024/,https://doi.org/10.1021/acs.jafc.3c05949,China
+39829047,10.1515/revneuro-2024-0113,Reviews in the neurosciences,https://pubmed.ncbi.nlm.nih.gov/39829047/,https://doi.org/10.1515/revneuro-2024-0113,Iran
+41679524,10.1016/j.cellsig.2026.112426,Cellular signalling,https://pubmed.ncbi.nlm.nih.gov/41679524/,https://doi.org/10.1016/j.cellsig.2026.112426,China
+30642737,10.1016/j.clnu.2018.11.034,"Clinical nutrition (Edinburgh, Scotland)",https://pubmed.ncbi.nlm.nih.gov/30642737/,https://doi.org/10.1016/j.clnu.2018.11.034,Iran
+38360180,10.1016/j.arr.2024.102233,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/38360180/,https://doi.org/10.1016/j.arr.2024.102233,Iraq
+37594661,10.1002/advs.202301423,"Advanced science (Weinheim, Baden-Wurttemberg, Germany)",https://pubmed.ncbi.nlm.nih.gov/37594661/,https://doi.org/10.1002/advs.202301423,Australia/Denmark/China
+38484904,10.1016/j.exger.2024.112400,Experimental gerontology,https://pubmed.ncbi.nlm.nih.gov/38484904/,https://doi.org/10.1016/j.exger.2024.112400,China
+38451317,10.1007/s40520-024-02729-3,Aging clinical and experimental research,https://pubmed.ncbi.nlm.nih.gov/38451317/,https://doi.org/10.1007/s40520-024-02729-3,Iran
+40732911,10.3390/nu17142286,Nutrients,https://pubmed.ncbi.nlm.nih.gov/40732911/,https://doi.org/10.3390/nu17142286,Australia
+36792546,10.1002/jev2.12306,Journal of extracellular vesicles,https://pubmed.ncbi.nlm.nih.gov/36792546/,https://doi.org/10.1002/jev2.12306,Belgium
+34965376,,Discovery medicine,https://pubmed.ncbi.nlm.nih.gov/34965376/,,USA
+38038007,10.2174/0113816128264355231121064704,Current pharmaceutical design,https://pubmed.ncbi.nlm.nih.gov/38038007/,https://doi.org/10.2174/0113816128264355231121064704,India/USA
+36430144,10.3390/ijms232213665,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/36430144/,https://doi.org/10.3390/ijms232213665,"Belgium, United Kingdom"
+36233223,10.3390/ijms231911921,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/36233223/,https://doi.org/10.3390/ijms231911921,USA
+41401852,10.1016/j.neuint.2025.106104,Neurochemistry international,https://pubmed.ncbi.nlm.nih.gov/41401852/,https://doi.org/10.1016/j.neuint.2025.106104,Taiwan/Switzerland
+32366948,10.1038/s41380-020-0736-2,Molecular psychiatry,https://pubmed.ncbi.nlm.nih.gov/32366948/,https://doi.org/10.1038/s41380-020-0736-2,United States
+37834132,10.3390/ijms241914686,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/37834132/,https://doi.org/10.3390/ijms241914686,Italy
+36293528,10.3390/ijms232012671,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/36293528/,https://doi.org/10.3390/ijms232012671,USA/Canada
+34674621,10.2174/1567205018666211022091110,Current Alzheimer research,https://pubmed.ncbi.nlm.nih.gov/34674621/,https://doi.org/10.2174/1567205018666211022091110,China
+29521212,10.2174/0929867325666180309103645,Current medicinal chemistry,https://pubmed.ncbi.nlm.nih.gov/29521212/,https://doi.org/10.2174/0929867325666180309103645,Serbia
+38291511,10.1186/s12964-023-01419-3,Cell communication and signaling : CCS,https://pubmed.ncbi.nlm.nih.gov/38291511/,https://doi.org/10.1186/s12964-023-01419-3,China
+31115795,10.1007/s12017-019-08547-5,Neuromolecular medicine,https://pubmed.ncbi.nlm.nih.gov/31115795/,https://doi.org/10.1007/s12017-019-08547-5,Nigeria
+37496074,10.1186/s40035-023-00369-7,Translational neurodegeneration,https://pubmed.ncbi.nlm.nih.gov/37496074/,https://doi.org/10.1186/s40035-023-00369-7,United States
+41242346,10.1016/j.brainresbull.2025.111642,Brain research bulletin,https://pubmed.ncbi.nlm.nih.gov/41242346/,https://doi.org/10.1016/j.brainresbull.2025.111642,China
+41834979,10.12182/20260160510,Sichuan da xue xue bao. Yi xue ban = Journal of Sichuan University. Medical science edition,https://pubmed.ncbi.nlm.nih.gov/41834979/,https://doi.org/10.12182/20260160510,China
+37458987,10.1007/s12035-023-03502-9,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/37458987/,https://doi.org/10.1007/s12035-023-03502-9,India
+36967089,10.1016/j.arr.2023.101918,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/36967089/,https://doi.org/10.1016/j.arr.2023.101918,China
+36211826,10.1155/2022/6080282,Oxidative medicine and cellular longevity,https://pubmed.ncbi.nlm.nih.gov/36211826/,https://doi.org/10.1155/2022/6080282,China
+39546224,10.1007/978-1-0716-4200-9_3,"Methods in molecular biology (Clifton, N.J.)",https://pubmed.ncbi.nlm.nih.gov/39546224/,https://doi.org/10.1007/978-1-0716-4200-9_3,USA
+39596378,10.3390/ijms252212311,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39596378/,https://doi.org/10.3390/ijms252212311,Romania
+35300725,10.1186/s40035-022-00292-3,Translational neurodegeneration,https://pubmed.ncbi.nlm.nih.gov/35300725/,https://doi.org/10.1186/s40035-022-00292-3,China
+27784770,10.1212/WNL.0000000000003391,Neurology,https://pubmed.ncbi.nlm.nih.gov/27784770/,https://doi.org/10.1212/WNL.0000000000003391,United States
+36611911,10.3390/cells12010119,Cells,https://pubmed.ncbi.nlm.nih.gov/36611911/,https://doi.org/10.3390/cells12010119,Australia
+24059311,10.2174/18715273113126660151,CNS & neurological disorders drug targets,https://pubmed.ncbi.nlm.nih.gov/24059311/,https://doi.org/10.2174/18715273113126660151,Saudi Arabia
+36801704,10.1016/j.nut.2022.111969,"Nutrition (Burbank, Los Angeles County, Calif.)",https://pubmed.ncbi.nlm.nih.gov/36801704/,https://doi.org/10.1016/j.nut.2022.111969,China
+32247851,10.1016/j.bcp.2020.113945,Biochemical pharmacology,https://pubmed.ncbi.nlm.nih.gov/32247851/,https://doi.org/10.1016/j.bcp.2020.113945,USA
+38263937,10.5578/mb.20249951,Mikrobiyoloji bulteni,https://pubmed.ncbi.nlm.nih.gov/38263937/,https://doi.org/10.5578/mb.20249951,Türkiye
+39222668,10.1016/j.arr.2024.102476,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/39222668/,https://doi.org/10.1016/j.arr.2024.102476,India/Saudi Arabia
+39599625,10.3390/nu16223839,Nutrients,https://pubmed.ncbi.nlm.nih.gov/39599625/,https://doi.org/10.3390/nu16223839,Japan
+30769881,10.3390/molecules24040687,"Molecules (Basel, Switzerland)",https://pubmed.ncbi.nlm.nih.gov/30769881/,https://doi.org/10.3390/molecules24040687,Taiwan
+41527012,10.1186/s13195-025-01941-1,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/41527012/,https://doi.org/10.1186/s13195-025-01941-1,Germany
+34869782,10.1155/2021/5578958,Journal of immunology research,https://pubmed.ncbi.nlm.nih.gov/34869782/,https://doi.org/10.1155/2021/5578958,China
+36984505,10.3390/medicina59030504,"Medicina (Kaunas, Lithuania)",https://pubmed.ncbi.nlm.nih.gov/36984505/,https://doi.org/10.3390/medicina59030504,Greece
+37173751,10.1186/s40035-023-00355-z,Translational neurodegeneration,https://pubmed.ncbi.nlm.nih.gov/37173751/,https://doi.org/10.1186/s40035-023-00355-z,USA
+32357373,10.1093/jnen/nlaa024,Journal of neuropathology and experimental neurology,https://pubmed.ncbi.nlm.nih.gov/32357373/,https://doi.org/10.1093/jnen/nlaa024,United States
+36494193,10.1002/wsbm.1591,WIREs mechanisms of disease,https://pubmed.ncbi.nlm.nih.gov/36494193/,https://doi.org/10.1002/wsbm.1591,Thailand
+40631443,10.1002/alz.70458,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/40631443/,https://doi.org/10.1002/alz.70458,UK
+38198424,10.33029/0042-8833-2023-92-6-107-119,Voprosy pitaniia,https://pubmed.ncbi.nlm.nih.gov/38198424/,https://doi.org/10.33029/0042-8833-2023-92-6-107-119,Russian Federation
+32360535,10.1016/j.pneurobio.2020.101800,Progress in neurobiology,https://pubmed.ncbi.nlm.nih.gov/32360535/,https://doi.org/10.1016/j.pneurobio.2020.101800,France
+36529793,10.1007/s10072-022-06540-8,Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology,https://pubmed.ncbi.nlm.nih.gov/36529793/,https://doi.org/10.1007/s10072-022-06540-8,Indonesia/United Kingdom
+41237466,10.1016/j.genhosppsych.2025.11.004,General hospital psychiatry,https://pubmed.ncbi.nlm.nih.gov/41237466/,https://doi.org/10.1016/j.genhosppsych.2025.11.004,Taiwan
+40810221,10.19852/j.cnki.jtcm.2025.04.006,Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan,https://pubmed.ncbi.nlm.nih.gov/40810221/,https://doi.org/10.19852/j.cnki.jtcm.2025.04.006,China
+37338514,10.18632/aging.204840,Aging,https://pubmed.ncbi.nlm.nih.gov/37338514/,https://doi.org/10.18632/aging.204840,Taiwan/United States
+36376937,10.1186/s40035-022-00323-z,Translational neurodegeneration,https://pubmed.ncbi.nlm.nih.gov/36376937/,https://doi.org/10.1186/s40035-022-00323-z,China
+30700769,10.1038/s41598-018-38218-7,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/30700769/,https://doi.org/10.1038/s41598-018-38218-7,Japan
+41571080,10.1016/j.neuroscience.2026.01.020,Neuroscience,https://pubmed.ncbi.nlm.nih.gov/41571080/,https://doi.org/10.1016/j.neuroscience.2026.01.020,China
+31812794,10.1016/j.ejmech.2019.111916,European journal of medicinal chemistry,https://pubmed.ncbi.nlm.nih.gov/31812794/,https://doi.org/10.1016/j.ejmech.2019.111916,Poland
+37160649,10.1007/s40520-023-02409-8,Aging clinical and experimental research,https://pubmed.ncbi.nlm.nih.gov/37160649/,https://doi.org/10.1007/s40520-023-02409-8,France/Italy/Russia
+38404286,10.3389/fcimb.2024.1351523,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/38404286/,https://doi.org/10.3389/fcimb.2024.1351523,China
+37017243,10.1002/alz.13007,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/37017243/,https://doi.org/10.1002/alz.13007,United States
+26825095,10.2174/1567205013666160129095340,Current Alzheimer research,https://pubmed.ncbi.nlm.nih.gov/26825095/,https://doi.org/10.2174/1567205013666160129095340,China
+37537902,10.1177/09603271231191436,Human & experimental toxicology,https://pubmed.ncbi.nlm.nih.gov/37537902/,https://doi.org/10.1177/09603271231191436,China
+35714473,10.1016/j.bioorg.2022.105941,Bioorganic chemistry,https://pubmed.ncbi.nlm.nih.gov/35714473/,https://doi.org/10.1016/j.bioorg.2022.105941,Oman
+37841274,10.3389/fimmu.2023.1228530,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/37841274/,https://doi.org/10.3389/fimmu.2023.1228530,United States
+39885558,10.1186/s13024-025-00804-5,Molecular neurodegeneration,https://pubmed.ncbi.nlm.nih.gov/39885558/,https://doi.org/10.1186/s13024-025-00804-5,United States
+32704090,10.1038/s41418-020-0593-1,Cell death and differentiation,https://pubmed.ncbi.nlm.nih.gov/32704090/,https://doi.org/10.1038/s41418-020-0593-1,South Korea
+36501033,10.3390/nu14235003,Nutrients,https://pubmed.ncbi.nlm.nih.gov/36501033/,https://doi.org/10.3390/nu14235003,Poland
+36846996,10.3233/JAD-220224,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/36846996/,https://doi.org/10.3233/JAD-220224,United States
+32687964,10.1016/j.pnpbp.2020.110039,Progress in neuro-psychopharmacology & biological psychiatry,https://pubmed.ncbi.nlm.nih.gov/32687964/,https://doi.org/10.1016/j.pnpbp.2020.110039,Poland
+36443559,10.1007/s12602-022-10009-7,Probiotics and antimicrobial proteins,https://pubmed.ncbi.nlm.nih.gov/36443559/,https://doi.org/10.1007/s12602-022-10009-7,Malaysia
+32690030,10.1186/s12877-020-01644-2,BMC geriatrics,https://pubmed.ncbi.nlm.nih.gov/32690030/,https://doi.org/10.1186/s12877-020-01644-2,Austria
+40888486,10.1177/13872877251372522,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/40888486/,https://doi.org/10.1177/13872877251372522,China
+30700856,10.1038/s41440-019-0218-6,Hypertension research : official journal of the Japanese Society of Hypertension,https://pubmed.ncbi.nlm.nih.gov/30700856/,https://doi.org/10.1038/s41440-019-0218-6,Japan
+26870803,10.1016/j.ebiom.2015.09.053,EBioMedicine,https://pubmed.ncbi.nlm.nih.gov/26870803/,https://doi.org/10.1016/j.ebiom.2015.09.053,United States
+32555166,10.1038/s41419-020-2663-1,Cell death & disease,https://pubmed.ncbi.nlm.nih.gov/32555166/,https://doi.org/10.1038/s41419-020-2663-1,Republic of Korea
+36986165,10.3390/nu15061436,Nutrients,https://pubmed.ncbi.nlm.nih.gov/36986165/,https://doi.org/10.3390/nu15061436,Poland
+41683327,10.3390/nu18030505,Nutrients,https://pubmed.ncbi.nlm.nih.gov/41683327/,https://doi.org/10.3390/nu18030505,Italy
+34289768,10.1080/03007995.2021.1957807,Current medical research and opinion,https://pubmed.ncbi.nlm.nih.gov/34289768/,https://doi.org/10.1080/03007995.2021.1957807,South Korea
+39577859,10.1093/bbb/zbae172,"Bioscience, biotechnology, and biochemistry",https://pubmed.ncbi.nlm.nih.gov/39577859/,https://doi.org/10.1093/bbb/zbae172,Japan
+37603460,10.1210/endrev/bnad029,Endocrine reviews,https://pubmed.ncbi.nlm.nih.gov/37603460/,https://doi.org/10.1210/endrev/bnad029,Spain
+32424166,10.1038/s41598-020-65196-6,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/32424166/,https://doi.org/10.1038/s41598-020-65196-6,Japan
+32152257,10.11477/mf.1416201513,Brain and nerve = Shinkei kenkyu no shinpo,https://pubmed.ncbi.nlm.nih.gov/32152257/,https://doi.org/10.11477/mf.1416201513,Japan
+36380226,10.1038/s41401-022-01022-1,Acta pharmacologica Sinica,https://pubmed.ncbi.nlm.nih.gov/36380226/,https://doi.org/10.1038/s41401-022-01022-1,China
+39304820,10.1186/s12864-024-10695-3,BMC genomics,https://pubmed.ncbi.nlm.nih.gov/39304820/,https://doi.org/10.1186/s12864-024-10695-3,Brazil
+38823430,10.1016/j.bbi.2024.05.039,"Brain, behavior, and immunity",https://pubmed.ncbi.nlm.nih.gov/38823430/,https://doi.org/10.1016/j.bbi.2024.05.039,United States
+41654544,10.1038/s41467-026-69318-y,Nature communications,https://pubmed.ncbi.nlm.nih.gov/41654544/,https://doi.org/10.1038/s41467-026-69318-y,Korea
+41581145,10.1016/j.celrep.2025.116906,Cell reports,https://pubmed.ncbi.nlm.nih.gov/41581145/,https://doi.org/10.1016/j.celrep.2025.116906,United States
+24125915,10.1016/j.fitote.2013.10.001,Fitoterapia,https://pubmed.ncbi.nlm.nih.gov/24125915/,https://doi.org/10.1016/j.fitote.2013.10.001,China
+32441370,10.1002/ana.25788,Annals of neurology,https://pubmed.ncbi.nlm.nih.gov/32441370/,https://doi.org/10.1002/ana.25788,Germany
+33025333,10.1007/s10529-020-03015-8,Biotechnology letters,https://pubmed.ncbi.nlm.nih.gov/33025333/,https://doi.org/10.1007/s10529-020-03015-8,Republic of Korea/USA
+40427529,10.3390/biom15050636,Biomolecules,https://pubmed.ncbi.nlm.nih.gov/40427529/,https://doi.org/10.3390/biom15050636,Canada
+36077172,10.3390/ijms23179777,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/36077172/,https://doi.org/10.3390/ijms23179777,Denmark
+39408279,10.3390/nu16193312,Nutrients,https://pubmed.ncbi.nlm.nih.gov/39408279/,https://doi.org/10.3390/nu16193312,China
+40736692,10.1093/ageing/afaf208,Age and ageing,https://pubmed.ncbi.nlm.nih.gov/40736692/,https://doi.org/10.1093/ageing/afaf208,Spain
+39242081,10.1163/18762891-bja00035,Beneficial microbes,https://pubmed.ncbi.nlm.nih.gov/39242081/,https://doi.org/10.1163/18762891-bja00035,China
+41874860,10.1007/s12031-026-02510-3,Journal of molecular neuroscience : MN,https://pubmed.ncbi.nlm.nih.gov/41874860/,https://doi.org/10.1007/s12031-026-02510-3,China
+41246805,10.1002/alz.70899,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/41246805/,https://doi.org/10.1002/alz.70899,Republic of Korea
+36093695,10.3233/JAD-220388,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/36093695/,https://doi.org/10.3233/JAD-220388,India
+35947353,10.1007/7854_2022_384,Current topics in behavioral neurosciences,https://pubmed.ncbi.nlm.nih.gov/35947353/,https://doi.org/10.1007/7854_2022_384,United States
+27476120,10.1016/j.pep.2016.07.013,Protein expression and purification,https://pubmed.ncbi.nlm.nih.gov/27476120/,https://doi.org/10.1016/j.pep.2016.07.013,China
+28640632,10.1021/acschemneuro.7b00176,ACS chemical neuroscience,https://pubmed.ncbi.nlm.nih.gov/28640632/,https://doi.org/10.1021/acschemneuro.7b00176,Hong Kong
+37492530,10.3389/fcimb.2023.1224155,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/37492530/,https://doi.org/10.3389/fcimb.2023.1224155,China
+40332186,10.3390/ijms26083658,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/40332186/,https://doi.org/10.3390/ijms26083658,Poland
+41327300,10.1186/s12916-025-04488-y,BMC medicine,https://pubmed.ncbi.nlm.nih.gov/41327300/,https://doi.org/10.1186/s12916-025-04488-y,Spain
+35950762,10.1128/msystems.00381-22,mSystems,https://pubmed.ncbi.nlm.nih.gov/35950762/,https://doi.org/10.1128/msystems.00381-22,Canada
+27712893,10.1016/j.ghir.2016.09.006,Growth hormone & IGF research : official journal of the Growth Hormone Research Society and the International IGF Research Society,https://pubmed.ncbi.nlm.nih.gov/27712893/,https://doi.org/10.1016/j.ghir.2016.09.006,Australia
+31413350,10.1038/s41598-019-48342-7,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/31413350/,https://doi.org/10.1038/s41598-019-48342-7,Korea
+39052184,10.1007/s12035-024-04376-1,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/39052184/,https://doi.org/10.1007/s12035-024-04376-1,China
+33121384,10.1161/STROKEAHA.120.031707,Stroke,https://pubmed.ncbi.nlm.nih.gov/33121384/,https://doi.org/10.1161/STROKEAHA.120.031707,Canada
+39484861,10.1080/1354750X.2024.2424388,"Biomarkers : biochemical indicators of exposure, response, and susceptibility to chemicals",https://pubmed.ncbi.nlm.nih.gov/39484861/,https://doi.org/10.1080/1354750X.2024.2424388,PR China
+37642736,10.1007/s00415-023-11961-2,Journal of neurology,https://pubmed.ncbi.nlm.nih.gov/37642736/,https://doi.org/10.1007/s00415-023-11961-2,China
+41690125,10.1016/j.psyneuen.2026.107794,Psychoneuroendocrinology,https://pubmed.ncbi.nlm.nih.gov/41690125/,https://doi.org/10.1016/j.psyneuen.2026.107794,China
+38424549,10.1186/s12944-024-02056-6,Lipids in health and disease,https://pubmed.ncbi.nlm.nih.gov/38424549/,https://doi.org/10.1186/s12944-024-02056-6,China
+39438708,10.1038/s41598-024-76684-4,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/39438708/,https://doi.org/10.1038/s41598-024-76684-4,Thailand
+31663118,10.1002/jcp.29362,Journal of cellular physiology,https://pubmed.ncbi.nlm.nih.gov/31663118/,https://doi.org/10.1002/jcp.29362,China
+39911400,10.3389/fimmu.2025.1529958,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/39911400/,https://doi.org/10.3389/fimmu.2025.1529958,China
+41431112,10.1021/acs.jafc.5c11706,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/41431112/,https://doi.org/10.1021/acs.jafc.5c11706,China
+27176462,10.1111/ene.13026,European journal of neurology,https://pubmed.ncbi.nlm.nih.gov/27176462/,https://doi.org/10.1111/ene.13026,Canada/United States
+32808408,10.1111/jam.14824,Journal of applied microbiology,https://pubmed.ncbi.nlm.nih.gov/32808408/,https://doi.org/10.1111/jam.14824,Brazil
+31546668,10.3390/cells8101124,Cells,https://pubmed.ncbi.nlm.nih.gov/31546668/,https://doi.org/10.3390/cells8101124,Italy
+39933444,10.1016/j.biopha.2025.117905,Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie,https://pubmed.ncbi.nlm.nih.gov/39933444/,https://doi.org/10.1016/j.biopha.2025.117905,Qatar
+32473843,10.1016/j.pneurobio.2020.101806,Progress in neurobiology,https://pubmed.ncbi.nlm.nih.gov/32473843/,https://doi.org/10.1016/j.pneurobio.2020.101806,Italy
+41453732,10.1016/j.clnesp.2025.102888,Clinical nutrition ESPEN,https://pubmed.ncbi.nlm.nih.gov/41453732/,https://doi.org/10.1016/j.clnesp.2025.102888,Netherlands/China
+32459513,10.1080/14737175.2020.1775585,Expert review of neurotherapeutics,https://pubmed.ncbi.nlm.nih.gov/32459513/,https://doi.org/10.1080/14737175.2020.1775585,USA
+32546239,10.1186/s12916-020-01607-9,BMC medicine,https://pubmed.ncbi.nlm.nih.gov/32546239/,https://doi.org/10.1186/s12916-020-01607-9,Italy
+34032647,10.1159/000510419,Modern trends in psychiatry,https://pubmed.ncbi.nlm.nih.gov/34032647/,https://doi.org/10.1159/000510419,Ireland
+39693592,10.1212/WNL.0000000000210129,Neurology,https://pubmed.ncbi.nlm.nih.gov/39693592/,https://doi.org/10.1212/WNL.0000000000210129,United States/Australia
+35743072,10.3390/ijms23126626,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/35743072/,https://doi.org/10.3390/ijms23126626,Hungary
+35887166,10.3390/ijms23147820,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/35887166/,https://doi.org/10.3390/ijms23147820,Poland
+35163046,10.3390/ijms23031126,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/35163046/,https://doi.org/10.3390/ijms23031126,Germany/Switzerland
+37775319,10.1212/WNL.0000000000207849,Neurology,https://pubmed.ncbi.nlm.nih.gov/37775319/,https://doi.org/10.1212/WNL.0000000000207849,United States
+38891863,10.3390/ijms25115676,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/38891863/,https://doi.org/10.3390/ijms25115676,Romania
+39262376,10.1080/19490976.2024.2395907,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/39262376/,https://doi.org/10.1080/19490976.2024.2395907,China
+34572505,10.3390/biom11091292,Biomolecules,https://pubmed.ncbi.nlm.nih.gov/34572505/,https://doi.org/10.3390/biom11091292,Russia/USA/Brazil
+41475022,10.1016/j.micres.2025.128436,Microbiological research,https://pubmed.ncbi.nlm.nih.gov/41475022/,https://doi.org/10.1016/j.micres.2025.128436,People's Republic of China
+38955263,10.1016/j.arr.2024.102399,Ageing research reviews,https://pubmed.ncbi.nlm.nih.gov/38955263/,https://doi.org/10.1016/j.arr.2024.102399,China
+38848023,10.1007/s11011-024-01369-w,Metabolic brain disease,https://pubmed.ncbi.nlm.nih.gov/38848023/,https://doi.org/10.1007/s11011-024-01369-w,Brazil
+31518386,10.1093/ajcn/nqz220,The American journal of clinical nutrition,https://pubmed.ncbi.nlm.nih.gov/31518386/,https://doi.org/10.1093/ajcn/nqz220,Ireland
+39332752,10.1016/j.phrs.2024.107434,Pharmacological research,https://pubmed.ncbi.nlm.nih.gov/39332752/,https://doi.org/10.1016/j.phrs.2024.107434,China
+41164885,10.1002/alz.70844,Alzheimer's & dementia : the journal of the Alzheimer's Association,https://pubmed.ncbi.nlm.nih.gov/41164885/,https://doi.org/10.1002/alz.70844,Netherlands/Switzerland/Italy
+41578342,10.1186/s40168-025-02306-4,Microbiome,https://pubmed.ncbi.nlm.nih.gov/41578342/,https://doi.org/10.1186/s40168-025-02306-4,Spain
+33661580,10.1002/adhm.202002043,Advanced healthcare materials,https://pubmed.ncbi.nlm.nih.gov/33661580/,https://doi.org/10.1002/adhm.202002043,Italy
+41693708,10.3389/fimmu.2025.1637976,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/41693708/,https://doi.org/10.3389/fimmu.2025.1637976,United States
+34661340,10.1002/mnfr.202100606,Molecular nutrition & food research,https://pubmed.ncbi.nlm.nih.gov/34661340/,https://doi.org/10.1002/mnfr.202100606,Spain
+41309385,10.4014/jmb.2509.09032,Journal of microbiology and biotechnology,https://pubmed.ncbi.nlm.nih.gov/41309385/,https://doi.org/10.4014/jmb.2509.09032,Republic of Korea
+38108351,10.3233/JAD-230709,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/38108351/,https://doi.org/10.3233/JAD-230709,China
+41751535,10.3390/genes17020151,Genes,https://pubmed.ncbi.nlm.nih.gov/41751535/,https://doi.org/10.3390/genes17020151,Serbia
+37579835,10.1016/j.lfs.2023.122022,Life sciences,https://pubmed.ncbi.nlm.nih.gov/37579835/,https://doi.org/10.1016/j.lfs.2023.122022,India
+41580690,10.1186/s12951-026-04044-7,Journal of nanobiotechnology,https://pubmed.ncbi.nlm.nih.gov/41580690/,https://doi.org/10.1186/s12951-026-04044-7,China
+30622664,10.1155/2018/2406594,Oxidative medicine and cellular longevity,https://pubmed.ncbi.nlm.nih.gov/30622664/,https://doi.org/10.1155/2018/2406594,Romania
+37619773,10.1016/j.neuropharm.2023.109690,Neuropharmacology,https://pubmed.ncbi.nlm.nih.gov/37619773/,https://doi.org/10.1016/j.neuropharm.2023.109690,China
+40944778,10.1007/s10482-025-02162-0,Antonie van Leeuwenhoek,https://pubmed.ncbi.nlm.nih.gov/40944778/,https://doi.org/10.1007/s10482-025-02162-0,China/Iran
+31552496,10.1007/s00702-019-02083-z,"Journal of neural transmission (Vienna, Austria : 1996)",https://pubmed.ncbi.nlm.nih.gov/31552496/,https://doi.org/10.1007/s00702-019-02083-z,Canada/France
+33193297,10.3389/fimmu.2020.510113,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/33193297/,https://doi.org/10.3389/fimmu.2020.510113,United States
+32300799,10.1093/gerona/glaa090,"The journals of gerontology. Series A, Biological sciences and medical sciences",https://pubmed.ncbi.nlm.nih.gov/32300799/,https://doi.org/10.1093/gerona/glaa090,Republic of Korea
+41683467,10.3390/molecules31030490,"Molecules (Basel, Switzerland)",https://pubmed.ncbi.nlm.nih.gov/41683467/,https://doi.org/10.3390/molecules31030490,Poland
+40082232,10.3881/j.issn.1000-503X.16046,Zhongguo yi xue ke xue yuan xue bao. Acta Academiae Medicinae Sinicae,https://pubmed.ncbi.nlm.nih.gov/40082232/,https://doi.org/10.3881/j.issn.1000-503X.16046,China
+38170690,10.1097/MCO.0000000000001007,Current opinion in clinical nutrition and metabolic care,https://pubmed.ncbi.nlm.nih.gov/38170690/,https://doi.org/10.1097/MCO.0000000000001007,United States
+39331469,10.1021/acs.jafc.4c03783,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/39331469/,https://doi.org/10.1021/acs.jafc.4c03783,China
+38843992,10.1016/j.lfs.2024.122748,Life sciences,https://pubmed.ncbi.nlm.nih.gov/38843992/,https://doi.org/10.1016/j.lfs.2024.122748,Iran
+40420833,10.1080/19490976.2025.2506843,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/40420833/,https://doi.org/10.1080/19490976.2025.2506843,United Kingdom/Türkiye
+39667708,10.1016/j.ctim.2024.103118,Complementary therapies in medicine,https://pubmed.ncbi.nlm.nih.gov/39667708/,https://doi.org/10.1016/j.ctim.2024.103118,China
+35892267,10.1002/jsfa.12151,Journal of the science of food and agriculture,https://pubmed.ncbi.nlm.nih.gov/35892267/,https://doi.org/10.1002/jsfa.12151,People's Republic of China
+38490348,10.1016/j.jnutbio.2024.109622,The Journal of nutritional biochemistry,https://pubmed.ncbi.nlm.nih.gov/38490348/,https://doi.org/10.1016/j.jnutbio.2024.109622,India
+33198235,10.3390/nu12113471,Nutrients,https://pubmed.ncbi.nlm.nih.gov/33198235/,https://doi.org/10.3390/nu12113471,Netherlands
+38244807,10.1016/j.brainresbull.2024.110883,Brain research bulletin,https://pubmed.ncbi.nlm.nih.gov/38244807/,https://doi.org/10.1016/j.brainresbull.2024.110883,Switzerland
+40622660,10.1007/s12264-025-01443-y,Neuroscience bulletin,https://pubmed.ncbi.nlm.nih.gov/40622660/,https://doi.org/10.1007/s12264-025-01443-y,China
+35276927,10.3390/nu14030568,Nutrients,https://pubmed.ncbi.nlm.nih.gov/35276927/,https://doi.org/10.3390/nu14030568,Finland
+28099913,10.18632/oncotarget.14611,Oncotarget,https://pubmed.ncbi.nlm.nih.gov/28099913/,https://doi.org/10.18632/oncotarget.14611,China
+30658292,10.1016/j.jneuroim.2019.01.004,Journal of neuroimmunology,https://pubmed.ncbi.nlm.nih.gov/30658292/,https://doi.org/10.1016/j.jneuroim.2019.01.004,India
+33423868,10.1016/j.jstrokecerebrovasdis.2020.105568,Journal of stroke and cerebrovascular diseases : the official journal of National Stroke Association,https://pubmed.ncbi.nlm.nih.gov/33423868/,https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.105568,Japan
+41687433,10.1016/j.nutres.2026.01.003,"Nutrition research (New York, N.Y.)",https://pubmed.ncbi.nlm.nih.gov/41687433/,https://doi.org/10.1016/j.nutres.2026.01.003,"Italy, Spain"
+40681117,10.1016/j.nbd.2025.107032,Neurobiology of disease,https://pubmed.ncbi.nlm.nih.gov/40681117/,https://doi.org/10.1016/j.nbd.2025.107032,Iran
+41165739,10.1021/acschemneuro.5c00414,ACS chemical neuroscience,https://pubmed.ncbi.nlm.nih.gov/41165739/,https://doi.org/10.1021/acschemneuro.5c00414,India/Israel
+39317918,10.1007/s10522-024-10136-4,Biogerontology,https://pubmed.ncbi.nlm.nih.gov/39317918/,https://doi.org/10.1007/s10522-024-10136-4,Iran
+30114473,10.1016/j.neuint.2018.08.005,Neurochemistry international,https://pubmed.ncbi.nlm.nih.gov/30114473/,https://doi.org/10.1016/j.neuint.2018.08.005,Canada
+40517941,10.1016/j.neuroscience.2025.06.024,Neuroscience,https://pubmed.ncbi.nlm.nih.gov/40517941/,https://doi.org/10.1016/j.neuroscience.2025.06.024,India
+36192924,10.1016/j.foodres.2022.111744,"Food research international (Ottawa, Ont.)",https://pubmed.ncbi.nlm.nih.gov/36192924/,https://doi.org/10.1016/j.foodres.2022.111744,China
+35163103,10.3390/ijms23031184,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/35163103/,https://doi.org/10.3390/ijms23031184,United States
+32677447,10.1177/1099800420941923,Biological research for nursing,https://pubmed.ncbi.nlm.nih.gov/32677447/,https://doi.org/10.1177/1099800420941923,China
+35965446,10.1080/1028415X.2022.2110189,Nutritional neuroscience,https://pubmed.ncbi.nlm.nih.gov/35965446/,https://doi.org/10.1080/1028415X.2022.2110189,Australia
+33327916,10.2174/1570159X19666201215142520,Current neuropharmacology,https://pubmed.ncbi.nlm.nih.gov/33327916/,https://doi.org/10.2174/1570159X19666201215142520,India
+39761836,10.1016/j.jep.2024.119306,Journal of ethnopharmacology,https://pubmed.ncbi.nlm.nih.gov/39761836/,https://doi.org/10.1016/j.jep.2024.119306,China
+36224689,10.12182/20220960105,Sichuan da xue xue bao. Yi xue ban = Journal of Sichuan University. Medical science edition,https://pubmed.ncbi.nlm.nih.gov/36224689/,https://doi.org/10.12182/20220960105,China
+36075637,10.1016/j.jaci.2022.07.015,The Journal of allergy and clinical immunology,https://pubmed.ncbi.nlm.nih.gov/36075637/,https://doi.org/10.1016/j.jaci.2022.07.015,Australia
+41421535,10.1016/j.neuroscience.2025.12.034,Neuroscience,https://pubmed.ncbi.nlm.nih.gov/41421535/,https://doi.org/10.1016/j.neuroscience.2025.12.034,Australia/Chile
+35550457,10.1097/MD.0000000000027743,Medicine,https://pubmed.ncbi.nlm.nih.gov/35550457/,https://doi.org/10.1097/MD.0000000000027743,China
+27858116,10.1007/s00109-016-1486-0,"Journal of molecular medicine (Berlin, Germany)",https://pubmed.ncbi.nlm.nih.gov/27858116/,https://doi.org/10.1007/s00109-016-1486-0,Singapore/Australia/UK/Sweden
+41597211,10.3390/cells15020135,Cells,https://pubmed.ncbi.nlm.nih.gov/41597211/,https://doi.org/10.3390/cells15020135,Romania
+35606817,10.1186/s12974-022-02472-4,Journal of neuroinflammation,https://pubmed.ncbi.nlm.nih.gov/35606817/,https://doi.org/10.1186/s12974-022-02472-4,United States
+32117799,10.3389/fcimb.2020.00022,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/32117799/,https://doi.org/10.3389/fcimb.2020.00022,United States
+30687918,,Revista de neurologia,https://pubmed.ncbi.nlm.nih.gov/30687918/,,Spain
+38176570,10.1016/j.nbd.2023.106396,Neurobiology of disease,https://pubmed.ncbi.nlm.nih.gov/38176570/,https://doi.org/10.1016/j.nbd.2023.106396,China
+36532064,10.3389/fimmu.2022.1043579,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/36532064/,https://doi.org/10.3389/fimmu.2022.1043579,Denmark/United States
+26868600,10.1016/j.neulet.2016.02.009,Neuroscience letters,https://pubmed.ncbi.nlm.nih.gov/26868600/,https://doi.org/10.1016/j.neulet.2016.02.009,USA
+36152586,10.1016/j.nutres.2022.07.007,"Nutrition research (New York, N.Y.)",https://pubmed.ncbi.nlm.nih.gov/36152586/,https://doi.org/10.1016/j.nutres.2022.07.007,India
+41201719,10.1007/s12035-025-05481-5,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/41201719/,https://doi.org/10.1007/s12035-025-05481-5,India
+40913049,10.1038/s41467-025-63473-4,Nature communications,https://pubmed.ncbi.nlm.nih.gov/40913049/,https://doi.org/10.1038/s41467-025-63473-4,Republic of Korea
+40576748,10.1007/s12602-025-10632-0,Probiotics and antimicrobial proteins,https://pubmed.ncbi.nlm.nih.gov/40576748/,https://doi.org/10.1007/s12602-025-10632-0,India
+31460832,10.1152/physrev.00018.2018,Physiological reviews,https://pubmed.ncbi.nlm.nih.gov/31460832/,https://doi.org/10.1152/physrev.00018.2018,Ireland
+40166866,10.1093/gerona/glaf053,"The journals of gerontology. Series A, Biological sciences and medical sciences",https://pubmed.ncbi.nlm.nih.gov/40166866/,https://doi.org/10.1093/gerona/glaf053,Australia
+33262001,10.1016/j.nucmedbio.2020.11.002,Nuclear medicine and biology,https://pubmed.ncbi.nlm.nih.gov/33262001/,https://doi.org/10.1016/j.nucmedbio.2020.11.002,Italy
+33070123,10.1515/revneuro-2020-0078,Reviews in the neurosciences,https://pubmed.ncbi.nlm.nih.gov/33070123/,https://doi.org/10.1515/revneuro-2020-0078,India
+40515700,10.1021/acs.jafc.5c01742,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/40515700/,https://doi.org/10.1021/acs.jafc.5c01742,People's Republic of China
+41228422,10.3390/nu17213350,Nutrients,https://pubmed.ncbi.nlm.nih.gov/41228422/,https://doi.org/10.3390/nu17213350,Italy
+38417411,10.1159/000538023,Neuro-degenerative diseases,https://pubmed.ncbi.nlm.nih.gov/38417411/,https://doi.org/10.1159/000538023,China
+29267402,10.1371/journal.ppat.1006654,PLoS pathogens,https://pubmed.ncbi.nlm.nih.gov/29267402/,https://doi.org/10.1371/journal.ppat.1006654,United States of America
+32751379,10.3390/ijms21155407,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/32751379/,https://doi.org/10.3390/ijms21155407,USA
+41156564,10.3390/nu17203313,Nutrients,https://pubmed.ncbi.nlm.nih.gov/41156564/,https://doi.org/10.3390/nu17203313,Republic of Korea
+41392802,10.1111/jocd.70468,Journal of cosmetic dermatology,https://pubmed.ncbi.nlm.nih.gov/41392802/,https://doi.org/10.1111/jocd.70468,China
+39370473,10.1007/s00204-024-03875-3,Archives of toxicology,https://pubmed.ncbi.nlm.nih.gov/39370473/,https://doi.org/10.1007/s00204-024-03875-3,India
+39917846,10.1177/0271678X251319636,Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism,https://pubmed.ncbi.nlm.nih.gov/39917846/,https://doi.org/10.1177/0271678X251319636,USA
+41349926,10.1016/j.bbi.2025.106209,"Brain, behavior, and immunity",https://pubmed.ncbi.nlm.nih.gov/41349926/,https://doi.org/10.1016/j.bbi.2025.106209,China
+41096559,10.3390/ijms26199290,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/41096559/,https://doi.org/10.3390/ijms26199290,Russia
+38608178,10.1021/acs.jafc.3c09675,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/38608178/,https://doi.org/10.1021/acs.jafc.3c09675,People's Republic of China
+36740795,10.2174/1871527322666230203140805,CNS & neurological disorders drug targets,https://pubmed.ncbi.nlm.nih.gov/36740795/,https://doi.org/10.2174/1871527322666230203140805,P.R. China
+40004055,10.3390/ijms26041590,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/40004055/,https://doi.org/10.3390/ijms26041590,Poland
+36613586,10.3390/ijms24010142,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/36613586/,https://doi.org/10.3390/ijms24010142,Republic of Korea/Pakistan
+39611232,10.1039/d4fo03002h,Food & function,https://pubmed.ncbi.nlm.nih.gov/39611232/,https://doi.org/10.1039/d4fo03002h,P.R. China
+37686104,10.3390/ijms241713294,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/37686104/,https://doi.org/10.3390/ijms241713294,Spain
+41764851,10.1016/j.micres.2026.128481,Microbiological research,https://pubmed.ncbi.nlm.nih.gov/41764851/,https://doi.org/10.1016/j.micres.2026.128481,China
+41570486,10.1016/j.jneuroim.2026.578870,Journal of neuroimmunology,https://pubmed.ncbi.nlm.nih.gov/41570486/,https://doi.org/10.1016/j.jneuroim.2026.578870,India
+28643167,10.1007/s00018-017-2550-9,Cellular and molecular life sciences : CMLS,https://pubmed.ncbi.nlm.nih.gov/28643167/,https://doi.org/10.1007/s00018-017-2550-9,Canada
+39410847,10.5507/bp.2024.032,"Biomedical papers of the Medical Faculty of the University Palacky, Olomouc, Czechoslovakia",https://pubmed.ncbi.nlm.nih.gov/39410847/,https://doi.org/10.5507/bp.2024.032,Czechia
+41630697,10.1097/CM9.0000000000003920,Chinese medical journal,https://pubmed.ncbi.nlm.nih.gov/41630697/,https://doi.org/10.1097/CM9.0000000000003920,China/USA
+41539110,10.1016/j.jns.2026.125754,Journal of the neurological sciences,https://pubmed.ncbi.nlm.nih.gov/41539110/,https://doi.org/10.1016/j.jns.2026.125754,India
+33549028,10.21037/apm-20-1365,Annals of palliative medicine,https://pubmed.ncbi.nlm.nih.gov/33549028/,https://doi.org/10.21037/apm-20-1365,China
+40616646,10.1080/07853890.2025.2527955,Annals of medicine,https://pubmed.ncbi.nlm.nih.gov/40616646/,https://doi.org/10.1080/07853890.2025.2527955,China
+39449004,10.1186/s13024-024-00766-0,Molecular neurodegeneration,https://pubmed.ncbi.nlm.nih.gov/39449004/,https://doi.org/10.1186/s13024-024-00766-0,Portugal
+32034403,10.1093/ajcn/nqaa007,The American journal of clinical nutrition,https://pubmed.ncbi.nlm.nih.gov/32034403/,https://doi.org/10.1093/ajcn/nqaa007,Denmark
+38176933,10.31083/j.jin2206148,Journal of integrative neuroscience,https://pubmed.ncbi.nlm.nih.gov/38176933/,https://doi.org/10.31083/j.jin2206148,Italy
+32601991,10.1007/s00213-020-05569-x,Psychopharmacology,https://pubmed.ncbi.nlm.nih.gov/32601991/,https://doi.org/10.1007/s00213-020-05569-x,China
+38755164,10.1038/s41467-024-48309-x,Nature communications,https://pubmed.ncbi.nlm.nih.gov/38755164/,https://doi.org/10.1038/s41467-024-48309-x,Spain
+36399245,10.1007/s11033-022-08038-0,Molecular biology reports,https://pubmed.ncbi.nlm.nih.gov/36399245/,https://doi.org/10.1007/s11033-022-08038-0,India
+41456636,10.1016/j.brainres.2025.150134,Brain research,https://pubmed.ncbi.nlm.nih.gov/41456636/,https://doi.org/10.1016/j.brainres.2025.150134,South Korea/India
+27709426,10.1007/s11011-016-9917-8,Metabolic brain disease,https://pubmed.ncbi.nlm.nih.gov/27709426/,https://doi.org/10.1007/s11011-016-9917-8,UK/Thailand
+41754433,10.3390/pathogens15020180,"Pathogens (Basel, Switzerland)",https://pubmed.ncbi.nlm.nih.gov/41754433/,https://doi.org/10.3390/pathogens15020180,Italy
+38817603,10.3389/fimmu.2024.1365673,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/38817603/,https://doi.org/10.3389/fimmu.2024.1365673,United States
+40016766,10.1186/s13195-025-01697-8,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/40016766/,https://doi.org/10.1186/s13195-025-01697-8,Republic of Korea
+40335161,10.1136/gutjnl-2025-335353,Gut,https://pubmed.ncbi.nlm.nih.gov/40335161/,https://doi.org/10.1136/gutjnl-2025-335353,Spain
+40087204,10.1007/s11910-025-01410-0,Current neurology and neuroscience reports,https://pubmed.ncbi.nlm.nih.gov/40087204/,https://doi.org/10.1007/s11910-025-01410-0,USA
+25835343,10.1080/19490976.2015.1035855,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/25835343/,https://doi.org/10.1080/19490976.2015.1035855,Italy
+41269457,10.1007/s12035-025-05415-1,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/41269457/,https://doi.org/10.1007/s12035-025-05415-1,India
+39305271,10.1080/19490976.2024.2406379,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/39305271/,https://doi.org/10.1080/19490976.2024.2406379,USA
+39897964,10.3389/fendo.2024.1456948,Frontiers in endocrinology,https://pubmed.ncbi.nlm.nih.gov/39897964/,https://doi.org/10.3389/fendo.2024.1456948,United States/Singapore
+40732891,10.3390/nu17142266,Nutrients,https://pubmed.ncbi.nlm.nih.gov/40732891/,https://doi.org/10.3390/nu17142266,United Arab Emirates/Malaysia
+38994870,10.1080/10937404.2024.2378406,"Journal of toxicology and environmental health. Part B, Critical reviews",https://pubmed.ncbi.nlm.nih.gov/38994870/,https://doi.org/10.1080/10937404.2024.2378406,USA
+39519291,10.3390/ijms252111741,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39519291/,https://doi.org/10.3390/ijms252111741,Argentina
+40704582,10.1002/jmv.70504,Journal of medical virology,https://pubmed.ncbi.nlm.nih.gov/40704582/,https://doi.org/10.1002/jmv.70504,"Ecuador, Spain"
+36601680,10.1111/cns.14076,CNS neuroscience & therapeutics,https://pubmed.ncbi.nlm.nih.gov/36601680/,https://doi.org/10.1111/cns.14076,Serbia/Italy
+40362738,10.3390/nu17091430,Nutrients,https://pubmed.ncbi.nlm.nih.gov/40362738/,https://doi.org/10.3390/nu17091430,Italy
+28318994,10.1016/j.molmed.2017.02.008,Trends in molecular medicine,https://pubmed.ncbi.nlm.nih.gov/28318994/,https://doi.org/10.1016/j.molmed.2017.02.008,Australia
+40141340,10.3390/ijms26062695,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/40141340/,https://doi.org/10.3390/ijms26062695,Republic of Korea
+27033377,10.2217/nmt-2015-0012,Neurodegenerative disease management,https://pubmed.ncbi.nlm.nih.gov/27033377/,https://doi.org/10.2217/nmt-2015-0012,Finland
+35674870,10.1007/s11910-022-01207-5,Current neurology and neuroscience reports,https://pubmed.ncbi.nlm.nih.gov/35674870/,https://doi.org/10.1007/s11910-022-01207-5,Luxembourg
+34942539,10.1016/j.psyneuen.2021.105640,Psychoneuroendocrinology,https://pubmed.ncbi.nlm.nih.gov/34942539/,https://doi.org/10.1016/j.psyneuen.2021.105640,Spain
+41319461,10.1016/j.ecoenv.2025.119500,Ecotoxicology and environmental safety,https://pubmed.ncbi.nlm.nih.gov/41319461/,https://doi.org/10.1016/j.ecoenv.2025.119500,China
+37490970,10.1016/j.ajpath.2023.06.015,The American journal of pathology,https://pubmed.ncbi.nlm.nih.gov/37490970/,https://doi.org/10.1016/j.ajpath.2023.06.015,United States
+38903516,10.3389/fimmu.2024.1437651,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/38903516/,https://doi.org/10.3389/fimmu.2024.1437651,United States
+40049531,10.1016/j.jad.2025.02.091,Journal of affective disorders,https://pubmed.ncbi.nlm.nih.gov/40049531/,https://doi.org/10.1016/j.jad.2025.02.091,China
+40141084,10.3390/ijms26062440,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/40141084/,https://doi.org/10.3390/ijms26062440,Spain
+41072064,10.1016/j.bbr.2025.115869,Behavioural brain research,https://pubmed.ncbi.nlm.nih.gov/41072064/,https://doi.org/10.1016/j.bbr.2025.115869,Iran
+41009418,10.3390/ijms26188849,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/41009418/,https://doi.org/10.3390/ijms26188849,Spain
+33031715,10.1139/gen-2020-0136,Genome,https://pubmed.ncbi.nlm.nih.gov/33031715/,https://doi.org/10.1139/gen-2020-0136,USA/Canada
+40555059,10.1016/j.prp.2025.156090,"Pathology, research and practice",https://pubmed.ncbi.nlm.nih.gov/40555059/,https://doi.org/10.1016/j.prp.2025.156090,Bangladesh/Saudi Arabia/India
+41099783,10.1007/s11033-025-11129-3,Molecular biology reports,https://pubmed.ncbi.nlm.nih.gov/41099783/,https://doi.org/10.1007/s11033-025-11129-3,Iran
+38287652,10.1080/1028415X.2023.2298098,Nutritional neuroscience,https://pubmed.ncbi.nlm.nih.gov/38287652/,https://doi.org/10.1080/1028415X.2023.2298098,Ireland/USA
+38769578,10.1186/s13195-024-01480-1,Alzheimer's research & therapy,https://pubmed.ncbi.nlm.nih.gov/38769578/,https://doi.org/10.1186/s13195-024-01480-1,Netherlands
+40614949,10.1016/j.neubiorev.2025.106276,Neuroscience and biobehavioral reviews,https://pubmed.ncbi.nlm.nih.gov/40614949/,https://doi.org/10.1016/j.neubiorev.2025.106276,Australia
+40289944,10.3390/nu17060948,Nutrients,https://pubmed.ncbi.nlm.nih.gov/40289944/,https://doi.org/10.3390/nu17060948,Italy
+41651159,10.1016/j.abb.2026.110759,Archives of biochemistry and biophysics,https://pubmed.ncbi.nlm.nih.gov/41651159/,https://doi.org/10.1016/j.abb.2026.110759,China
+39994634,10.1186/s12967-025-06201-2,Journal of translational medicine,https://pubmed.ncbi.nlm.nih.gov/39994634/,https://doi.org/10.1186/s12967-025-06201-2,United Arab Emirates
+33675857,10.1016/j.neubiorev.2021.02.044,Neuroscience and biobehavioral reviews,https://pubmed.ncbi.nlm.nih.gov/33675857/,https://doi.org/10.1016/j.neubiorev.2021.02.044,Ireland
+31242699,10.3390/ijms20123109,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/31242699/,https://doi.org/10.3390/ijms20123109,Germany
+41416475,10.1080/17590914.2025.2603409,ASN neuro,https://pubmed.ncbi.nlm.nih.gov/41416475/,https://doi.org/10.1080/17590914.2025.2603409,India
+36102345,10.1097/MCO.0000000000000878,Current opinion in clinical nutrition and metabolic care,https://pubmed.ncbi.nlm.nih.gov/36102345/,https://doi.org/10.1097/MCO.0000000000000878,Austria/Italy
+31588707,10.5114/fn.2019.88449,Folia neuropathologica,https://pubmed.ncbi.nlm.nih.gov/31588707/,https://doi.org/10.5114/fn.2019.88449,Russian Federation/United States/China
+31203899,10.1016/j.mehy.2019.04.019,Medical hypotheses,https://pubmed.ncbi.nlm.nih.gov/31203899/,https://doi.org/10.1016/j.mehy.2019.04.019,USA
+40073104,10.1093/jimmun/vkae034,"Journal of immunology (Baltimore, Md. : 1950)",https://pubmed.ncbi.nlm.nih.gov/40073104/,https://doi.org/10.1093/jimmun/vkae034,France
+31117496,10.1021/acs.jafc.9b01436,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/31117496/,https://doi.org/10.1021/acs.jafc.9b01436,China
+40088964,10.1016/j.neuroscience.2025.03.015,Neuroscience,https://pubmed.ncbi.nlm.nih.gov/40088964/,https://doi.org/10.1016/j.neuroscience.2025.03.015,Palestine/USA
+41297620,10.1016/j.jnutbio.2025.110195,The Journal of nutritional biochemistry,https://pubmed.ncbi.nlm.nih.gov/41297620/,https://doi.org/10.1016/j.jnutbio.2025.110195,Türkiye
+33497754,10.1016/j.pnpbp.2021.110258,Progress in neuro-psychopharmacology & biological psychiatry,https://pubmed.ncbi.nlm.nih.gov/33497754/,https://doi.org/10.1016/j.pnpbp.2021.110258,Italy
+33166735,10.1016/j.phrs.2020.105277,Pharmacological research,https://pubmed.ncbi.nlm.nih.gov/33166735/,https://doi.org/10.1016/j.phrs.2020.105277,Poland
+33216233,10.1007/s11920-020-01202-y,Current psychiatry reports,https://pubmed.ncbi.nlm.nih.gov/33216233/,https://doi.org/10.1007/s11920-020-01202-y,USA
+32669127,10.1186/s40168-020-00881-2,Microbiome,https://pubmed.ncbi.nlm.nih.gov/32669127/,https://doi.org/10.1186/s40168-020-00881-2,South Korea
+35080033,10.1002/nur.22209,Research in nursing & health,https://pubmed.ncbi.nlm.nih.gov/35080033/,https://doi.org/10.1002/nur.22209,Spain
+30223050,10.1016/j.jep.2018.09.022,Journal of ethnopharmacology,https://pubmed.ncbi.nlm.nih.gov/30223050/,https://doi.org/10.1016/j.jep.2018.09.022,China
+39431286,10.1021/acs.jafc.4c07351,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/39431286/,https://doi.org/10.1021/acs.jafc.4c07351,China
+34174489,10.1016/j.archger.2021.104464,Archives of gerontology and geriatrics,https://pubmed.ncbi.nlm.nih.gov/34174489/,https://doi.org/10.1016/j.archger.2021.104464,United States
+33535070,10.1016/j.neuint.2020.104938,Neurochemistry international,https://pubmed.ncbi.nlm.nih.gov/33535070/,https://doi.org/10.1016/j.neuint.2020.104938,Greece
+41110294,10.1016/j.dmd.2025.100166,Drug metabolism and disposition: the biological fate of chemicals,https://pubmed.ncbi.nlm.nih.gov/41110294/,https://doi.org/10.1016/j.dmd.2025.100166,India
+38664490,10.1038/s41380-024-02551-3,Molecular psychiatry,https://pubmed.ncbi.nlm.nih.gov/38664490/,https://doi.org/10.1038/s41380-024-02551-3,United States
+41761646,10.1177/13872877261418554,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/41761646/,https://doi.org/10.1177/13872877261418554,China
+40249933,10.14336/AD.2025.0337,Aging and disease,https://pubmed.ncbi.nlm.nih.gov/40249933/,https://doi.org/10.14336/AD.2025.0337,China
+33291597,10.3390/ijms21239255,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/33291597/,https://doi.org/10.3390/ijms21239255,Italy
+41238191,10.1016/j.jlr.2025.100944,Journal of lipid research,https://pubmed.ncbi.nlm.nih.gov/41238191/,https://doi.org/10.1016/j.jlr.2025.100944,China
+41721117,10.1007/s00726-026-03505-5,Amino acids,https://pubmed.ncbi.nlm.nih.gov/41721117/,https://doi.org/10.1007/s00726-026-03505-5,India
+39947548,10.1016/j.ijbiomac.2025.140945,International journal of biological macromolecules,https://pubmed.ncbi.nlm.nih.gov/39947548/,https://doi.org/10.1016/j.ijbiomac.2025.140945,China
+38329812,10.1172/jci.insight.168112,JCI insight,https://pubmed.ncbi.nlm.nih.gov/38329812/,https://doi.org/10.1172/jci.insight.168112,USA
+35139675,10.1177/23800844211072784,JDR clinical and translational research,https://pubmed.ncbi.nlm.nih.gov/35139675/,https://doi.org/10.1177/23800844211072784,United States
+29229199,10.1016/j.arcmed.2017.11.005,Archives of medical research,https://pubmed.ncbi.nlm.nih.gov/29229199/,https://doi.org/10.1016/j.arcmed.2017.11.005,México
+32504837,10.1016/j.phrs.2020.104928,Pharmacological research,https://pubmed.ncbi.nlm.nih.gov/32504837/,https://doi.org/10.1016/j.phrs.2020.104928,Spain
+36634180,10.1126/science.add1236,"Science (New York, N.Y.)",https://pubmed.ncbi.nlm.nih.gov/36634180/,https://doi.org/10.1126/science.add1236,United States
+41097145,10.3390/nu17193068,Nutrients,https://pubmed.ncbi.nlm.nih.gov/41097145/,https://doi.org/10.3390/nu17193068,Kazakhstan
+38435303,10.3389/fcimb.2024.1348279,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/38435303/,https://doi.org/10.3389/fcimb.2024.1348279,Republic of Korea
+34603329,10.3389/fimmu.2021.742173,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/34603329/,https://doi.org/10.3389/fimmu.2021.742173,Canada
+41679688,10.1016/j.cstres.2026.100150,Cell stress & chaperones,https://pubmed.ncbi.nlm.nih.gov/41679688/,https://doi.org/10.1016/j.cstres.2026.100150,USA
+41470813,10.3390/nu17243867,Nutrients,https://pubmed.ncbi.nlm.nih.gov/41470813/,https://doi.org/10.3390/nu17243867,Portugal/Spain
+39937394,10.1007/s11010-024-05201-y,Molecular and cellular biochemistry,https://pubmed.ncbi.nlm.nih.gov/39937394/,https://doi.org/10.1007/s11010-024-05201-y,China
+38687609,10.1093/nutrit/nuae034,Nutrition reviews,https://pubmed.ncbi.nlm.nih.gov/38687609/,https://doi.org/10.1093/nutrit/nuae034,Spain
+34571840,10.3390/cells10092191,Cells,https://pubmed.ncbi.nlm.nih.gov/34571840/,https://doi.org/10.3390/cells10092191,Poland
+40219707,10.1111/acel.70064,Aging cell,https://pubmed.ncbi.nlm.nih.gov/40219707/,https://doi.org/10.1111/acel.70064,China
+40080091,10.1093/ndt/gfae253,"Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",https://pubmed.ncbi.nlm.nih.gov/40080091/,https://doi.org/10.1093/ndt/gfae253,Switzerland
+41291207,10.1038/s42003-025-09235-w,Communications biology,https://pubmed.ncbi.nlm.nih.gov/41291207/,https://doi.org/10.1038/s42003-025-09235-w,China
+40812303,10.1016/j.chom.2025.07.018,Cell host & microbe,https://pubmed.ncbi.nlm.nih.gov/40812303/,https://doi.org/10.1016/j.chom.2025.07.018,China
+41739966,10.1021/acs.jafc.5c14758,Journal of agricultural and food chemistry,https://pubmed.ncbi.nlm.nih.gov/41739966/,https://doi.org/10.1021/acs.jafc.5c14758,China
+41346294,10.1002/mbo3.70173,MicrobiologyOpen,https://pubmed.ncbi.nlm.nih.gov/41346294/,https://doi.org/10.1002/mbo3.70173,México
+41310168,10.1038/s41598-025-29256-z,Scientific reports,https://pubmed.ncbi.nlm.nih.gov/41310168/,https://doi.org/10.1038/s41598-025-29256-z,Turkey
+32266160,10.3389/fcimb.2020.00098,Frontiers in cellular and infection microbiology,https://pubmed.ncbi.nlm.nih.gov/32266160/,https://doi.org/10.3389/fcimb.2020.00098,Netherlands
+39497291,10.1177/13872877241289057,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/39497291/,https://doi.org/10.1177/13872877241289057,France/United Kingdom
+33428888,10.1016/j.pnpbp.2020.110240,Progress in neuro-psychopharmacology & biological psychiatry,https://pubmed.ncbi.nlm.nih.gov/33428888/,https://doi.org/10.1016/j.pnpbp.2020.110240,UK
+37894774,10.3390/ijms242015094,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/37894774/,https://doi.org/10.3390/ijms242015094,Romania
+38802804,10.1186/s12888-024-05824-x,BMC psychiatry,https://pubmed.ncbi.nlm.nih.gov/38802804/,https://doi.org/10.1186/s12888-024-05824-x,China
+34578818,10.3390/nu13092940,Nutrients,https://pubmed.ncbi.nlm.nih.gov/34578818/,https://doi.org/10.3390/nu13092940,Portugal
+38878554,10.1016/j.clnu.2024.05.036,"Clinical nutrition (Edinburgh, Scotland)",https://pubmed.ncbi.nlm.nih.gov/38878554/,https://doi.org/10.1016/j.clnu.2024.05.036,Romania/Hungary
+39000116,10.3390/ijms25137006,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39000116/,https://doi.org/10.3390/ijms25137006,Poland
+29797112,10.1007/s00401-018-1856-5,Acta neuropathologica,https://pubmed.ncbi.nlm.nih.gov/29797112/,https://doi.org/10.1007/s00401-018-1856-5,Italy
+29644870,10.1080/21691401.2018.1458731,"Artificial cells, nanomedicine, and biotechnology",https://pubmed.ncbi.nlm.nih.gov/29644870/,https://doi.org/10.1080/21691401.2018.1458731,Canada
+41240244,10.1007/s12031-025-02438-0,Journal of molecular neuroscience : MN,https://pubmed.ncbi.nlm.nih.gov/41240244/,https://doi.org/10.1007/s12031-025-02438-0,Sri Lanka
+40662222,10.1111/jnc.70154,Journal of neurochemistry,https://pubmed.ncbi.nlm.nih.gov/40662222/,https://doi.org/10.1111/jnc.70154,Spain/Lithuania
+32272735,10.3390/ijms21072564,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/32272735/,https://doi.org/10.3390/ijms21072564,Italy
+41407165,10.1016/j.bcp.2025.117637,Biochemical pharmacology,https://pubmed.ncbi.nlm.nih.gov/41407165/,https://doi.org/10.1016/j.bcp.2025.117637,India
+35844606,10.3389/fimmu.2022.916066,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/35844606/,https://doi.org/10.3389/fimmu.2022.916066,South Korea
+38247208,10.4014/jmb.2311.11023,Journal of microbiology and biotechnology,https://pubmed.ncbi.nlm.nih.gov/38247208/,https://doi.org/10.4014/jmb.2311.11023,Republic of Korea
+41028649,10.1007/s11010-025-05397-7,Molecular and cellular biochemistry,https://pubmed.ncbi.nlm.nih.gov/41028649/,https://doi.org/10.1007/s11010-025-05397-7,India
+41687947,10.1016/j.cbpc.2026.110473,Comparative biochemistry and physiology. Toxicology & pharmacology : CBP,https://pubmed.ncbi.nlm.nih.gov/41687947/,https://doi.org/10.1016/j.cbpc.2026.110473,India
+40284169,10.3390/nu17081305,Nutrients,https://pubmed.ncbi.nlm.nih.gov/40284169/,https://doi.org/10.3390/nu17081305,Turkey/Saudi Arabia/Portugal
+27641441,10.1113/JP273106,The Journal of physiology,https://pubmed.ncbi.nlm.nih.gov/27641441/,https://doi.org/10.1113/JP273106,Ireland
+40640940,10.1186/s12974-025-03505-4,Journal of neuroinflammation,https://pubmed.ncbi.nlm.nih.gov/40640940/,https://doi.org/10.1186/s12974-025-03505-4,China
+34578939,10.3390/nu13093061,Nutrients,https://pubmed.ncbi.nlm.nih.gov/34578939/,https://doi.org/10.3390/nu13093061,Malaysia
+30701077,10.1038/s41522-018-0073-2,NPJ biofilms and microbiomes,https://pubmed.ncbi.nlm.nih.gov/30701077/,https://doi.org/10.1038/s41522-018-0073-2,Sweden
+39488100,10.1016/j.phymed.2024.156181,Phytomedicine : international journal of phytotherapy and phytopharmacology,https://pubmed.ncbi.nlm.nih.gov/39488100/,https://doi.org/10.1016/j.phymed.2024.156181,China
+34536490,10.1016/j.pharmthera.2021.107988,Pharmacology & therapeutics,https://pubmed.ncbi.nlm.nih.gov/34536490/,https://doi.org/10.1016/j.pharmthera.2021.107988,India/Oman/USA
+36639365,10.1038/s41467-023-35787-8,Nature communications,https://pubmed.ncbi.nlm.nih.gov/36639365/,https://doi.org/10.1038/s41467-023-35787-8,USA
+37437419,10.1016/j.nut.2023.112118,"Nutrition (Burbank, Los Angeles County, Calif.)",https://pubmed.ncbi.nlm.nih.gov/37437419/,https://doi.org/10.1016/j.nut.2023.112118,Turkey
+39377830,10.1007/s10571-024-01496-z,Cellular and molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/39377830/,https://doi.org/10.1007/s10571-024-01496-z,UK
+40394204,10.1007/s00415-025-13138-5,Journal of neurology,https://pubmed.ncbi.nlm.nih.gov/40394204/,https://doi.org/10.1007/s00415-025-13138-5,United Kingdom
+40683546,10.1016/j.micpath.2025.107905,Microbial pathogenesis,https://pubmed.ncbi.nlm.nih.gov/40683546/,https://doi.org/10.1016/j.micpath.2025.107905,Iran
+39273435,10.3390/ijms25179489,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39273435/,https://doi.org/10.3390/ijms25179489,Italy
+37562449,10.1055/s-0043-1771463,Seminars in neurology,https://pubmed.ncbi.nlm.nih.gov/37562449/,https://doi.org/10.1055/s-0043-1771463,United States
+41539591,10.1016/j.brainres.2026.150168,Brain research,https://pubmed.ncbi.nlm.nih.gov/41539591/,https://doi.org/10.1016/j.brainres.2026.150168,India
+40724948,10.3390/ijms26146698,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/40724948/,https://doi.org/10.3390/ijms26146698,China/Republic of Korea
+31148353,10.1111/jcmm.14429,Journal of cellular and molecular medicine,https://pubmed.ncbi.nlm.nih.gov/31148353/,https://doi.org/10.1111/jcmm.14429,United States
+29293462,10.2741/e826,Frontiers in bioscience (Elite edition),https://pubmed.ncbi.nlm.nih.gov/29293462/,https://doi.org/10.2741/e826,Malaysia
+41201057,10.3892/ijmm.2025.5686,International journal of molecular medicine,https://pubmed.ncbi.nlm.nih.gov/41201057/,https://doi.org/10.3892/ijmm.2025.5686,P.R. China
+38518598,10.1016/j.biopha.2024.116487,Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie,https://pubmed.ncbi.nlm.nih.gov/38518598/,https://doi.org/10.1016/j.biopha.2024.116487,Iran
+40845418,10.1016/j.nutres.2025.07.006,"Nutrition research (New York, N.Y.)",https://pubmed.ncbi.nlm.nih.gov/40845418/,https://doi.org/10.1016/j.nutres.2025.07.006,Brazil
+40819697,10.1016/j.physbeh.2025.115068,Physiology & behavior,https://pubmed.ncbi.nlm.nih.gov/40819697/,https://doi.org/10.1016/j.physbeh.2025.115068,China
+38706292,10.14283/jpad.2024.19,The journal of prevention of Alzheimer's disease,https://pubmed.ncbi.nlm.nih.gov/38706292/,https://doi.org/10.14283/jpad.2024.19,Luxembourg
+35654045,10.1016/j.chom.2022.05.005,Cell host & microbe,https://pubmed.ncbi.nlm.nih.gov/35654045/,https://doi.org/10.1016/j.chom.2022.05.005,USA
+34274348,10.1016/j.neuropharm.2021.108721,Neuropharmacology,https://pubmed.ncbi.nlm.nih.gov/34274348/,https://doi.org/10.1016/j.neuropharm.2021.108721,France
+39681288,10.1016/j.micpath.2024.107231,Microbial pathogenesis,https://pubmed.ncbi.nlm.nih.gov/39681288/,https://doi.org/10.1016/j.micpath.2024.107231,China
+33302404,10.3390/ijms21249338,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/33302404/,https://doi.org/10.3390/ijms21249338,Hungary
+39462280,10.1080/19490976.2024.2420765,Gut microbes,https://pubmed.ncbi.nlm.nih.gov/39462280/,https://doi.org/10.1080/19490976.2024.2420765,South Africa
+29031742,10.1016/j.sleep.2017.07.018,Sleep medicine,https://pubmed.ncbi.nlm.nih.gov/29031742/,https://doi.org/10.1016/j.sleep.2017.07.018,United States
+39333064,10.1038/s41467-024-52398-z,Nature communications,https://pubmed.ncbi.nlm.nih.gov/39333064/,https://doi.org/10.1038/s41467-024-52398-z,China
+31786943,10.1556/030.66.2019.038,Acta microbiologica et immunologica Hungarica,https://pubmed.ncbi.nlm.nih.gov/31786943/,https://doi.org/10.1556/030.66.2019.038,Thailand
+33138351,10.1021/acsnano.0c07258,ACS nano,https://pubmed.ncbi.nlm.nih.gov/33138351/,https://doi.org/10.1021/acsnano.0c07258,Australia/China
+39796536,10.3390/nu17010102,Nutrients,https://pubmed.ncbi.nlm.nih.gov/39796536/,https://doi.org/10.3390/nu17010102,Italy
+40712381,10.1016/j.micres.2025.128286,Microbiological research,https://pubmed.ncbi.nlm.nih.gov/40712381/,https://doi.org/10.1016/j.micres.2025.128286,PR China
+39942791,10.3390/molecules30030687,"Molecules (Basel, Switzerland)",https://pubmed.ncbi.nlm.nih.gov/39942791/,https://doi.org/10.3390/molecules30030687,Brazil
+39536739,10.1159/000542557,"Medical principles and practice : international journal of the Kuwait University, Health Science Centre",https://pubmed.ncbi.nlm.nih.gov/39536739/,https://doi.org/10.1159/000542557,India
+38772098,10.1016/j.jnha.2024.100264,"The journal of nutrition, health & aging",https://pubmed.ncbi.nlm.nih.gov/38772098/,https://doi.org/10.1016/j.jnha.2024.100264,Taiwan
+37555470,10.1039/d3fo01835k,Food & function,https://pubmed.ncbi.nlm.nih.gov/37555470/,https://doi.org/10.1039/d3fo01835k,China
+36400238,10.1016/j.pharmthera.2022.108311,Pharmacology & therapeutics,https://pubmed.ncbi.nlm.nih.gov/36400238/,https://doi.org/10.1016/j.pharmthera.2022.108311,UK/USA
+31917834,10.1093/gerona/glaa006,"The journals of gerontology. Series A, Biological sciences and medical sciences",https://pubmed.ncbi.nlm.nih.gov/31917834/,https://doi.org/10.1093/gerona/glaa006,Canada
+39570793,10.1158/0008-5472.CAN-24-3041,Cancer research,https://pubmed.ncbi.nlm.nih.gov/39570793/,https://doi.org/10.1158/0008-5472.CAN-24-3041,United States
+38142919,10.1016/j.bbi.2023.12.023,"Brain, behavior, and immunity",https://pubmed.ncbi.nlm.nih.gov/38142919/,https://doi.org/10.1016/j.bbi.2023.12.023,Australia
+34245757,10.1016/j.neubiorev.2021.07.004,Neuroscience and biobehavioral reviews,https://pubmed.ncbi.nlm.nih.gov/34245757/,https://doi.org/10.1016/j.neubiorev.2021.07.004,Italy/Spain/Turkey
+29660942,10.3233/JAD-171151,Journal of Alzheimer's disease : JAD,https://pubmed.ncbi.nlm.nih.gov/29660942/,https://doi.org/10.3233/JAD-171151,USA
+40179831,10.1159/000545484,Neuroimmunomodulation,https://pubmed.ncbi.nlm.nih.gov/40179831/,https://doi.org/10.1159/000545484,USA
+31846737,10.1016/j.nbd.2019.104714,Neurobiology of disease,https://pubmed.ncbi.nlm.nih.gov/31846737/,https://doi.org/10.1016/j.nbd.2019.104714,United States
+40408818,10.1016/j.gerinurse.2025.05.014,"Geriatric nursing (New York, N.Y.)",https://pubmed.ncbi.nlm.nih.gov/40408818/,https://doi.org/10.1016/j.gerinurse.2025.05.014,PR China
+30052654,10.1371/journal.pone.0201073,PloS one,https://pubmed.ncbi.nlm.nih.gov/30052654/,https://doi.org/10.1371/journal.pone.0201073,United Kingdom
+28215162,10.2174/0929867324666170216113756,Current medicinal chemistry,https://pubmed.ncbi.nlm.nih.gov/28215162/,https://doi.org/10.2174/0929867324666170216113756,Italy
+41324859,10.1007/s12035-025-05538-5,Molecular neurobiology,https://pubmed.ncbi.nlm.nih.gov/41324859/,https://doi.org/10.1007/s12035-025-05538-5,China
+41569054,10.26402/jpp.2025.6.02,Journal of physiology and pharmacology : an official journal of the Polish Physiological Society,https://pubmed.ncbi.nlm.nih.gov/41569054/,https://doi.org/10.26402/jpp.2025.6.02,Poland
+40891897,10.23736/S2724-5985.25.03866-5,Minerva gastroenterology,https://pubmed.ncbi.nlm.nih.gov/40891897/,https://doi.org/10.23736/S2724-5985.25.03866-5,Italy
+40608189,10.1007/s12017-025-08870-0,Neuromolecular medicine,https://pubmed.ncbi.nlm.nih.gov/40608189/,https://doi.org/10.1007/s12017-025-08870-0,India
+34703027,10.1038/s41574-021-00575-1,Nature reviews. Endocrinology,https://pubmed.ncbi.nlm.nih.gov/34703027/,https://doi.org/10.1038/s41574-021-00575-1,USA
+37213047,10.1007/s11357-023-00799-1,GeroScience,https://pubmed.ncbi.nlm.nih.gov/37213047/,https://doi.org/10.1007/s11357-023-00799-1,United States
+40876766,10.1016/j.micpath.2025.108008,Microbial pathogenesis,https://pubmed.ncbi.nlm.nih.gov/40876766/,https://doi.org/10.1016/j.micpath.2025.108008,India/Egypt/South Korea
+39201374,10.3390/ijms25168690,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39201374/,https://doi.org/10.3390/ijms25168690,USA
+28768369,10.1111/nyas.13416,Annals of the New York Academy of Sciences,https://pubmed.ncbi.nlm.nih.gov/28768369/,https://doi.org/10.1111/nyas.13416,Ireland
+37107583,10.3390/genes14040825,Genes,https://pubmed.ncbi.nlm.nih.gov/37107583/,https://doi.org/10.3390/genes14040825,Japan
+33400024,10.1007/s11064-020-03187-9,Neurochemical research,https://pubmed.ncbi.nlm.nih.gov/33400024/,https://doi.org/10.1007/s11064-020-03187-9,India
+33717189,10.3389/fimmu.2021.638867,Frontiers in immunology,https://pubmed.ncbi.nlm.nih.gov/33717189/,https://doi.org/10.3389/fimmu.2021.638867,United States
+38994673,10.1039/d4fo00660g,Food & function,https://pubmed.ncbi.nlm.nih.gov/38994673/,https://doi.org/10.1039/d4fo00660g,Brazil
+39201409,10.3390/ijms25168722,International journal of molecular sciences,https://pubmed.ncbi.nlm.nih.gov/39201409/,https://doi.org/10.3390/ijms25168722,Italy
+39832641,10.1016/j.advnut.2025.100376,"Advances in nutrition (Bethesda, Md.)",https://pubmed.ncbi.nlm.nih.gov/39832641/,https://doi.org/10.1016/j.advnut.2025.100376,United States
+38730498,10.1186/s12974-024-03118-3,Journal of neuroinflammation,https://pubmed.ncbi.nlm.nih.gov/38730498/,https://doi.org/10.1186/s12974-024-03118-3,United States
+40219624,10.1111/eci.70045,European journal of clinical investigation,https://pubmed.ncbi.nlm.nih.gov/40219624/,https://doi.org/10.1111/eci.70045,Turkey
+40732936,10.3390/nu17142311,Nutrients,https://pubmed.ncbi.nlm.nih.gov/40732936/,https://doi.org/10.3390/nu17142311,Poland
+39519743,10.3390/molecules29215102,"Molecules (Basel, Switzerland)",https://pubmed.ncbi.nlm.nih.gov/39519743/,https://doi.org/10.3390/molecules29215102,Japan
+28784051,10.1080/1028415X.2017.1360558,Nutritional neuroscience,https://pubmed.ncbi.nlm.nih.gov/28784051/,https://doi.org/10.1080/1028415X.2017.1360558,USA
+38427291,10.1007/s13668-024-00521-3,Current nutrition reports,https://pubmed.ncbi.nlm.nih.gov/38427291/,https://doi.org/10.1007/s13668-024-00521-3,Greece

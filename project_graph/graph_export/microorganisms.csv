@@ -1,0 +1,556 @@
+microorganism_id,name,canonical_name,entity_type
+genus:1485,Clostridium,Clostridium,microorganism
+genus:816,Bacteroides,Bacteroides,microorganism
+unknown:gut_microbiota,gut microbiota,gut microbiota,microorganism
+unknown:gut_bacterial_taxa,gut bacterial taxa,gut bacterial taxa,microorganism
+unknown:未提供具体微生物名称,未提供具体微生物名称,未提供具体微生物名称,microorganism
+phylum:1239,Firmicutes,Firmicutes,microorganism
+phylum:976,Bacteroidetes,Bacteroidetes,microorganism
+genus:1678,Bifidobacterium,Bifidobacterium,microorganism
+unknown:bacterial_amyloid,bacterial amyloid,bacterial amyloid,microorganism
+unknown:short_chain_fatty_acid_(scfa)-producing_species,short chain fatty acid (SCFA)-producing species,short chain fatty acid (SCFA)-producing species,microorganism
+unknown:distinct_hub_bacteria,distinct hub bacteria,distinct hub bacteria,microorganism
+phylum:201174,Actinobacteria,Actinobacteria,microorganism
+genus:1263,Ruminococcus,Ruminococcus,microorganism
+unknown:lachnospiraceae,Lachnospiraceae,Lachnospiraceae,microorganism
+unknown:selenomonadales,Selenomonadales,Selenomonadales,microorganism
+species:239935,Akkermansia muciniphila,Akkermansia muciniphila,microorganism
+unknown:phascolarctobacterium,Phascolarctobacterium,Phascolarctobacterium,microorganism
+genus:561,Escherichia,Escherichia,microorganism
+phylum:1224,Proteobacteria,Proteobacteria,microorganism
+genus:1578,Lactobacillus reuteri,Lactobacillus reuteri,microorganism
+unknown:unspecified_gut_microbiota,unspecified gut microbiota,unspecified gut microbiota,microorganism
+unknown:gpr84,GPR84,GPR84,microorganism
+genus:1730,Eubacterium rectale,Eubacterium rectale,microorganism
+unknown:enterobacteriales,Enterobacteriales,Enterobacteriales,microorganism
+unknown:enterobacteriaceae,Enterobacteriaceae,Enterobacteriaceae,microorganism
+species:817,Bacteroides fragilis,Bacteroides fragilis,microorganism
+unknown:bacteroidota,Bacteroidota,Bacteroidota,microorganism
+genus:838,Paraprevotella clara,Paraprevotella clara,microorganism
+unknown:gut_bacteria,gut bacteria,gut bacteria,microorganism
+unknown:staphylococcus,Staphylococcus,Staphylococcus,microorganism
+unknown:anaerostipes,Anaerostipes,Anaerostipes,microorganism
+unknown:gram-negative_bacteria,Gram-negative bacteria,Gram-negative bacteria,microorganism
+species:853,Faecalibacterium prausnitzii,Faecalibacterium prausnitzii,microorganism
+genus:239934,Akkermansia,Akkermansia,microorganism
+unknown:slackia,Slackia,Slackia,microorganism
+unknown:christensenellaceae,Christensenellaceae,Christensenellaceae,microorganism
+unknown:erysipelotriaceae,Erysipelotriaceae,Erysipelotriaceae,microorganism
+unknown:blautia,Blautia,Blautia,microorganism
+unknown:bacilli,Bacilli,Bacilli,microorganism
+unknown:collinsella,Collinsella,Collinsella,microorganism
+unknown:veillonella,Veillonella,Veillonella,microorganism
+unknown:probiotics,probiotics,probiotics,microorganism
+unknown:short-chain_fatty_acids_producing_bacteria,short-chain fatty acids producing bacteria,short-chain fatty acids producing bacteria,microorganism
+species:511145,Escherichia coli,Escherichia coli,microorganism
+unknown:oral_bacteria,oral bacteria,oral bacteria,microorganism
+unknown:archaea,archaea,archaea,microorganism
+unknown:viruses,viruses,viruses,microorganism
+unknown:unicellular_eukaryotes,unicellular eukaryotes,unicellular eukaryotes,microorganism
+unknown:pathogenic_microbes,pathogenic microbes,pathogenic microbes,microorganism
+unknown:tenericutes,Tenericutes,Tenericutes,microorganism
+unknown:clostridia,Clostridia,Clostridia,microorganism
+unknown:clostridiales,Clostridiales,Clostridiales,microorganism
+unknown:bacteroidaceae,Bacteroidaceae,Bacteroidaceae,microorganism
+unknown:coriobacteriaceae,Coriobacteriaceae,Coriobacteriaceae,microorganism
+unknown:burkholderiales,Burkholderiales,Burkholderiales,microorganism
+unknown:sutterellaceae,Sutterellaceae,Sutterellaceae,microorganism
+unknown:periodontal_bacteria,periodontal bacteria,periodontal bacteria,microorganism
+unknown:gut_microbiota_(gmb),gut microbiota (GMB),gut microbiota (GMB),microorganism
+unknown:gut-microbiota,gut-microbiota,gut-microbiota,microorganism
+unknown:intestinal_microbiota,intestinal microbiota,intestinal microbiota,microorganism
+unknown:bifidumbacterium_spp.,Bifidumbacterium spp.,Bifidumbacterium spp.,microorganism
+unknown:unspecified,unspecified,unspecified,microorganism
+unknown:serotonin,serotonin,serotonin,microorganism
+unknown:porphyromonas_gingivalis,Porphyromonas gingivalis,Porphyromonas gingivalis,microorganism
+unknown:intestinal_flora,intestinal flora,intestinal flora,microorganism
+unknown:fungal_microbiota_(mycobiome),fungal microbiota (mycobiome),fungal microbiota (mycobiome),microorganism
+unknown:microbial_imbalance,microbial imbalance,microbial imbalance,microorganism
+unknown:symbiotic_microbiota,symbiotic microbiota,symbiotic microbiota,microorganism
+genus:216851,Faecalibacterium,Faecalibacterium,microorganism
+unknown:agathobacter,Agathobacter,Agathobacter,microorganism
+unknown:un_f__lachnospiraceae,un_f__Lachnospiraceae,un_f__Lachnospiraceae,microorganism
+unknown:dorea,Dorea,Dorea,microorganism
+unknown:butyricicoccus,Butyricicoccus,Butyricicoccus,microorganism
+unknown:microbiota,microbiota,microbiota,microorganism
+unknown:gut_microbiota_(gm),gut microbiota (GM),gut microbiota (GM),microorganism
+unknown:megamonas,Megamonas,Megamonas,microorganism
+unknown:serratia,Serratia,Serratia,microorganism
+unknown:leptotrichia,Leptotrichia,Leptotrichia,microorganism
+unknown:cf231,CF231,CF231,microorganism
+unknown:victivallis,Victivallis,Victivallis,microorganism
+genus:1350,Enterococcus,Enterococcus,microorganism
+unknown:mitsuokella,Mitsuokella,Mitsuokella,microorganism
+unknown:gut_microbiome,gut microbiome,gut microbiome,microorganism
+unknown:gut/oral_microbiota,gut/oral microbiota,gut/oral microbiota,microorganism
+unknown:bacterial_amyloids,bacterial amyloids,bacterial amyloids,microorganism
+unknown:oscillibacter,Oscillibacter,Oscillibacter,microorganism
+unknown:bifidobacteria,Bifidobacteria,Bifidobacteria,microorganism
+unknown:evtepia_gabavorous,Evtepia gabavorous,Evtepia gabavorous,microorganism
+unknown:cuneatibacter_sp.,Cuneatibacter sp.,Cuneatibacter sp.,microorganism
+unknown:herpes_simplex_virus_type_1,Herpes simplex virus type 1,Herpes simplex virus type 1,microorganism
+unknown:chlamydia_pneumoniae,Chlamydia pneumoniae,Chlamydia pneumoniae,microorganism
+unknown:butyrivibrio,Butyrivibrio,Butyrivibrio,microorganism
+unknown:β-glucuronidase_(β-gus)_activity,β-glucuronidase (β-GUS) activity,β-glucuronidase (β-GUS) activity,microorganism
+unknown:alistipes,Alistipes,Alistipes,microorganism
+unknown:barnesiella,Barnesiella,Barnesiella,microorganism
+unknown:trimethylamine_n-oxide_(tmao),Trimethylamine N-oxide (TMAO),Trimethylamine N-oxide (TMAO),microorganism
+unknown:pro-inflammatory_pathogenic_bacteria,pro-inflammatory pathogenic bacteria,pro-inflammatory pathogenic bacteria,microorganism
+unknown:anti-inflammatory_response-mediating_bacteria,anti-inflammatory response-mediating bacteria,anti-inflammatory response-mediating bacteria,microorganism
+unknown:methanobrevibacter,Methanobrevibacter,Methanobrevibacter,microorganism
+unknown:odoribacter,Odoribacter,Odoribacter,microorganism
+unknown:pyramidobacter,Pyramidobacter,Pyramidobacter,microorganism
+unknown:gemmiger,Gemmiger,Gemmiger,microorganism
+unknown:slab51,SLAB51,SLAB51,microorganism
+unknown:several_bacteria_and_viruses,several bacteria and viruses,several bacteria and viruses,microorganism
+unknown:butyrate-producing_bacteria,butyrate-producing bacteria,butyrate-producing bacteria,microorganism
+unknown:eggerthella,Eggerthella,Eggerthella,microorganism
+unknown:helicobacter_pylori,Helicobacter pylori,Helicobacter pylori,microorganism
+unknown:harmful_bacteria,harmful bacteria,harmful bacteria,microorganism
+unknown:intestinal_microflora,intestinal microflora,intestinal microflora,microorganism
+unknown:lactococcus,Lactococcus,Lactococcus,microorganism
+unknown:beneficial_microbes,beneficial microbes,beneficial microbes,microorganism
+unknown:opportunistic_pathogens,opportunistic pathogens,opportunistic pathogens,microorganism
+unknown:microbiota_composition,microbiota composition,microbiota composition,microorganism
+unknown:enterobacteria,Enterobacteria,Enterobacteria,microorganism
+unknown:bacillus_cereus,Bacillus cereus,Bacillus cereus,microorganism
+unknown:e._rectale,E. rectale,E. rectale,microorganism
+unknown:b._fragilis,B. fragilis,B. fragilis,microorganism
+unknown:lactobacilli,Lactobacilli,Lactobacilli,microorganism
+unknown:gut_bacterial_genera,gut bacterial genera,gut bacterial genera,microorganism
+unknown:acidobacteriota,Acidobacteriota,Acidobacteriota,microorganism
+unknown:verrucomicrobiota,Verrucomicrobiota,Verrucomicrobiota,microorganism
+unknown:planctomycetota,Planctomycetota,Planctomycetota,microorganism
+unknown:synergistota,Synergistota,Synergistota,microorganism
+unknown:clostridia_bacterium,Clostridia bacterium,Clostridia bacterium,microorganism
+unknown:castellaniella,Castellaniella,Castellaniella,microorganism
+unknown:erysipelotrichaceae_ucg-003,Erysipelotrichaceae UCG-003,Erysipelotrichaceae UCG-003,microorganism
+genus:841,Roseburia,Roseburia,microorganism
+unknown:tuzzerella,Tuzzerella,Tuzzerella,microorganism
+unknown:lactobacillaceae,Lactobacillaceae,Lactobacillaceae,microorganism
+unknown:monoglobus,Monoglobus,Monoglobus,microorganism
+unknown:christensenellaceae_r-7_group,Christensenellaceae R-7 group,Christensenellaceae R-7 group,microorganism
+unknown:flavobacterium,Flavobacterium,Flavobacterium,microorganism
+unknown:ohtaekwangia,Ohtaekwangia,Ohtaekwangia,microorganism
+unknown:lactiplantibacillus,Lactiplantibacillus,Lactiplantibacillus,microorganism
+unknown:tyzzerella,Tyzzerella,Tyzzerella,microorganism
+unknown:haemophilus,Haemophilus,Haemophilus,microorganism
+unknown:clostridiaceae,Clostridiaceae,Clostridiaceae,microorganism
+unknown:probiotic,probiotic,probiotic,microorganism
+unknown:gut_microbes,gut microbes,gut microbes,microorganism
+unknown:gerobiotics,gerobiotics,gerobiotics,microorganism
+unknown:gut_pathobionts,gut pathobionts,gut pathobionts,microorganism
+unknown:proinflammatory_bacteria,proinflammatory bacteria,proinflammatory bacteria,microorganism
+unknown:prebiotic,prebiotic,prebiotic,microorganism
+unknown:synbiotic,synbiotic,synbiotic,microorganism
+unknown:postbiotics,postbiotics,postbiotics,microorganism
+unknown:paraprobiotics,paraprobiotics,paraprobiotics,microorganism
+unknown:human_gut_microbiota,human gut microbiota,human gut microbiota,microorganism
+unknown:oral_and_gut_microbiota,oral and gut microbiota,oral and gut microbiota,microorganism
+unknown:e._coli,E. coli,E. coli,microorganism
+unknown:verrucomicrobia,Verrucomicrobia,Verrucomicrobia,microorganism
+unknown:probiotic_bacteria,probiotic bacteria,probiotic bacteria,microorganism
+unknown:protective_symbionts,protective symbionts,protective symbionts,microorganism
+unknown:pro-inflammatory_taxa,pro-inflammatory taxa,pro-inflammatory taxa,microorganism
+unknown:blautia_hydrogenotrophica,Blautia hydrogenotrophica,Blautia hydrogenotrophica,microorganism
+unknown:anaerotruncus_colihominis,Anaerotruncus colihominis,Anaerotruncus colihominis,microorganism
+unknown:gordonibacter_pamelaeae,Gordonibacter pamelaeae,Gordonibacter pamelaeae,microorganism
+unknown:amyloid-β,Amyloid-β,Amyloid-β,microorganism
+unknown:anaerobic_species,anaerobic species,anaerobic species,microorganism
+unknown:gut_microorganisms,gut microorganisms,gut microorganisms,microorganism
+unknown:short-chain_fatty_acids_(scfa),short-chain fatty acids (SCFA),short-chain fatty acids (SCFA),microorganism
+unknown:proinflammatory_taxa,proinflammatory taxa,proinflammatory taxa,microorganism
+unknown:bacillus_sp._46,Bacillus sp. 46,Bacillus sp. 46,microorganism
+unknown:alistipes_indistinctus_yit_12060,Alistipes indistinctus YIT 12060,Alistipes indistinctus YIT 12060,microorganism
+unknown:oribacter_laneus_yit_12061,Oribacter laneus YIT 12061,Oribacter laneus YIT 12061,microorganism
+unknown:bosea,Bosea,Bosea,microorganism
+unknown:fusobacterium,Fusobacterium,Fusobacterium,microorganism
+unknown:anaerotruncus,Anaerotruncus,Anaerotruncus,microorganism
+unknown:coprobacillus,Coprobacillus,Coprobacillus,microorganism
+unknown:psychobiotics,psychobiotics,psychobiotics,microorganism
+unknown:small_intestinal_bacterial_overgrowth_(sibo),small intestinal bacterial overgrowth (SIBO),small intestinal bacterial overgrowth (SIBO),microorganism
+unknown:corynebacterium,Corynebacterium,Corynebacterium,microorganism
+unknown:pathogenic_bacteria,pathogenic bacteria,pathogenic bacteria,microorganism
+unknown:turicibacteriaceae,Turicibacteriaceae,Turicibacteriaceae,microorganism
+unknown:rikenellaceae,Rikenellaceae,Rikenellaceae,microorganism
+unknown:sutterella,Sutterella,Sutterella,microorganism
+unknown:erysipelotrichaceae,Erysipelotrichaceae,Erysipelotrichaceae,microorganism
+unknown:ruminococcaceae,Ruminococcaceae,Ruminococcaceae,microorganism
+unknown:romboutsia_ilealis,Romboutsia ilealis,Romboutsia ilealis,microorganism
+unknown:turicibacter_species,Turicibacter species,Turicibacter species,microorganism
+unknown:short-chain_fatty_acid-producing_gut_microbes,short-chain fatty acid-producing gut microbes,short-chain fatty acid-producing gut microbes,microorganism
+unknown:pathogens,pathogens,pathogens,microorganism
+unknown:chlamydia_species,Chlamydia species,Chlamydia species,microorganism
+unknown:human_papillomavirus_(hpv),Human papillomavirus (HPV),Human papillomavirus (HPV),microorganism
+unknown:candida_species,Candida species,Candida species,microorganism
+unknown:yeast,yeast,yeast,microorganism
+unknown:commensal_bacteria,commensal bacteria,commensal bacteria,microorganism
+unknown:probiotic_supplementation,probiotic supplementation,probiotic supplementation,microorganism
+unknown:oral_microbiota,oral microbiota,oral microbiota,microorganism
+unknown:fusicatenibacter,Fusicatenibacter,Fusicatenibacter,microorganism
+unknown:fecalibacterium,Fecalibacterium,Fecalibacterium,microorganism
+unknown:holdemanella,Holdemanella,Holdemanella,microorganism
+unknown:romboutsia,Romboutsia,Romboutsia,microorganism
+unknown:short-chain_fatty_acids,short-chain fatty acids,short-chain fatty acids,microorganism
+unknown:lipopolysaccharides,lipopolysaccharides,lipopolysaccharides,microorganism
+unknown:trimethylamine_n-oxide,trimethylamine N-oxide,trimethylamine N-oxide,microorganism
+unknown:h._pylori,H. pylori,H. pylori,microorganism
+unknown:quinolone,quinolone,quinolone,microorganism
+unknown:broad-spectrum_antibiotics,broad-spectrum antibiotics,broad-spectrum antibiotics,microorganism
+unknown:未知,未知,未知,microorganism
+unknown:uc5-1-2e3,UC5-1-2E3,UC5-1-2E3,microorganism
+unknown:desulfivibrio,Desulfivibrio,Desulfivibrio,microorganism
+unknown:lachnospiracea_nk4a136,Lachnospiracea_NK4A136,Lachnospiracea_NK4A136,microorganism
+unknown:rikenella,Rikenella,Rikenella,microorganism
+unknown:helicobacter,Helicobacter,Helicobacter,microorganism
+unknown:oscillospira,Oscillospira,Oscillospira,microorganism
+unknown:af12,AF12,AF12,microorganism
+"unknown:clostridial_clusters_i,_iv,_xi,_xv,_xiva","Clostridial clusters I, IV, XI, XV, XIVa","Clostridial clusters I, IV, XI, XV, XIVa",microorganism
+unknown:desulfovibrio,Desulfovibrio,Desulfovibrio,microorganism
+unknown:candida_tropicalis,Candida tropicalis,Candida tropicalis,microorganism
+genus:1301,Streptococcus,Streptococcus,microorganism
+unknown:nakaseomyces,Nakaseomyces,Nakaseomyces,microorganism
+unknown:dermabacter_spp.,Dermabacter spp.,Dermabacter spp.,microorganism
+unknown:romboutsia_spp.,Romboutsia spp.,Romboutsia spp.,microorganism
+unknown:meiothermus_spp.,Meiothermus spp.,Meiothermus spp.,microorganism
+unknown:ruminococcaceae_ugc_009,Ruminococcaceae UGC 009,Ruminococcaceae UGC 009,microorganism
+unknown:multiple_bacteria,multiple Bacteria,multiple Bacteria,microorganism
+unknown:novosphingobium,Novosphingobium,Novosphingobium,microorganism
+unknown:hafnia-obesumbacterium,Hafnia-Obesumbacterium,Hafnia-Obesumbacterium,microorganism
+unknown:dickeya,Dickeya,Dickeya,microorganism
+unknown:exiguobacterium,Exiguobacterium,Exiguobacterium,microorganism
+unknown:carnobacterium,Carnobacterium,Carnobacterium,microorganism
+unknown:acinetobacter,Acinetobacter,Acinetobacter,microorganism
+unknown:klebsiella,Klebsiella,Klebsiella,microorganism
+unknown:pseudomonadota,Pseudomonadota,Pseudomonadota,microorganism
+unknown:actinomycetota,Actinomycetota,Actinomycetota,microorganism
+unknown:propionate-producing_bacteria,propionate-producing bacteria,propionate-producing bacteria,microorganism
+unknown:helicobacteraceae,Helicobacteraceae,Helicobacteraceae,microorganism
+unknown:desulfovibrionaceae,Desulfovibrionaceae,Desulfovibrionaceae,microorganism
+unknown:sphingomonas,Sphingomonas,Sphingomonas,microorganism
+unknown:anaerobacterium,Anaerobacterium,Anaerobacterium,microorganism
+unknown:papillibacter,Papillibacter,Papillibacter,microorganism
+unknown:chitinophagaceae,Chitinophagaceae,Chitinophagaceae,microorganism
+unknown:taibaiella,Taibaiella,Taibaiella,microorganism
+unknown:fusobacteria,Fusobacteria,Fusobacteria,microorganism
+unknown:bacterial_species,bacterial species,bacterial species,microorganism
+unknown:fungal_species,fungal species,fungal species,microorganism
+unknown:archaeal_species,archaeal species,archaeal species,microorganism
+unknown:viral_species,viral species,viral species,microorganism
+unknown:mt104,MT104,MT104,microorganism
+unknown:gastrointestinal_infections,gastrointestinal infections,gastrointestinal infections,microorganism
+unknown:pseudomonas,Pseudomonas,Pseudomonas,microorganism
+unknown:gut_flora,gut flora,gut flora,microorganism
+unknown:adas,ADAS,ADAS,microorganism
+unknown:gram-negative_bacilli,Gram-negative bacilli,Gram-negative bacilli,microorganism
+unknown:unclear,unclear,unclear,microorganism
+unknown:gut_microbiome_(gm),gut microbiome (GM),gut microbiome (GM),microorganism
+unknown:uncultured_bacteroidales,uncultured Bacteroidales,uncultured Bacteroidales,microorganism
+unknown:human_gut_microbiome,human gut microbiome,human gut microbiome,microorganism
+unknown:beneficial_microbiota,beneficial microbiota,beneficial microbiota,microorganism
+unknown:harmful_microbiota,harmful microbiota,harmful microbiota,microorganism
+unknown:keystone_taxa,keystone taxa,keystone taxa,microorganism
+unknown:connector_species,connector species,connector species,microorganism
+unknown:short-chain_fatty_acid_(scfa)-producing_bacteria,short-chain fatty acid (SCFA)-producing bacteria,short-chain fatty acid (SCFA)-producing bacteria,microorganism
+unknown:harmful_gut_microbiota,harmful gut microbiota,harmful gut microbiota,microorganism
+unknown:erysipelatoclostridiaceae,Erysipelatoclostridiaceae,Erysipelatoclostridiaceae,microorganism
+unknown:erysipelotrichales,Erysipelotrichales,Erysipelotrichales,microorganism
+unknown:patescibacteria,Patescibacteria,Patescibacteria,microorganism
+unknown:saccharimonadales,Saccharimonadales,Saccharimonadales,microorganism
+unknown:saccharimonadia,Saccharimonadia,Saccharimonadia,microorganism
+unknown:lachnospiraceae_ucg-004,Lachnospiraceae UCG-004,Lachnospiraceae UCG-004,microorganism
+unknown:24_genera,24 genera,24 genera,microorganism
+unknown:25_go_features,25 GO features,25 GO features,microorganism
+unknown:33_ko_features,33 KO features,33 KO features,microorganism
+unknown:gut_dysbiosis,gut dysbiosis,gut dysbiosis,microorganism
+unknown:unspecified_gut_microbiome_species,unspecified gut microbiome species,unspecified gut microbiome species,microorganism
+unknown:sclerotiniaceae,Sclerotiniaceae,Sclerotiniaceae,microorganism
+unknown:phaffomyceteceae,Phaffomyceteceae,Phaffomyceteceae,microorganism
+unknown:trichocomaceae,Trichocomaceae,Trichocomaceae,microorganism
+unknown:cystofilobasidiaceae,Cystofilobasidiaceae,Cystofilobasidiaceae,microorganism
+unknown:togniniaceae,Togniniaceae,Togniniaceae,microorganism
+unknown:botrytis,Botrytis,Botrytis,microorganism
+unknown:kazachstania,Kazachstania,Kazachstania,microorganism
+unknown:phaeoacremonium,Phaeoacremonium,Phaeoacremonium,microorganism
+unknown:cladosporium,Cladosporium,Cladosporium,microorganism
+unknown:meyerozyma,Meyerozyma,Meyerozyma,microorganism
+unknown:agaricus,Agaricus,Agaricus,microorganism
+unknown:mrakia,Mrakia,Mrakia,microorganism
+unknown:saccharomyces,Saccharomyces,Saccharomyces,microorganism
+unknown:claviceps,Claviceps,Claviceps,microorganism
+unknown:bryantella,Bryantella,Bryantella,microorganism
+unknown:acetate,Acetate,Acetate,microorganism
+unknown:klebsiella_pneumoniae,Klebsiella pneumoniae,Klebsiella pneumoniae,microorganism
+unknown:alzheimer's_disease_associated_bacteria,Alzheimer's disease associated bacteria,Alzheimer's disease associated bacteria,microorganism
+unknown:1order,1order,1order,microorganism
+unknown:1_phylum,1 phylum,1 phylum,microorganism
+unknown:1unclassified,1unclassified,1unclassified,microorganism
+unknown:9_species,9 species,9 species,microorganism
+unknown:11_genera,11 genera,11 genera,microorganism
+unknown:agathobaculum_butyriciproducens,Agathobaculum butyriciproducens,Agathobaculum butyriciproducens,microorganism
+unknown:actinomycetes,Actinomycetes,Actinomycetes,microorganism
+unknown:borrelia_burgdorferi,Borrelia burgdorferi,Borrelia burgdorferi,microorganism
+unknown:alcaligenaceae,Alcaligenaceae,Alcaligenaceae,microorganism
+unknown:flavonifractor,Flavonifractor,Flavonifractor,microorganism
+unknown:haemophilus_parainfluenzae,Haemophilus parainfluenzae,Haemophilus parainfluenzae,microorganism
+unknown:trimethylamine-n-oxide,Trimethylamine-N-Oxide,Trimethylamine-N-Oxide,microorganism
+unknown:eisenbergiella,Eisenbergiella,Eisenbergiella,microorganism
+unknown:intestinimonas,Intestinimonas,Intestinimonas,microorganism
+unknown:glycodeoxycholic_acid_(gdca),glycodeoxycholic acid (GDCA),glycodeoxycholic acid (GDCA),microorganism
+unknown:multiple_overlapping_bacterial_species,multiple overlapping bacterial species,multiple overlapping bacterial species,microorganism
+unknown:presenilins,Presenilins,Presenilins,microorganism
+unknown:colon_microbiota,colon microbiota,colon microbiota,microorganism
+unknown:dialister_invisus,Dialister invisus,Dialister invisus,microorganism
+unknown:clostridia_ucg-014,Clostridia_UCG-014,Clostridia_UCG-014,microorganism
+unknown:moryella,Moryella,Moryella,microorganism
+unknown:lachnospiraceae_nd3007_group,Lachnospiraceae_ND3007_group,Lachnospiraceae_ND3007_group,microorganism
+unknown:capnocytophaga_sp,Capnocytophaga sp,Capnocytophaga sp,microorganism
+unknown:selenomonas_artemidis,Selenomonas artemidis,Selenomonas artemidis,microorganism
+unknown:fusobacterium_nucleatum,Fusobacterium nucleatum,Fusobacterium nucleatum,microorganism
+unknown:aggregatibacter_actinomycetemcomitans,Aggregatibacter actinomycetemcomitans,Aggregatibacter actinomycetemcomitans,microorganism
+unknown:acetatifactor,Acetatifactor,Acetatifactor,microorganism
+unknown:millionella,Millionella,Millionella,microorganism
+unknown:bacteria_producing_amyloid,bacteria producing amyloid,bacteria producing amyloid,microorganism
+unknown:bacteria_producing_α-synuclein,bacteria producing α-synuclein,bacteria producing α-synuclein,microorganism
+unknown:lipopolysaccharide,lipopolysaccharide,lipopolysaccharide,microorganism
+unknown:indole-containing_tryptophan_metabolites,indole-containing tryptophan metabolites,indole-containing tryptophan metabolites,microorganism
+unknown:5-hydroxyindole-3-acetic_acid,5-hydroxyindole-3-acetic acid,5-hydroxyindole-3-acetic acid,microorganism
+unknown:indole-3-butyric_acid,indole-3-butyric acid,indole-3-butyric acid,microorganism
+unknown:indole-3-acryloylglycine,indole-3-acryloylglycine,indole-3-acryloylglycine,microorganism
+unknown:indole-3-lactic_acid,indole-3-lactic acid,indole-3-lactic acid,microorganism
+unknown:indole-3-acetic_acid_methyl_ester,indole-3-acetic acid methyl ester,indole-3-acetic acid methyl ester,microorganism
+unknown:isobutyric_acid,isobutyric acid,isobutyric acid,microorganism
+unknown:2-methylbutyric_acid,2-methylbutyric acid,2-methylbutyric acid,microorganism
+unknown:gut_microbiome-influenced_metabolites_(scyllo-inositol),gut microbiome-influenced metabolites (scyllo-inositol),gut microbiome-influenced metabolites (scyllo-inositol),microorganism
+unknown:turicibacteraceae,Turicibacteraceae,Turicibacteraceae,microorganism
+unknown:anaeroplasmataceae,Anaeroplasmataceae,Anaeroplasmataceae,microorganism
+unknown:bifidobacteriaceae,Bifidobacteriaceae,Bifidobacteriaceae,microorganism
+unknown:enterococcaceae,Enterococcaceae,Enterococcaceae,microorganism
+unknown:s24.7,S24.7,S24.7,microorganism
+unknown:rc4.4,rc4.4,rc4.4,microorganism
+unknown:gut-dysbiosis,gut-dysbiosis,gut-dysbiosis,microorganism
+unknown:dextran_sulfate_sodium_(dss),Dextran sulfate sodium (DSS),Dextran sulfate sodium (DSS),microorganism
+unknown:scardovia,Scardovia,Scardovia,microorganism
+unknown:lachnospiraceae_ucg-001,Lachnospiraceae_UCG-001,Lachnospiraceae_UCG-001,microorganism
+unknown:lacticaseibacillus_rhamnosus_ha-114,Lacticaseibacillus rhamnosus HA-114,Lacticaseibacillus rhamnosus HA-114,microorganism
+unknown:multi-strain_probiotic_supplements,multi-strain probiotic supplements,multi-strain probiotic supplements,microorganism
+unknown:phocaeicola,Phocaeicola,Phocaeicola,microorganism
+unknown:drosophila_gut_microbiota,Drosophila gut microbiota,Drosophila gut microbiota,microorganism
+unknown:intestinal_microbiome,intestinal microbiome,intestinal microbiome,microorganism
+unknown:microbiota-gut-brain_axis,microbiota-gut-brain axis,microbiota-gut-brain axis,microorganism
+unknown:atopobium_rimae,Atopobium rimae,Atopobium rimae,microorganism
+unknown:dialister_pneumosintes,Dialister pneumosintes,Dialister pneumosintes,microorganism
+unknown:olsenella_sp._hmt_807,Olsenella sp. HMT 807,Olsenella sp. HMT 807,microorganism
+unknown:saccharibacteria_(tm7)_sp._hmt_348,Saccharibacteria (TM7) sp. HMT 348,Saccharibacteria (TM7) sp. HMT 348,microorganism
+unknown:campylobacter_rectus,Campylobacter rectus,Campylobacter rectus,microorganism
+unknown:capnocylophaga_ochracea,Capnocylophaga ochracea,Capnocylophaga ochracea,microorganism
+unknown:desulfovibrionales,Desulfovibrionales,Desulfovibrionales,microorganism
+species:216816,Bifidobacterium longum,Bifidobacterium longum,microorganism
+species:1579,Lactobacillus acidophilus,Lactobacillus acidophilus,microorganism
+unknown:herpes_simplex_type_1,Herpes simplex type 1,Herpes simplex type 1,microorganism
+unknown:herpes_simplex_type_2,Herpes simplex type 2,Herpes simplex type 2,microorganism
+unknown:herpes_simplex_type_6a/b,Herpes simplex type 6A/B,Herpes simplex type 6A/B,microorganism
+unknown:human_cytomegalovirus,human cytomegalovirus,human cytomegalovirus,microorganism
+unknown:epstein-barr_virus,Epstein-Barr virus,Epstein-Barr virus,microorganism
+unknown:hepatitis_c_virus,hepatitis C virus,hepatitis C virus,microorganism
+unknown:influenza_virus,influenza virus,influenza virus,microorganism
+unknown:severe_acute_respiratory_syndrome_coronavirus_2_(sars-cov-2),severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),microorganism
+unknown:三株代谢活跃的益生菌和一种富含多酚的益生元,三株代谢活跃的益生菌和一种富含多酚的益生元,三株代谢活跃的益生菌和一种富含多酚的益生元,microorganism
+unknown:gut-brain_axis,gut-brain axis,gut-brain axis,microorganism
+unknown:gut-flora,gut-flora,gut-flora,microorganism
+unknown:pseudomonas_aeruginosa,Pseudomonas aeruginosa,Pseudomonas aeruginosa,microorganism
+unknown:butyrate-producing_gut_microbiome,Butyrate-producing gut microbiome,Butyrate-producing gut microbiome,microorganism
+unknown:lauric_acid-producing_gut_microbiome,Lauric acid-producing gut microbiome,Lauric acid-producing gut microbiome,microorganism
+unknown:s-equol,S-equol,S-equol,microorganism
+unknown:gut-derived_ceramides,gut-derived ceramides,gut-derived ceramides,microorganism
+unknown:periodontal_pathogens,periodontal pathogens,periodontal pathogens,microorganism
+unknown:lipopolysaccharides_(lpss),Lipopolysaccharides (LPSs),Lipopolysaccharides (LPSs),microorganism
+unknown:biocg,BIOCG,BIOCG,microorganism
+unknown:actinomyces_naeslundii,Actinomyces naeslundii,Actinomyces naeslundii,microorganism
+unknown:spirochete_group,spirochete group,spirochete group,microorganism
+unknown:candida_sp.,Candida sp.,Candida sp.,microorganism
+unknown:cryptococcus_sp.,Cryptococcus sp.,Cryptococcus sp.,microorganism
+unknown:saccharomyces_sp.,Saccharomyces sp.,Saccharomyces sp.,microorganism
+unknown:malassezia_sp.,Malassezia sp.,Malassezia sp.,microorganism
+unknown:botrytis_sp.,Botrytis sp.,Botrytis sp.,microorganism
+unknown:herpes_simplex_virus_type_1_(hsv-1),herpes simplex virus type 1 (HSV-1),herpes simplex virus type 1 (HSV-1),microorganism
+unknown:human_cytomegalovirus_(cmv),Human cytomegalovirus (CMV),Human cytomegalovirus (CMV),microorganism
+unknown:hepatitis_c_virus_(hcv),hepatitis C virus (HCV),hepatitis C virus (HCV),microorganism
+unknown:pediococcus_acidilactici,Pediococcus acidilactici,Pediococcus acidilactici,microorganism
+unknown:bacillus_subtilis,Bacillus subtilis,Bacillus subtilis,microorganism
+unknown:gut-derived_bacteria,gut-derived bacteria,gut-derived bacteria,microorganism
+unknown:gut_pathogens,gut pathogens,gut pathogens,microorganism
+unknown:anaeroglobus_geminatus,Anaeroglobus geminatus,Anaeroglobus geminatus,microorganism
+unknown:olsenella_uli,Olsenella uli,Olsenella uli,microorganism
+unknown:mogibacterium_timidum,Mogibacterium timidum,Mogibacterium timidum,microorganism
+unknown:intestinal_dysbiosis,intestinal dysbiosis,intestinal dysbiosis,microorganism
+unknown:butyricimonas,Butyricimonas,Butyricimonas,microorganism
+unknown:other_bacteria,other bacteria,other bacteria,microorganism
+unknown:alistipes_sp._cag:514,Alistipes sp. CAG:514,Alistipes sp. CAG:514,microorganism
+unknown:bile_salt_hydrolase-containing_microbes,bile salt hydrolase-containing microbes,bile salt hydrolase-containing microbes,microorganism
+unknown:indole,indole,indole,microorganism
+unknown:herpesvirus,herpesvirus,herpesvirus,microorganism
+unknown:intrinsic_gut_microbiome,intrinsic gut microbiome,intrinsic gut microbiome,microorganism
+unknown:urolithin_a,urolithin A,urolithin A,microorganism
+unknown:pediococcus_pentosaceus_lab6,Pediococcus pentosaceus LAB6,Pediococcus pentosaceus LAB6,microorganism
+unknown:lactiplantibacillus_plantarum_lab12,Lactiplantibacillus plantarum LAB12,Lactiplantibacillus plantarum LAB12,microorganism
+unknown:lachnospiraceae_nk4a136_group,Lachnospiraceae NK4A136 group,Lachnospiraceae NK4A136 group,microorganism
+unknown:lactic_acid_bacteria,lactic acid bacteria,lactic acid bacteria,microorganism
+unknown:gut_microbiome-associated_metabolites,gut microbiome-associated metabolites,gut microbiome-associated metabolites,microorganism
+unknown:enterotype_i,enterotype I,enterotype I,microorganism
+unknown:enterotype_iii,enterotype III,enterotype III,microorganism
+unknown:subdoligranulum,Subdoligranulum,Subdoligranulum,microorganism
+unknown:bacterial-derived_toxins,bacterial-derived toxins,bacterial-derived toxins,microorganism
+unknown:gut_microbial_genotypes,Gut microbial genotypes,Gut microbial genotypes,microorganism
+unknown:prebiotics,prebiotics,prebiotics,microorganism
+unknown:synbiotics,synbiotics,synbiotics,microorganism
+unknown:halomonas,Halomonas,Halomonas,microorganism
+unknown:bacillus_velezensis,Bacillus velezensis,Bacillus velezensis,microorganism
+unknown:gut-brain_axis_mechanisms_involving_inflammation_and_microbial_dysbiosis,gut-brain axis mechanisms involving inflammation and microbial dysbiosis,gut-brain axis mechanisms involving inflammation and microbial dysbiosis,microorganism
+unknown:blautia_spp.,Blautia spp.,Blautia spp.,microorganism
+unknown:coprobacillus_sp.,Coprobacillus sp.,Coprobacillus sp.,microorganism
+unknown:shiraia_sp._slf14,Shiraia sp. Slf14,Shiraia sp. Slf14,microorganism
+unknown:salmonella_enterica,Salmonella enterica,Salmonella enterica,microorganism
+unknown:defluviitaleaceae,Defluviitaleaceae,Defluviitaleaceae,microorganism
+unknown:lachnospiraceae_ucg010,Lachnospiraceae UCG010,Lachnospiraceae UCG010,microorganism
+unknown:peptococcaceae,Peptococcaceae,Peptococcaceae,microorganism
+unknown:probiotic_strains,probiotic strains,probiotic strains,microorganism
+unknown:turicibacter,Turicibacter,Turicibacter,microorganism
+unknown:norank_f_christensenellaceae,norank_f_Christensenellaceae,norank_f_Christensenellaceae,microorganism
+unknown:bilophila,Bilophila,Bilophila,microorganism
+unknown:holdemania,Holdemania,Holdemania,microorganism
+unknown:gut_microbial_diversity,gut microbial diversity,gut microbial diversity,microorganism
+unknown:fusobacteriota,Fusobacteriota,Fusobacteriota,microorganism
+unknown:fibrobacterota,Fibrobacterota,Fibrobacterota,microorganism
+unknown:intestinal_bacteria,intestinal bacteria,intestinal bacteria,microorganism
+unknown:enteric_bacteria,enteric bacteria,enteric bacteria,microorganism
+unknown:short-chain_fatty_acids_(scfa)_producing_bacteria,short-chain fatty acids (SCFA) producing bacteria,short-chain fatty acids (SCFA) producing bacteria,microorganism
+unknown:cyanobacteria,Cyanobacteria,Cyanobacteria,microorganism
+unknown:park7/dj-1,PARK7/DJ-1,PARK7/DJ-1,microorganism
+unknown:gut_microflora,gut microflora,gut microflora,microorganism
+unknown:shiegella,Shiegella,Shiegella,microorganism
+unknown:streptococcaceae,Streptococcaceae,Streptococcaceae,microorganism
+unknown:intestinal_microbes,intestinal microbes,intestinal microbes,microorganism
+unknown:adlercreutzia,Adlercreutzia,Adlercreutzia,microorganism
+unknown:health-promoting_bacteria,health-promoting bacteria,health-promoting bacteria,microorganism
+unknown:gut_microbiome-derived_exosomes,gut microbiome-derived exosomes,gut microbiome-derived exosomes,microorganism
+species:1590,Lactobacillus plantarum,Lactobacillus plantarum,microorganism
+unknown:beneficial_intestinal_bacteria,beneficial intestinal bacteria,beneficial intestinal bacteria,microorganism
+unknown:pathobionts,pathobionts,pathobionts,microorganism
+unknown:bacteriophages,bacteriophages,bacteriophages,microorganism
+unknown:coprococcus,Coprococcus,Coprococcus,microorganism
+unknown:maladaptive_and_pathogenic_microbiota,maladaptive and pathogenic microbiota,maladaptive and pathogenic microbiota,microorganism
+unknown:rikenellaceae_rc9_gut_group,Rikenellaceae_RC9_gut_group,Rikenellaceae_RC9_gut_group,microorganism
+unknown:coprococcus_1,Coprococcus_1,Coprococcus_1,microorganism
+unknown:short-chain_fatty_acid-producing_bacteria,short-chain fatty acid-producing bacteria,short-chain fatty acid-producing bacteria,microorganism
+unknown:enterobacter,Enterobacter,Enterobacter,microorganism
+unknown:scfa-producing_bacteria,SCFA-producing bacteria,SCFA-producing bacteria,microorganism
+unknown:tryptophan-metabolizing_bacteria,tryptophan-metabolizing bacteria,tryptophan-metabolizing bacteria,microorganism
+unknown:lipopolysaccharide_(lps),lipopolysaccharide (LPS),lipopolysaccharide (LPS),microorganism
+unknown:enterotoxins,enterotoxins,enterotoxins,microorganism
+unknown:microbial-derived_amyloids,microbial-derived amyloids,microbial-derived amyloids,microorganism
+unknown:small_non-coding_rna_(sncrna),small non-coding RNA (sncRNA),small non-coding RNA (sncRNA),microorganism
+unknown:psychrobacter,Psychrobacter,Psychrobacter,microorganism
+unknown:brainbiota,BrainBiota,BrainBiota,microorganism
+unknown:methanobrevibacter_smithii,Methanobrevibacter smithii,Methanobrevibacter smithii,microorganism
+unknown:alistipes_finegoldii,Alistipes finegoldii,Alistipes finegoldii,microorganism
+unknown:f-clostridiaceae,F-Clostridiaceae,F-Clostridiaceae,microorganism
+unknown:g-megamonas,G-Megamonas,G-Megamonas,microorganism
+unknown:s-megamonas,S-Megamonas,S-Megamonas,microorganism
+unknown:g-shigella,G-Shigella,G-Shigella,microorganism
+unknown:s-shigella,S-Shigella,S-Shigella,microorganism
+unknown:g-alistipes,G-Alistipes,G-Alistipes,microorganism
+unknown:s-collinsella,S-Collinsella,S-Collinsella,microorganism
+unknown:gastrointestinal_microbes,gastrointestinal microbes,gastrointestinal microbes,microorganism
+unknown:kineothrix,Kineothrix,Kineothrix,microorganism
+unknown:acetivibrio,Acetivibrio,Acetivibrio,microorganism
+unknown:intestinal_microorganisms,intestinal microorganisms,intestinal microorganisms,microorganism
+unknown:beneficial_bacteria,beneficial bacteria,beneficial bacteria,microorganism
+unknown:probiotic_biotherapies,probiotic biotherapies,probiotic biotherapies,microorganism
+unknown:fecalibacterium_prausnitzii,Fecalibacterium prausnitzii,Fecalibacterium prausnitzii,microorganism
+unknown:genus_bilophila,Genus Bilophila,Genus Bilophila,microorganism
+unknown:aromatic_amino_acids,aromatic amino acids,aromatic amino acids,microorganism
+unknown:anthocyanins,anthocyanins,anthocyanins,microorganism
+unknown:equols,equols,equols,microorganism
+unknown:imidazole,imidazole,imidazole,microorganism
+unknown:propionate,propionate,propionate,microorganism
+unknown:early_microbiota_dysbiosis,early microbiota dysbiosis,early microbiota dysbiosis,microorganism
+unknown:latent_viruses,latent viruses,latent viruses,microorganism
+unknown:eukaryotic_viruses,eukaryotic viruses,eukaryotic viruses,microorganism
+unknown:free_amino_acids_(faa),free amino acids (FAA),free amino acids (FAA),microorganism
+unknown:volatile_organic_compounds_(voc),volatile organic compounds (VOC),volatile organic compounds (VOC),microorganism
+unknown:microbial_flavonoid_conversion,microbial flavonoid conversion,microbial flavonoid conversion,microorganism
+unknown:gut-colonizing_bacteria,gut-colonizing bacteria,gut-colonizing bacteria,microorganism
+unknown:infectious_microorganisms,infectious microorganisms,infectious microorganisms,microorganism
+unknown:choline,Choline,Choline,microorganism
+unknown:carnitine,Carnitine,Carnitine,microorganism
+unknown:pro-inflammatory_bacteria,pro-inflammatory bacteria,pro-inflammatory bacteria,microorganism
+unknown:anti-inflammatory_types,anti-inflammatory types,anti-inflammatory types,microorganism
+unknown:tryptophan,tryptophan,tryptophan,microorganism
+unknown:bile_acid_metabolites/pathways,bile acid metabolites/pathways,bile acid metabolites/pathways,microorganism
+unknown:short_chain_fatty_acid-producing_bacteria,short chain fatty acid-producing bacteria,short chain fatty acid-producing bacteria,microorganism
+unknown:propionic_acid_(pa)-producing_bacteria,propionic acid (PA)-producing bacteria,propionic acid (PA)-producing bacteria,microorganism
+unknown:microorganisms_in_the_brain,microorganisms in the brain,microorganisms in the brain,microorganism
+unknown:commensal_microbes,commensal microbes,commensal microbes,microorganism
+unknown:microbes_in_more_distant_parts_of_the_body,microbes in more distant parts of the body,microbes in more distant parts of the body,microorganism
+unknown:gastrointestinal_microbiome,gastrointestinal microbiome,gastrointestinal microbiome,microorganism
+unknown:kefir,kefir,kefir,microorganism
+unknown:yogurt,yogurt,yogurt,microorganism
+unknown:miso,miso,miso,microorganism
+unknown:natto,natto,natto,microorganism
+unknown:tempeh,tempeh,tempeh,microorganism
+unknown:kombucha,kombucha,kombucha,microorganism
+unknown:antibiotics,antibiotics,antibiotics,microorganism
+unknown:paenalcaligenes_hominis,Paenalcaligenes hominis,Paenalcaligenes hominis,microorganism
+unknown:human_intestinal_bacteria,human intestinal bacteria,human intestinal bacteria,microorganism
+unknown:intestinibacter,Intestinibacter,Intestinibacter,microorganism
+unknown:specific_gut_microbes,specific gut microbes,specific gut microbes,microorganism
+unknown:proteus_mirabilis,Proteus mirabilis,Proteus mirabilis,microorganism
+unknown:staphylococcus_intermedius,Staphylococcus intermedius,Staphylococcus intermedius,microorganism
+unknown:capnocytophaga_ochracea,Capnocytophaga ochracea,Capnocytophaga ochracea,microorganism
+unknown:lactobacilli_species,Lactobacilli species,Lactobacilli species,microorganism
+unknown:bacterial_microbiota,bacterial microbiota,bacterial microbiota,microorganism
+unknown:specific_microbial_taxa,specific microbial taxa,specific microbial taxa,microorganism
+unknown:short-chain_fatty_acid_(scfa),Short-Chain Fatty Acid (SCFA),Short-Chain Fatty Acid (SCFA),microorganism
+unknown:hungatella,Hungatella,Hungatella,microorganism
+unknown:fermented_food_bacteria,fermented food bacteria,fermented food bacteria,microorganism
+unknown:coprococcus3,Coprococcus3,Coprococcus3,microorganism
+unknown:enterorhabdus,Enterorhabdus,Enterorhabdus,microorganism
+unknown:oxalobacter,Oxalobacter,Oxalobacter,microorganism
+unknown:erysipelotrichaceae-ucg003,Erysipelotrichaceae-UCG003,Erysipelotrichaceae-UCG003,microorganism
+unknown:parasutterella,Parasutterella,Parasutterella,microorganism
+unknown:endotoxin,endotoxin,endotoxin,microorganism
+unknown:bifidobacteria_infantis,Bifidobacteria infantis,Bifidobacteria infantis,microorganism
+unknown:polyphenols,polyphenols,polyphenols,microorganism
+unknown:omega-3_fatty_acids,omega-3 fatty acids,omega-3 fatty acids,microorganism
+unknown:vitamins,vitamins,vitamins,microorganism
+unknown:anaerostipes_hadrus,Anaerostipes hadrus,Anaerostipes hadrus,microorganism
+unknown:symbionts,symbionts,symbionts,microorganism
+unknown:gut_microbiota_signatures,gut microbiota signatures,gut microbiota signatures,microorganism
+unknown:methanogens,methanogens,methanogens,microorganism
+unknown:lachnospiraceae-ucg-001,Lachnospiraceae-UCG-001,Lachnospiraceae-UCG-001,microorganism
+unknown:myoviridae,Myoviridae,Myoviridae,microorganism
+unknown:short-chain_fatty_acids_(scfas),short-chain fatty acids (SCFAs),short-chain fatty acids (SCFAs),microorganism
+unknown:lentisphaerae,Lentisphaerae,Lentisphaerae,microorganism
+unknown:microorganisms,microorganisms,microorganisms,microorganism
+unknown:lps,LPS,LPS,microorganism
+unknown:urease,urease,urease,microorganism
+unknown:curli_proteins,curli proteins,curli proteins,microorganism
+unknown:amyloidogenic_proteins,amyloidogenic proteins,amyloidogenic proteins,microorganism
+unknown:vaca,VacA,VacA,microorganism
+unknown:caga,CagA,CagA,microorganism
+unknown:oral_microbial_α-diversity,oral microbial α-diversity,oral microbial α-diversity,microorganism
+unknown:oral_microbial_β-diversity,oral microbial β-diversity,oral microbial β-diversity,microorganism
+unknown:actinobacteriota,Actinobacteriota,Actinobacteriota,microorganism
+unknown:campylobacterota,Campylobacterota,Campylobacterota,microorganism
+unknown:oscillospiraceae,Oscillospiraceae,Oscillospiraceae,microorganism
+unknown:germ-free_mice,germ-free mice,germ-free mice,microorganism
+unknown:megasphaera_massiliensis_mrx0029,Megasphaera massiliensis MRx0029,Megasphaera massiliensis MRx0029,microorganism
+unknown:n-acylethanolamine_(nae)_family,N-acylethanolamine (NAE) family,N-acylethanolamine (NAE) family,microorganism
+unknown:short_chain_fatty_acids_(scfas),short chain fatty acids (SCFAs),short chain fatty acids (SCFAs),microorganism
+unknown:total_viruses,total viruses,total viruses,microorganism
+unknown:endolysins,endolysins,endolysins,microorganism
+unknown:gut_phageome,gut phageome,gut phageome,microorganism
+unknown:bacterial_commensals,bacterial commensals,bacterial commensals,microorganism
+unknown:gram-negative_enteric_bacteria,Gram-negative enteric bacteria,Gram-negative enteric bacteria,microorganism
+unknown:urolithins,urolithins,urolithins,microorganism

@@ -1,0 +1,21 @@
+# Flask 核心
+Flask==2.3.3
+Werkzeug==2.3.7
+Jinja2==3.1.2
+itsdangerous==2.1.2
+click==8.1.7
+
+# CORS 支持
+Flask-CORS==4.0.0
+
+# 数据库
+sqlite3
+
+# 生产环境 WSGI 服务器（推荐）
+gunicorn==21.2.0
+
+# 环境变量管理
+python-dotenv==1.0.0
+
+# 开发工具
+blinker==1.6.3
